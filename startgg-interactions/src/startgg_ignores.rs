@@ -1,4 +1,4 @@
-use crate::startgg_v2::{TournamentSet, TournamentSetStanding};
+use crate::startgg_v2::{DecayState::FullValue, TournamentSet, TournamentSetStanding};
 
 
 pub struct IgnoredSet {
@@ -28,7 +28,8 @@ impl IgnoredSet {
                                 has_won: false,
                                 score: 1,
                             },   
-                        ]
+                        ],
+                        weight: FullValue,
                     }
                 )
             },
@@ -51,7 +52,8 @@ impl IgnoredSet {
                                 has_won: false,
                                 score: 0,
                             },   
-                        ]
+                        ],
+                        weight: FullValue,
                     }
                 )
             },
@@ -73,7 +75,8 @@ impl IgnoredSet {
                                 has_won: true,
                                 score: 3,
                             },   
-                        ]
+                        ],
+                        weight: FullValue,
                     }
                 )
             },

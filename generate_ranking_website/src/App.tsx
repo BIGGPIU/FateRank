@@ -26,7 +26,7 @@ function App() {
                 Changelog
             </a>
             <div className='text-2xl text-white text-center mb-4'>
-                FateRank v2.1.0
+                FateRank v3.0.0
             </div>
             <div className='text-md text-white text-center '>
                 THIS TOOL IS A WORK AND PROGRESS AND NOT 100% ACCURATE. PLEASE VERIFY RESULTS

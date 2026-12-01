@@ -24,13 +24,13 @@ async fn main() {
     let challonge_hints = Database::load_challonge_event_cache("/home/Diya/Documents/GitHub/FateRank/database/db.sqlite").await;
     let db = Database::new("/home/Diya/Documents/GitHub/FateRank/database/db.sqlite").await;
     
+    
     let all_challonge_tournaments = challonge.get_tournaments(&challonge_hints).await;
-
     // to close the window
     drop(challonge);
-
+    
     db.update_challonge_set_information(&all_challonge_tournaments).await;
-
+    
     let x = client.get_all_tournaments().await;
 
 

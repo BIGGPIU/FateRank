@@ -1,8 +1,8 @@
 use indicatif::{ProgressBar, ProgressStyle};
-use skillratings::glicko2::{Glicko2, Glicko2Rating, glicko2};
+use skillratings::glicko2::{Glicko2Rating, glicko2};
 use sqlx::{Pool, Row, Sqlite, SqlitePool};
 
-use crate::{challonge::challonge::ChallongeTournamentEvent, constants::{GLICKO2_CONFIG, MAX_REQUESTS_PER_MINUTE, STARTGG_WAIT_TIME}, elo::{Confidence, Elo}, startgg_v2::{StartGG, Tournament, TournamentEvent, TournamentSet},};
+use crate::{challonge::challonge::ChallongeTournamentEvent, constants::{ HALF_VALUE_GLICKO2_CONFIG, MAX_REQUESTS_PER_MINUTE, STARTGG_WAIT_TIME}, elo::{Confidence, Elo}, startgg_v2::{StartGG, Tournament, TournamentEvent, TournamentSet},};
 
 pub struct Database {
     pool:Pool<Sqlite>
@@ -208,11 +208,12 @@ impl Database {
                 let mut new_player_2 = player_2_elo.elo;
 
                 for _ in 0..repeat_count {
+                    // we're going to make a conscious decision to just treat all challonge games like they're semi-recent since its difficult to get the exact time with our current API
                     if player_1_challonge.score > player_2_challonge.score {
-                        (new_player_1, new_player_2) = glicko2(&new_player_1,&new_player_2, &skillratings::Outcomes::WIN, &GLICKO2_CONFIG);
+                        (new_player_1, new_player_2) = glicko2(&new_player_1,&new_player_2, &skillratings::Outcomes::WIN, &HALF_VALUE_GLICKO2_CONFIG);
                     }
                     else {
-                        (new_player_1, new_player_2) = glicko2(&new_player_1,&new_player_2, &skillratings::Outcomes::LOSS, &GLICKO2_CONFIG);
+                        (new_player_1, new_player_2) = glicko2(&new_player_1,&new_player_2, &skillratings::Outcomes::LOSS, &HALF_VALUE_GLICKO2_CONFIG);
                     }
                 }
 
