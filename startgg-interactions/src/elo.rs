@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 use skillratings::{Outcomes, glicko2::{Glicko2Rating, glicko2}};
 
-use crate::{constants::GLICKO2_CONFIG, startgg_v2::TournamentSet, };
+use crate::{constants::{FULL_VALUE_GLICKO2_CONFIG,HALF_VALUE_GLICKO2_CONFIG, QUARTER_VALUE_GLICKO2_CONFIG}, startgg_v2::TournamentSet, };
 
 #[derive(Clone, Copy)]
 pub struct Confidence(pub i64);
@@ -62,13 +62,33 @@ impl Elo {
                 self.users.insert(i.id, (Confidence::new(),Glicko2Rating::default()));
             }
         }
-        for _ in 0..repeat_count {
-            let (new_player_1, new_player_2) = glicko2(
-                &self.users.get(&t.standings[0].id).unwrap().1,
-                &self.users.get(&t.standings[1].id).unwrap().1,
-                &outcome,
-                &GLICKO2_CONFIG
-            );
+        for _ in 0..1 {
+            let (new_player_1, new_player_2) = match t.weight {
+                crate::startgg_v2::DecayState::FullValue => {
+                    glicko2(
+                        &self.users.get(&t.standings[0].id).unwrap().1,
+                        &self.users.get(&t.standings[1].id).unwrap().1,
+                        &outcome,
+                        &FULL_VALUE_GLICKO2_CONFIG
+                    )
+                },
+                crate::startgg_v2::DecayState::HalfValue => {
+                    glicko2(
+                        &self.users.get(&t.standings[0].id).unwrap().1,
+                        &self.users.get(&t.standings[1].id).unwrap().1,
+                        &outcome,
+                        &HALF_VALUE_GLICKO2_CONFIG
+                    )
+                },
+                crate::startgg_v2::DecayState::QuaterValue => {
+                    glicko2(
+                        &self.users.get(&t.standings[0].id).unwrap().1,
+                        &self.users.get(&t.standings[1].id).unwrap().1,
+                        &outcome,
+                        &QUARTER_VALUE_GLICKO2_CONFIG
+                    )
+                },
+            };
 
             let confidence_p1;
             let confidence_p2;
@@ -88,6 +108,7 @@ impl Elo {
         }
     }
 
+    #[allow(unused)]
     pub fn print_stats(&self) {
         println!("Individual Players: {}",self.users.len());
 

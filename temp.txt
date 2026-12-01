@@ -1,0 +1,1 @@
+query GetTournamentAmount($TournamentPage: Int){ tournaments(query: { page: $TournamentPage,perPage: 256,filter: { videogameIds: [1144],afterDate:1796085002 ,beforeDate: 1796085002,sort: startAt} } ) pageInfo {page totalPages} nodes { id name } }
