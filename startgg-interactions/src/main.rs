@@ -50,7 +50,7 @@ async fn main() {
     db.update_with_startgg_information(&mut client, &elo).await;
     
     for event in all_challonge_tournaments {
-        db.update_elo_based_off_challonge_info(event).await;
+        db.update_elo_based_off_challonge_info(event,&db).await;
     }
 
 

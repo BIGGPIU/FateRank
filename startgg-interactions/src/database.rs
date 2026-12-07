@@ -2,7 +2,7 @@ use indicatif::{ProgressBar, ProgressStyle};
 use skillratings::glicko2::{Glicko2Rating, glicko2};
 use sqlx::{Pool, Row, Sqlite, SqlitePool};
 
-use crate::{challonge::challonge::ChallongeTournamentEvent, constants::{ HALF_VALUE_GLICKO2_CONFIG, MAX_REQUESTS_PER_MINUTE, STARTGG_WAIT_TIME}, elo::{Confidence, Elo}, startgg_v2::{StartGG, Tournament, TournamentEvent, TournamentSet},};
+use crate::{challonge::challonge::ChallongeTournamentEvent, constants::{ HALF_VALUE_GLICKO2_CONFIG, MAX_REQUESTS_PER_MINUTE, STARTGG_WAIT_TIME}, database::DatabasePlatformEnum::Challonge, elo::{Confidence, Elo}, startgg_v2::{StartGG, Tournament, TournamentEvent, TournamentSet},};
 
 pub struct Database {
     pool:Pool<Sqlite>
@@ -24,6 +24,7 @@ impl Database {
         Database::clear_user_db(&pool).await;
         Database::clear_challonge_sets_db(&pool).await;
         Database::clear_startgg_sets_db(&pool).await;
+        Database::clear_elo_history_table_db(&pool).await;
 
 
         return Self {
@@ -76,6 +77,14 @@ impl Database {
     async fn clear_startgg_sets_db(pool:&Pool<Sqlite>) {
         sqlx::query::<Sqlite>
         ("DELETE FROM StartggSets")
+        .execute(pool)
+        .await
+        .unwrap();
+    }
+
+    async fn clear_elo_history_table_db(pool:&Pool<Sqlite>) {
+        sqlx::query::<Sqlite>
+        ("DELETE FROM EloHistoryTable")
         .execute(pool)
         .await
         .unwrap();
@@ -178,9 +187,25 @@ impl Database {
             
             sqlx::query::<Sqlite>
             ("UPDATE User SET username = $1, region = $2, slug = $3 WHERE startgg_uid = $4")
-            .bind(user_information.user_name)
-            .bind(user_information.user_region.unwrap_or("UNK"))
-            .bind(user_information.user_slug)
+            .bind(&user_information.user_name)
+            .bind(&user_information.user_region.unwrap_or("UNK"))
+            .bind(&user_information.user_slug)
+            .bind(uid)
+            .execute(&self.pool)
+            .await
+            .unwrap();
+
+            sqlx::query::<Sqlite>
+            ("UPDATE EloHistoryTable SET player_username = $1 WHERE startgg_uid = $2")
+            .bind(&user_information.user_name)
+            .bind(uid)
+            .execute(&self.pool)
+            .await
+            .unwrap();
+
+            sqlx::query::<Sqlite>
+            ("UPDATE EloHistoryTable SET other_player_username = $1 WHERE other_player_uid = $2")
+            .bind(&user_information.user_name)
             .bind(uid)
             .execute(&self.pool)
             .await
@@ -193,7 +218,7 @@ impl Database {
     }
 
 
-    pub async fn update_elo_based_off_challonge_info(&self,v:ChallongeTournamentEvent) {
+    pub async fn update_elo_based_off_challonge_info(&self,v:ChallongeTournamentEvent, database:&Database) {
         for set in v.sets {
             let player_1_challonge = &set.standings[0];
             let player_2_challonge = &set.standings[1];
@@ -216,6 +241,27 @@ impl Database {
                         (new_player_1, new_player_2) = glicko2(&new_player_1,&new_player_2, &skillratings::Outcomes::LOSS, &HALF_VALUE_GLICKO2_CONFIG);
                     }
                 }
+
+                database.commit_elo_change_with_usernames(
+                    player_1_elo.startgg_uid,
+                    &player_1_elo.username,
+                    player_2_elo.startgg_uid,
+                    &player_2_elo.username,
+                    player_1_elo.elo,
+                    new_player_1,
+                    Challonge
+                ).await;
+
+                database.commit_elo_change_with_usernames(
+                    player_2_elo.startgg_uid,
+                    &player_2_elo.username,
+                    player_1_elo.startgg_uid,
+                    &player_1_elo.username,
+                    player_2_elo.elo,
+                    new_player_2,
+                    Challonge
+                ).await;
+
 
                 self.update_user_elo_information(DatabaseUserWithElo {
                     username: player_1_challonge.name.clone(),
@@ -289,7 +335,21 @@ impl Database {
         .unwrap();
     }
 
-
+    pub async fn commit_elo_change_with_usernames(&self,user_id:i64,username:&String,opponent_uid:i64,opponent_username:&String,old_elo:Glicko2Rating,new_elo:Glicko2Rating,platform:DatabasePlatformEnum) {
+        sqlx::query::<Sqlite>
+        ("INSERT INTO EloHistoryTable (startgg_uid, player_username, elo_change, platform, other_player_uid, other_player_username) VALUES ($1,$2,$3,$4,$5,$6)")
+        .bind(user_id)
+        .bind(username)
+        .bind(
+            Database::get_true_elo(&new_elo) - Database::get_true_elo(&old_elo)
+        )
+        .bind(platform.get())
+        .bind(opponent_uid)
+        .bind(opponent_username)
+        .execute(&self.pool)
+        .await
+        .unwrap();
+    }
 
     fn get_true_elo(v:&Glicko2Rating) -> f64 {
         return v.rating - v.deviation
