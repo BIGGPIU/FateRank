@@ -38,7 +38,7 @@ async fn main() {
         for event in &tournament.tournament_events {
             for set in &event.sets {
                 db.update_startgg_set_information(set, event, tournament).await;
-                elo.update_player_elo(&set);
+                elo.update_player_elo(&set,&db).await;
             }
         }
     }

@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 use skillratings::{Outcomes, glicko2::{Glicko2Rating, glicko2}};
 
-use crate::{constants::{FULL_VALUE_GLICKO2_CONFIG,HALF_VALUE_GLICKO2_CONFIG, QUARTER_VALUE_GLICKO2_CONFIG}, startgg_v2::TournamentSet, };
+use crate::{constants::{FULL_VALUE_GLICKO2_CONFIG,HALF_VALUE_GLICKO2_CONFIG, QUARTER_VALUE_GLICKO2_CONFIG}, database::Database, startgg_v2::TournamentSet, };
 
 #[derive(Clone, Copy)]
 pub struct Confidence(pub i64);
@@ -39,11 +39,11 @@ impl Elo {
 
 
 
-    pub fn update_player_elo(&mut self, t:&TournamentSet) {
+    pub async fn update_player_elo(&mut self, t:&TournamentSet,database:&Database) {
         let outcome;
         let mut updated = false;
         
-        let repeat_count = std::cmp::max(
+        let _repeat_count = std::cmp::max(
             t.standings[0].score - t.standings[1].score,
             t.standings[1].score - t.standings[0].score
         );
@@ -63,32 +63,53 @@ impl Elo {
             }
         }
         for _ in 0..1 {
+
+            let player_1_elo = &self.users.get(&t.standings[0].id).unwrap().1;
+            let player_2_elo = &self.users.get(&t.standings[1].id).unwrap().1;
+
             let (new_player_1, new_player_2) = match t.weight {
                 crate::startgg_v2::DecayState::FullValue => {
                     glicko2(
-                        &self.users.get(&t.standings[0].id).unwrap().1,
-                        &self.users.get(&t.standings[1].id).unwrap().1,
+                        player_1_elo,
+                player_2_elo,
                         &outcome,
                         &FULL_VALUE_GLICKO2_CONFIG
                     )
                 },
                 crate::startgg_v2::DecayState::HalfValue => {
                     glicko2(
-                        &self.users.get(&t.standings[0].id).unwrap().1,
-                        &self.users.get(&t.standings[1].id).unwrap().1,
+                        player_1_elo,
+                        player_2_elo,
                         &outcome,
                         &HALF_VALUE_GLICKO2_CONFIG
                     )
                 },
                 crate::startgg_v2::DecayState::QuaterValue => {
                     glicko2(
-                        &self.users.get(&t.standings[0].id).unwrap().1,
-                        &self.users.get(&t.standings[1].id).unwrap().1,
+                        player_1_elo,
+                        player_2_elo,
                         &outcome,
                         &QUARTER_VALUE_GLICKO2_CONFIG
                     )
                 },
             };
+
+
+            database.commit_elo_change(
+                t.standings[0].id,
+                t.standings[1].id,
+                *player_1_elo,
+                new_player_1,
+                crate::database::DatabasePlatformEnum::StartGG
+            ).await;
+
+            database.commit_elo_change(
+                t.standings[1].id,
+                t.standings[0].id,
+                *player_2_elo,
+                new_player_2,
+                crate::database::DatabasePlatformEnum::StartGG
+            ).await;
 
             let confidence_p1;
             let confidence_p2;

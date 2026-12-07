@@ -89,7 +89,7 @@ impl Database {
             .bind(rating.1.rating)
             .bind(rating.1.deviation)
             .bind(rating.1.volatility)
-            .bind(rating.1.rating - rating.1.deviation)
+            .bind(Database::get_true_elo(&rating.1))
             .bind(rating.0.0)
             .execute(&self.pool)
             .await
@@ -217,8 +217,6 @@ impl Database {
                     }
                 }
 
-                player_2_elo.confidence.update();
-
                 self.update_user_elo_information(DatabaseUserWithElo {
                     username: player_1_challonge.name.clone(),
                     elo:new_player_1,
@@ -244,7 +242,7 @@ impl Database {
         .bind(user.elo.rating)
         .bind(user.elo.deviation)
         .bind(user.elo.volatility)
-        .bind(user.elo.rating - user.elo.deviation)
+        .bind(Database::get_true_elo(&user.elo))
         .bind(user.confidence.0)
         .bind(user.startgg_uid)
         .execute(&self.pool)
@@ -273,8 +271,43 @@ impl Database {
             Err(_) => {
                 None
             },
-        }
+        }        
+    }
 
-        
+
+    pub async fn commit_elo_change(&self,user_id:i64,opponent_uid:i64,old_elo:Glicko2Rating,new_elo:Glicko2Rating,platform:DatabasePlatformEnum) {
+        sqlx::query::<Sqlite>
+        ("INSERT INTO EloHistoryTable (startgg_uid, elo_change, platform,other_player_uid) VALUES ($1,$2,$3,$4)")
+        .bind(user_id)
+        .bind(
+            Database::get_true_elo(&new_elo) - Database::get_true_elo(&old_elo)
+        )
+        .bind(platform.get())
+        .bind(opponent_uid)
+        .execute(&self.pool)
+        .await
+        .unwrap();
+    }
+
+
+
+    fn get_true_elo(v:&Glicko2Rating) -> f64 {
+        return v.rating - v.deviation
+    }
+}
+
+
+pub enum DatabasePlatformEnum {
+    StartGG,
+    Challonge
+}
+
+
+impl DatabasePlatformEnum {
+    pub fn get(&self) -> &'static str {
+        match self {
+            DatabasePlatformEnum::StartGG => "start",
+            DatabasePlatformEnum::Challonge => "challonge",
+        }
     }
 }
