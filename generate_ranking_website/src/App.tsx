@@ -114,7 +114,7 @@ function InspectUser(
                 </div>
                 <div className='w-1/2 h-8 relative '>
                     <a className='block float-left w-fit h-full bg-gray-800 rounded-tl-md rounded-tr-md mr-1 cursor-pointer'
-                        href='/'
+                        href='/FateRank'
                     >
                         <div className='pl-2 pr-2 pt-1'>
                                 Go Back
