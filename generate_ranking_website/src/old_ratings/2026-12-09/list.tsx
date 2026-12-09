@@ -43,7 +43,7 @@ export const rating_list:Array<UserRatingItem> = [
 
         {
             username: "Cykes_02",
-            elo: 2258.6706922429903,
+            elo: 2258.6903781387587,
             region: "NA",
             slug: "user/1aaf3e94",
             confidence: 20,
@@ -187,140 +187,140 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Cykes_02",
                 other_player_username:"Monkey :)",
-                elo_change: 3.3690732701647903,
+                elo_change: 3.3690336745589775,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"TomoA",
-                elo_change: 2.575283377397227,
+                elo_change: 2.5752606351488794,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 14.818398576579966,
+                elo_change: 14.818465140604076,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 16.076255868075805,
+                elo_change: 16.076360894368918,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Monkey :)",
-                elo_change: 4.461208641614576,
+                elo_change: 4.4611687418200745,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"TomoA",
-                elo_change: 4.018585843987694,
+                elo_change: 4.018520489169987,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 18.404296067397354,
+                elo_change: 18.404384260120878,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 20.554738254884796,
+                elo_change: 20.554892189388738,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Monkey :)",
-                elo_change: 6.378731965290626,
+                elo_change: 6.378695075337873,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"TomoA",
-                elo_change: 6.8656394208469465,
+                elo_change: 6.865480054121235,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 25.29498451673635,
+                elo_change: 25.29514223743763,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 29.90730192697538,
+                elo_change: 29.907607218092835,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Monkey :)",
-                elo_change: 10.657995536223552,
+                elo_change: 10.65798155980292,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"TomoA",
-                elo_change: 14.244911641456383,
+                elo_change: 14.244504468138075,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 43.788802105193554,
+                elo_change: 43.789267157696486,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 60.72009330201149,
+                elo_change: 60.72121902683239,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Monkey :)",
-                elo_change: 28.399426936931377,
+                elo_change: 28.39973181964524,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"TomoA",
-                elo_change: 55.861183437898035,
+                elo_change: 55.85985069509252,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 205.30532055503022,
+                elo_change: 205.31124654658424,
                 platform: "start"
             },
         
             {
                 player_username:"Cykes_02",
                 other_player_username:"Sonikun",
-                elo_change: 536.9684609982942,
+                elo_change: 536.9815662547967,
                 platform: "start"
             },
         
@@ -330,7 +330,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "KingofNinjas789",
-            elo: 1968.2520564657927,
+            elo: 1968.2759251506845,
             region: "NA",
             slug: "user/81cc3da6",
             confidence: 55,
@@ -570,224 +570,224 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 1.1178454174080343,
+                elo_change: 1.1176414662595562,
                 platform: "challonge"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"MysteryRacer21",
-                elo_change: 6.177494549849598,
+                elo_change: 6.1769467765129775,
                 platform: "challonge"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: 40.836151289797044,
+                elo_change: 40.834617788003015,
                 platform: "challonge"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: 33.119450600220944,
+                elo_change: 33.11812027049018,
                 platform: "challonge"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: 40.72302481401994,
-                platform: "challonge"
-            },
-        
-            {
-                player_username:"KingofNinjas789",
-                other_player_username:"BUMBACHUNGA",
-                elo_change: 7.726375791388364,
+                elo_change: 40.7212316967898,
                 platform: "challonge"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 7.540669511996384,
+                elo_change: 7.725274484654847,
+                platform: "challonge"
+            },
+        
+            {
+                player_username:"KingofNinjas789",
+                other_player_username:"BUMBACHUNGA",
+                elo_change: 7.5394368872021005,
                 platform: "challonge"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Monkey :)",
-                elo_change: 10.032208704563118,
+                elo_change: 10.031002035330857,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"NuclearTaco2042",
-                elo_change: 4.406352948092717,
+                elo_change: 4.405531664551518,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: 13.395264695388732,
+                elo_change: 13.393891066978313,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: -21.633850870405468,
+                elo_change: -21.63337482464408,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: 12.322803251057849,
+                elo_change: 12.321289802503316,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Monkey :)",
-                elo_change: 12.355907740724888,
+                elo_change: 12.354059797547507,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"NuclearTaco2042",
-                elo_change: 3.006345395503331,
+                elo_change: 3.0055636253650846,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: 13.344140089190205,
+                elo_change: 13.342147303469346,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: -25.545887981923443,
+                elo_change: -25.544823580900584,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: 11.324047459682788,
+                elo_change: 11.321986170466971,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sprite",
-                elo_change: 9.787240483949972,
+                elo_change: 9.78493048671612,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Gex",
-                elo_change: -30.672331556503195,
+                elo_change: -30.670510362439472,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Reilly",
-                elo_change: 12.588222139652771,
+                elo_change: 12.593673392044593,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: 15.996961142957389,
+                elo_change: 15.994137733367097,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Gex",
-                elo_change: 10.270637481910626,
+                elo_change: 10.26796727586975,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: 27.762509816974216,
+                elo_change: 27.75790219554051,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: -17.104503264425148,
+                elo_change: -17.104155813224224,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sprite",
-                elo_change: 16.42262542820049,
+                elo_change: 16.41800712499571,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Gex",
-                elo_change: -39.0850881952822,
+                elo_change: -39.08136396276018,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Reilly",
-                elo_change: 16.88715669027397,
+                elo_change: 16.881659467010195,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"TomoA",
-                elo_change: 7.533356969510578,
+                elo_change: 7.5307339508585756,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Gex",
-                elo_change: 11.67900724395804,
+                elo_change: 11.674003486631591,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: 34.99293159845547,
+                elo_change: 34.981894811827715,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Sonikun",
-                elo_change: -22.90553602849377,
+                elo_change: -22.9060998302366,
                 platform: "start"
             },
         
             {
                 player_username:"KingofNinjas789",
                 other_player_username:"Rodimus Prime",
-                elo_change: 2.140721781153843,
+                elo_change: 2.2128014369577613,
                 platform: "start"
             },
         
@@ -958,7 +958,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Sonikun",
-            elo: 1875.5990371048597,
+            elo: 1875.6192823254814,
             region: "NA",
             slug: "user/2d529950",
             confidence: 100,
@@ -1164,476 +1164,476 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Sonikun",
                 other_player_username:"Neptastic",
-                elo_change: 5.253019177307351,
+                elo_change: 5.252672946571238,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Oguri Cap",
-                elo_change: 2.6570933563757535,
+                elo_change: 2.65799712322746,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Anima",
-                elo_change: 11.266380373689572,
+                elo_change: 11.265640809984234,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"MysteryRacer21",
-                elo_change: -23.28010519565828,
+                elo_change: -23.28015805710038,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: -35.72901544700835,
+                elo_change: -35.728405519514126,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Anima",
-                elo_change: 4.116607478883907,
+                elo_change: 4.116218608002555,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"MysteryRacer21",
-                elo_change: 6.644541479483678,
+                elo_change: 6.644252580977991,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"MysteryRacer21",
-                elo_change: 8.975967338619967,
+                elo_change: 8.974966088657084,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: -28.0126333651574,
+                elo_change: -28.011978132098193,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: -34.705074882353756,
+                elo_change: -34.7041371638968,
                 platform: "challonge"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Yui",
-                elo_change: 5.477928286085216,
+                elo_change: 5.477434739349064,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"E2DEKU",
-                elo_change: 2.3536112057777245,
+                elo_change: 2.35499120876716,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"thechriss2004s",
-                elo_change: 2.8523730747524496,
+                elo_change: 2.852072154564894,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Mastrcheap",
-                elo_change: 4.181079975571947,
+                elo_change: 4.180887214508857,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -3.8760330672180316,
+                elo_change: -3.8759958175842257,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 12.849118791587443,
+                elo_change: 12.848748251553161,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -3.992664883490079,
+                elo_change: -3.9926282211545185,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Yui",
-                elo_change: 6.21067655940783,
+                elo_change: 6.2101203991985585,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"E2DEKU",
-                elo_change: 2.6992376885568774,
+                elo_change: 2.7006616437827233,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"thechriss2004s",
-                elo_change: 2.965699244775351,
+                elo_change: 2.965380613674597,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Mastrcheap",
-                elo_change: 4.592648194278354,
+                elo_change: 4.5924297572632895,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -4.124519917123507,
+                elo_change: -4.124477945605804,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 13.327211873554006,
+                elo_change: 13.32674048613012,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -4.3069114947411435,
+                elo_change: -4.3068708462978975,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Yui",
-                elo_change: 7.157547126791087,
+                elo_change: 7.156901627038678,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"E2DEKU",
-                elo_change: 3.145276347244817,
+                elo_change: 3.146655664446598,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"thechriss2004s",
-                elo_change: 3.0219172503209393,
+                elo_change: 3.021575213404958,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Mastrcheap",
-                elo_change: 4.972450854411363,
+                elo_change: 4.972194582165912,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -4.595892863768313,
+                elo_change: -4.595844689994692,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 13.940635755317771,
+                elo_change: 13.940022690140722,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -4.933660509585252,
+                elo_change: -4.9336149989719615,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Yui",
-                elo_change: 8.4012401698767,
+                elo_change: 8.400454873176841,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"E2DEKU",
-                elo_change: 3.726894162466351,
+                elo_change: 3.7280169767836924,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"thechriss2004s",
-                elo_change: 2.934499777821884,
+                elo_change: 2.9341264096055966,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Mastrcheap",
-                elo_change: 4.935851604815525,
+                elo_change: 4.935539072784195,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -5.690307632698705,
+                elo_change: -5.690248489696387,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 14.720779920927498,
+                elo_change: 14.719950753071089,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -6.5826866228753715,
+                elo_change: -6.582634514095162,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Yui",
-                elo_change: 10.000597522388261,
+                elo_change: 9.999570856812625,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"E2DEKU",
-                elo_change: 4.4545005936399775,
+                elo_change: 4.454855040912889,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"thechriss2004s",
-                elo_change: 2.603158701454049,
+                elo_change: 2.602743597930157,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Mastrcheap",
-                elo_change: 2.6482706713265998,
+                elo_change: 2.6479472022385835,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -10.399441968633027,
+                elo_change: -10.399330005423053,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 15.733603644631785,
+                elo_change: 15.732445973727863,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Cykes_02",
-                elo_change: -20.112440523733994,
+                elo_change: -20.112263658058737,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Fish Liquor",
-                elo_change: 1.1765572255815187,
+                elo_change: 1.1780710671446286,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 17.16952644103003,
+                elo_change: 17.16834303630776,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: -18.599806199874365,
+                elo_change: -18.600362442282858,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"LuchikaDRS",
-                elo_change: 17.44548143175416,
+                elo_change: 17.443896035098078,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Serene Smile",
-                elo_change: -27.94442539955412,
+                elo_change: -27.9442159480584,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Zarlet",
-                elo_change: 2.3281261636932413,
+                elo_change: 2.32783457200685,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Gex",
-                elo_change: 6.981295528712053,
+                elo_change: 6.980511569060127,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 3.059427497774095,
+                elo_change: 3.0591341544577517,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"E2DEKU",
-                elo_change: 4.588310634112759,
+                elo_change: 4.587450948377182,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Serene Smile",
-                elo_change: 4.7872587015046975,
+                elo_change: 4.786469844110798,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Serene Smile",
-                elo_change: 5.508591102208811,
+                elo_change: 5.5076102612567865,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Zarlet",
-                elo_change: 3.217334896197144,
+                elo_change: 3.216801448565775,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Reilly",
-                elo_change: 11.349712220487618,
+                elo_change: 11.360183661310884,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"TomoA",
-                elo_change: 14.006851498700826,
+                elo_change: 14.006277004745016,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Gex",
-                elo_change: 8.004388181429022,
+                elo_change: 8.003675211054997,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: -22.755689567694617,
+                elo_change: -22.753909940503036,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: 20.17003211624524,
+                elo_change: 20.170924159941478,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Zarlet",
-                elo_change: 5.488689196592759,
+                elo_change: 5.488178901187666,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Reilly",
-                elo_change: 14.803535865994263,
+                elo_change: 14.814028981541924,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"TomoA",
-                elo_change: 13.396127935647655,
+                elo_change: 13.396351953551857,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"Gex",
-                elo_change: 9.190657465195727,
+                elo_change: 9.190372880517543,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: -25.63001637759885,
+                elo_change: -25.62637655365711,
                 platform: "start"
             },
         
             {
                 player_username:"Sonikun",
                 other_player_username:"KingofNinjas789",
-                elo_change: 25.966058946344447,
+                elo_change: 25.97042264650554,
                 platform: "start"
             },
         
@@ -1881,7 +1881,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "LuchikaDRS",
-            elo: 1875.5386986008164,
+            elo: 1875.5543970619874,
             region: "NA",
             slug: "user/d6c43847",
             confidence: 42,
@@ -2121,203 +2121,203 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 0.24064389202430903,
+                elo_change: 0.24059247656805383,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 0.24468728791885042,
+                elo_change: 0.2446339386467571,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Mastrcheap",
-                elo_change: 8.307413277567093,
+                elo_change: 8.307325043605033,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Burnt Bread",
-                elo_change: 20.37880357102381,
+                elo_change: 20.380620901227985,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -14.488208781878484,
+                elo_change: -14.487985760637912,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 0.4301675064414212,
+                elo_change: 0.43011331975094436,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 0.4420502098562338,
+                elo_change: 0.4419934388645288,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Mastrcheap",
-                elo_change: 9.487990809654548,
+                elo_change: 9.48795042272468,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Burnt Bread",
-                elo_change: 22.63777092444934,
+                elo_change: 22.639621871702502,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -15.929970670235434,
+                elo_change: -15.929610857087255,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 0.6977809511117812,
+                elo_change: 0.6977237568094097,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 0.7230226776607651,
+                elo_change: 0.7229619779125187,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Mastrcheap",
-                elo_change: 10.979017880677247,
+                elo_change: 10.979037625137607,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Burnt Bread",
-                elo_change: 25.46820096386682,
+                elo_change: 25.470000572016488,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -17.776603775551393,
+                elo_change: -17.77604072174927,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 1.0908989099134487,
+                elo_change: 1.090838835812292,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 1.140589085014426,
+                elo_change: 1.1405241807667608,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Mastrcheap",
-                elo_change: 12.23940485508524,
+                elo_change: 12.239458405038931,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Burnt Bread",
-                elo_change: 28.506007453039956,
+                elo_change: 28.50750768283433,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -20.08879795961002,
+                elo_change: -20.08792923046144,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 1.6788302805775857,
+                elo_change: 1.678767287929304,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Chopsuey",
-                elo_change: 1.775804595823729,
+                elo_change: 1.7757347954700435,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Mastrcheap",
-                elo_change: 7.5561408058431425,
+                elo_change: 7.555977686948381,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Burnt Bread",
-                elo_change: 28.350593612177363,
+                elo_change: 28.3508846148286,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -22.949674217424445,
+                elo_change: -22.948399854536774,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -27.082238499806408,
+                elo_change: -27.080709186045624,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Fish Liquor",
-                elo_change: 3.957366827874921,
+                elo_change: 3.9572878851977293,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: 47.263110454631715,
+                elo_change: 47.265069448630584,
                 platform: "start"
             },
         
             {
                 player_username:"LuchikaDRS",
                 other_player_username:"Sonikun",
-                elo_change: -30.47498792088618,
+                elo_change: -30.472437089892765,
                 platform: "start"
             },
         
@@ -2868,7 +2868,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Burnt Bread",
-            elo: 1849.6076257502857,
+            elo: 1849.66120528003,
             region: "UNK",
             slug: "user/c8f8515c",
             confidence: 29,
@@ -3010,203 +3010,203 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LitAtNightShow",
-                elo_change: 5.123446803156867,
+                elo_change: 5.131016934608169,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Oguri Cap",
-                elo_change: 2.2660632720894682,
+                elo_change: 2.265900590523188,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Serene Smile",
-                elo_change: 7.296014402909805,
+                elo_change: 7.294083213834483,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 13.299704482157722,
+                elo_change: 13.296652488940254,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LuchikaDRS",
-                elo_change: -21.186750737081866,
+                elo_change: -21.18699677700829,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LitAtNightShow",
-                elo_change: 6.146574704460136,
+                elo_change: 6.156174871620124,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Oguri Cap",
-                elo_change: 2.521915078199072,
+                elo_change: 2.5216676910711158,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Serene Smile",
-                elo_change: 9.529436136788718,
+                elo_change: 9.52721078681543,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 16.909985237105502,
+                elo_change: 16.906477098382084,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LuchikaDRS",
-                elo_change: -24.881439408485903,
+                elo_change: -24.881653839910086,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LitAtNightShow",
-                elo_change: 7.788521939592783,
+                elo_change: 7.801071809311225,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Oguri Cap",
-                elo_change: 2.951748807225613,
+                elo_change: 2.951411587403527,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Serene Smile",
-                elo_change: 13.479511347844664,
+                elo_change: 13.477003142844978,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 23.20348576495735,
+                elo_change: 23.199553733064022,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LuchikaDRS",
-                elo_change: -30.58740937786365,
+                elo_change: -30.587689822403263,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LitAtNightShow",
-                elo_change: 10.777527681078254,
+                elo_change: 10.794498820802119,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Oguri Cap",
-                elo_change: 3.755129782764925,
+                elo_change: 3.754727252597604,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Serene Smile",
-                elo_change: 21.73167860794092,
+                elo_change: 21.72924208364043,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 36.33734860398158,
+                elo_change: 36.33357806649792,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LuchikaDRS",
-                elo_change: -39.97262686927138,
+                elo_change: -39.97328015275775,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LitAtNightShow",
-                elo_change: 17.65886417079105,
+                elo_change: 17.681671705942335,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Oguri Cap",
-                elo_change: 5.662636383354311,
+                elo_change: 5.662406235686603,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Serene Smile",
-                elo_change: 44.973318160260305,
+                elo_change: 44.9733751032486,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 74.8747662886617,
+                elo_change: 74.87532631489421,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"LuchikaDRS",
-                elo_change: -52.20873309707349,
+                elo_change: -52.20962679825561,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 120.77154589538736,
+                elo_change: 120.77279100344435,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"Sprite",
-                elo_change: 121.62840143797666,
+                elo_change: 121.62968119192442,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: -129.76631789804173,
+                elo_change: -129.76578944931316,
                 platform: "start"
             },
         
             {
                 player_username:"Burnt Bread",
                 other_player_username:"TomoA",
-                elo_change: 429.52327814941896,
+                elo_change: 429.53072039258086,
                 platform: "start"
             },
         
@@ -3757,7 +3757,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "TomoA",
-            elo: 1733.8381246180347,
+            elo: 1733.856197763076,
             region: "NA",
             slug: "user/416ca15a",
             confidence: 39,
@@ -3939,273 +3939,273 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"TomoA",
                 other_player_username:"Raich",
-                elo_change: 16.25474413500615,
+                elo_change: 16.254317502711274,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"thechriss2004s",
-                elo_change: 9.114838237627055,
+                elo_change: 9.114480845693151,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -12.171053253395712,
+                elo_change: -12.170631693252517,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Raich",
-                elo_change: 16.619504893707244,
+                elo_change: 16.618957000410774,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: 26.19583237665597,
+                elo_change: 26.19692308687013,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -11.374024397646508,
+                elo_change: -11.373522939354189,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Raich",
-                elo_change: 21.07387593305384,
+                elo_change: 21.073354833278245,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"thechriss2004s",
-                elo_change: 14.94597136370703,
+                elo_change: 14.945505613694422,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -12.838340400113339,
+                elo_change: -12.837614013011944,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Raich",
-                elo_change: 23.889110380494458,
+                elo_change: 23.8884307262515,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: 35.47460229229432,
+                elo_change: 35.476239760456565,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -11.279536814564608,
+                elo_change: -11.27871333394637,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Cykes_02",
-                elo_change: -1.5572874137410508,
+                elo_change: -1.557279515634491,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -10.740723694865437,
+                elo_change: -10.739460617739496,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Cykes_02",
-                elo_change: -1.8757394660426598,
+                elo_change: -1.8757194415145477,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -12.197753554872406,
+                elo_change: -12.196440010290871,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Cykes_02",
-                elo_change: -2.4260407798274173,
+                elo_change: -2.4259979206929074,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -14.385513681346083,
+                elo_change: -14.384240102719104,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Cykes_02",
-                elo_change: -3.578541197354525,
+                elo_change: -3.5784522893807207,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -18.186866447191278,
+                elo_change: -18.185907916350743,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Cykes_02",
-                elo_change: -7.57982837184386,
+                elo_change: -7.5796334223036865,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -26.95974377021821,
+                elo_change: -26.96004729731885,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Intimidaving",
-                elo_change: 29.185510626351515,
+                elo_change: 29.185029426403844,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -32.09736228208226,
+                elo_change: -32.09779944644856,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Oguri Cap",
-                elo_change: 5.364379562201293,
+                elo_change: 5.364101840897547,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 15.125708539188281,
+                elo_change: 15.126117673466752,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Sprite",
-                elo_change: 28.876717528970175,
+                elo_change: 28.87685389375565,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: 45.584400448892666,
+                elo_change: 45.58455623151781,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Burnt Bread",
-                elo_change: -47.035191603713656,
+                elo_change: -47.03638696954795,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Yanase Koi",
-                elo_change: 8.094066831977898,
+                elo_change: 8.093667120701411,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Night",
-                elo_change: 52.38910801929478,
+                elo_change: 52.388256117361834,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Sonikun",
-                elo_change: -28.65792525815641,
+                elo_change: -28.65759427556395,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Sprite",
-                elo_change: 65.01470399721893,
+                elo_change: 65.01425301733161,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -42.61879412228609,
+                elo_change: -42.6146799471735,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Yanase Koi",
-                elo_change: 20.706632243621698,
+                elo_change: 20.705784822375335,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Night",
-                elo_change: 169.77846401843,
+                elo_change: 169.77798705348755,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Sonikun",
-                elo_change: -36.15245125649358,
+                elo_change: -36.15425985465663,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"Sprite",
-                elo_change: 318.71125863042334,
+                elo_change: 318.7220467234988,
                 platform: "start"
             },
         
             {
                 player_username:"TomoA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -4.848587675326826,
+                elo_change: -4.846284520187282,
                 platform: "start"
             },
         
@@ -4215,7 +4215,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Reilly",
-            elo: 1719.0980658222727,
+            elo: 1719.2764564081606,
             region: "NA",
             slug: "user/6c5e9735",
             confidence: 30,
@@ -4373,140 +4373,140 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Reilly",
                 other_player_username:"coolcalmsam",
-                elo_change: 3.97660181950846,
+                elo_change: 3.9731157805692874,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"NepGear",
-                elo_change: 9.663177098035248,
+                elo_change: 9.653739007366084,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"coolcalmsam",
-                elo_change: 4.898889072487464,
+                elo_change: 4.894111822627792,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"NepGear",
-                elo_change: 10.03306025483289,
+                elo_change: 10.021944679820308,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"coolcalmsam",
-                elo_change: 6.22743585399553,
+                elo_change: 6.220588466430854,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"NepGear",
-                elo_change: 9.862253231085788,
+                elo_change: 9.849604993752791,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"coolcalmsam",
-                elo_change: 8.271821330681405,
+                elo_change: 8.261410292787332,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"NepGear",
-                elo_change: 8.040110352994361,
+                elo_change: 8.027670502151523,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"coolcalmsam",
-                elo_change: 11.669006692694666,
+                elo_change: 11.652179041255295,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"NepGear",
-                elo_change: 3.4417010175509404,
+                elo_change: 3.4344553908313173,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 16.267024886256877,
+                elo_change: 16.23548749937504,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"Sonikun",
-                elo_change: -13.408052481088816,
+                elo_change: -13.412461500214476,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"Rodimus Prime",
-                elo_change: 5.088444832865662,
+                elo_change: 5.223591737445304,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"Monkey :)",
-                elo_change: 31.794731953677,
+                elo_change: 31.762860706967786,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"KingofNinjas789",
-                elo_change: -16.10543911113041,
+                elo_change: -16.10809670686922,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 24.55605650006146,
+                elo_change: 24.52043647781875,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"Sonikun",
-                elo_change: -18.849666430107845,
+                elo_change: -18.85542578816535,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"Rodimus Prime",
-                elo_change: 8.490279061895535,
+                elo_change: 8.736502785662424,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"Monkey :)",
-                elo_change: 43.38439432899531,
+                elo_change: 43.38427225430564,
                 platform: "start"
             },
         
             {
                 player_username:"Reilly",
                 other_player_username:"KingofNinjas789",
-                elo_change: -22.687439819939527,
+                elo_change: -22.6832064126786,
                 platform: "start"
             },
         
@@ -4736,7 +4736,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Pokke",
-            elo: 1683.8847026181966,
+            elo: 1685.3336607327128,
             region: "NA",
             slug: "user/a15d56a9",
             confidence: 5,
@@ -4755,16 +4755,16 @@ export const rating_list:Array<UserRatingItem> = [
         {
             winner_name:"Pokke",
             winner_score:3,
-            loser_name:"Ceasar little",
-            loser_score:1
+            loser_name:"Lavender",
+            loser_score:2
         },
 
         
         {
             winner_name:"Pokke",
             winner_score:3,
-            loser_name:"Lavender",
-            loser_score:2
+            loser_name:"Ceasar little",
+            loser_score:1
         },
 
         
@@ -4848,28 +4848,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Pokke",
                 other_player_username:"E30",
-                elo_change: 60.864985359266484,
+                elo_change: 60.693480754178836,
                 platform: "start"
             },
         
             {
                 player_username:"Pokke",
                 other_player_username:"Yat0ro",
-                elo_change: 56.155995332727116,
+                elo_change: 55.57236728120597,
                 platform: "start"
             },
         
             {
                 player_username:"Pokke",
                 other_player_username:"Ceasar little",
-                elo_change: 52.8442011220593,
+                elo_change: 52.37777502935023,
                 platform: "start"
             },
         
             {
                 player_username:"Pokke",
                 other_player_username:"Lavender",
-                elo_change: 142.02759095495435,
+                elo_change: 144.69810781878846,
                 platform: "start"
             },
         
@@ -4886,7 +4886,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Raich",
-            elo: 1682.4202944613542,
+            elo: 1682.424398582965,
             region: "NA",
             slug: "user/792c29de",
             confidence: 53,
@@ -5058,84 +5058,84 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Raich",
                 other_player_username:"TomoA",
-                elo_change: -12.962145777641126,
+                elo_change: -12.9615218588458,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"Woe90",
-                elo_change: 8.541258073121753,
+                elo_change: 8.541180212095469,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"RNGG",
-                elo_change: 11.881748085999561,
+                elo_change: 11.881660916970759,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"NuclearTaco2042",
-                elo_change: 9.753430301967683,
+                elo_change: 9.75352881650906,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"Monkey :)",
-                elo_change: 17.015084060167283,
+                elo_change: 17.015592359525726,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"TomoA",
-                elo_change: -12.934617021728627,
+                elo_change: -12.933884358934165,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"TomoA",
-                elo_change: -15.357357163369898,
+                elo_change: -15.356573443354364,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"Woe90",
-                elo_change: 6.527116000578644,
+                elo_change: 6.527090103573073,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"RNGG",
-                elo_change: 6.660485619155679,
+                elo_change: 6.660458741957882,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"NuclearTaco2042",
-                elo_change: 6.7997106864038415,
+                elo_change: 6.799682776273357,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"Monkey :)",
-                elo_change: 19.44435022730795,
+                elo_change: 19.445020653241272,
                 platform: "start"
             },
         
             {
                 player_username:"Raich",
                 other_player_username:"TomoA",
-                elo_change: -16.107221153863748,
+                elo_change: -16.106288859302367,
                 platform: "start"
             },
         
@@ -5432,7 +5432,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Monkey :)",
-            elo: 1679.0328947062692,
+            elo: 1679.0459346286814,
             region: "NA",
             slug: "user/40a2c783",
             confidence: 35,
@@ -5598,182 +5598,182 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Monkey :)",
                 other_player_username:"Troggz93",
-                elo_change: 8.048268285656832,
+                elo_change: 8.047966820815418,
                 platform: "challonge"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Serene Smile",
-                elo_change: 27.39984596846989,
+                elo_change: 27.39996255052597,
                 platform: "challonge"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"KingofNinjas789",
-                elo_change: -11.25124815738468,
+                elo_change: -11.25053420526865,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"EX Falchion",
-                elo_change: 6.791730931410939,
+                elo_change: 6.791459824385356,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"YOGAMEWIZARD",
-                elo_change: 8.903244937326008,
+                elo_change: 8.903017191193157,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"thechriss2004s",
-                elo_change: 18.670238224938885,
+                elo_change: 18.669886271088217,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Raich",
-                elo_change: -22.629876891760205,
+                elo_change: -22.63087058181077,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"KingofNinjas789",
-                elo_change: -14.580715542745793,
+                elo_change: -14.579591429015636,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"EX Falchion",
-                elo_change: 3.141537559115932,
+                elo_change: 3.1413503674182266,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"YOGAMEWIZARD",
-                elo_change: 11.56980007737775,
+                elo_change: 11.569448379005962,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"thechriss2004s",
-                elo_change: 24.572996443359216,
+                elo_change: 24.57235169146861,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Raich",
-                elo_change: -28.821178459772,
+                elo_change: -28.82264578312629,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Cykes_02",
-                elo_change: -2.0104902473087805,
+                elo_change: -2.010466994063563,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Yellow_SB2",
-                elo_change: 14.217266887030746,
+                elo_change: 14.216908133449351,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Cykes_02",
-                elo_change: -2.2657775182035493,
+                elo_change: -2.2657529274206354,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Yellow_SB2",
-                elo_change: 16.291368208237145,
+                elo_change: 16.290914732544707,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Cykes_02",
-                elo_change: -2.6689303463322176,
+                elo_change: -2.6689041583185826,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Yellow_SB2",
-                elo_change: 18.89051586930259,
+                elo_change: 18.88992543624363,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Cykes_02",
-                elo_change: -3.4351289696055574,
+                elo_change: -3.4351018821571415,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Yellow_SB2",
-                elo_change: 21.690208168108256,
+                elo_change: 21.689423811808865,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Cykes_02",
-                elo_change: -5.731942314433809,
+                elo_change: -5.731932684021558,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Yellow_SB2",
-                elo_change: 20.56481129991971,
+                elo_change: 20.56385704846207,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Night",
-                elo_change: 60.17573457669096,
+                elo_change: 60.17417501504178,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Reilly",
-                elo_change: -32.99946555556221,
+                elo_change: -32.97962727813683,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Night",
-                elo_change: 88.31340474948684,
+                elo_change: 88.31341808194065,
                 platform: "start"
             },
         
             {
                 player_username:"Monkey :)",
                 other_player_username:"Reilly",
-                elo_change: -35.25335933761721,
+                elo_change: -35.25273866393445,
                 platform: "start"
             },
         
@@ -5996,7 +5996,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Chosen Undead",
-            elo: 1665.1913918401024,
+            elo: 1665.764352853998,
             region: "NA",
             slug: "user/88f2eca3",
             confidence: 5,
@@ -6108,35 +6108,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Chosen Undead",
                 other_player_username:"Lucy the Lamia",
-                elo_change: 36.15806607415561,
+                elo_change: 36.35479323965751,
                 platform: "start"
             },
         
             {
                 player_username:"Chosen Undead",
                 other_player_username:"Zarlet",
-                elo_change: 14.490945782567678,
+                elo_change: 14.456317432486003,
                 platform: "start"
             },
         
             {
                 player_username:"Chosen Undead",
                 other_player_username:"Jay314",
-                elo_change: 66.35275067310363,
+                elo_change: 66.6891607210514,
                 platform: "start"
             },
         
             {
                 player_username:"Chosen Undead",
                 other_player_username:"jadestar63",
-                elo_change: 168.91714173892183,
+                elo_change: 168.8617618814028,
                 platform: "start"
             },
         
             {
                 player_username:"Chosen Undead",
                 other_player_username:"Fish Liquor",
-                elo_change: 229.27248757135362,
+                elo_change: 229.40231957940023,
                 platform: "start"
             },
         
@@ -6281,7 +6281,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Yui",
-            elo: 1643.2094416882017,
+            elo: 1643.2138320300694,
             region: "NA",
             slug: "user/d52d4bc0",
             confidence: 24,
@@ -6431,63 +6431,63 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Yui",
                 other_player_username:"Sonikun",
-                elo_change: -8.085441946873061,
+                elo_change: -8.08495868362138,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Mahihkan Sky",
-                elo_change: 8.783216227827552,
+                elo_change: 8.783198388676738,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Sonikun",
-                elo_change: -9.450799638110766,
+                elo_change: -9.450200626981541,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Mahihkan Sky",
-                elo_change: 10.327357760574841,
+                elo_change: 10.327333671373708,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Sonikun",
-                elo_change: -11.293388047253075,
+                elo_change: -11.292612861173666,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Mahihkan Sky",
-                elo_change: 12.498616399756429,
+                elo_change: 12.498586383046813,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Sonikun",
-                elo_change: -13.84191946073338,
+                elo_change: -13.840856348391526,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Mahihkan Sky",
-                elo_change: 15.732647073863973,
+                elo_change: 15.73261744193519,
                 platform: "start"
             },
         
             {
                 player_username:"Yui",
                 other_player_username:"Sonikun",
-                elo_change: -17.363927620166123,
+                elo_change: -17.362356274110198,
                 platform: "start"
             },
         
@@ -7055,7 +7055,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Hachi",
-            elo: 1630.118910010061,
+            elo: 1630.1290527964354,
             region: "NA",
             slug: "user/6ab1f2a8",
             confidence: 9,
@@ -7157,7 +7157,7 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Hachi",
                 other_player_username:"Oguri Cap",
-                elo_change: 43.60030086601296,
+                elo_change: 43.6104436523874,
                 platform: "challonge"
             },
         
@@ -7753,12 +7753,414 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "BXR",
+            elo: 1612.1214804385977,
+            region: "NA",
+            slug: "user/5106f940",
+            confidence: 25,
+            position: 26,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"jadestar63",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"SpicyChedderJack",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"SpicyChedderJack",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:10,
+            loser_name:"SpicyChedderJack",
+            loser_score:3
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"SpicyChedderJack",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"Mcintosh2002",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"Shadowpelt",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"Kirabo",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"LilSoonerFanInMO",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"BeanutButterBud",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"BeanutButterBud",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"Squidlebit",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"Sonickick",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"Rodimus Prime",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"BXR",
+            winner_score:3,
+            loser_name:"AdamantAutumn_9",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "SpicyChedderJack",
+            rival_wins: 4,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"BXR",
+                            winner_score:3,
+                            loser_name:"SpicyChedderJack",
+                            loser_score:0
+                        },
+                
+                        
+                        {
+                            winner_name:"BXR",
+                            winner_score:3,
+                            loser_name:"SpicyChedderJack",
+                            loser_score:0
+                        },
+                
+                        
+                        {
+                            winner_name:"BXR",
+                            winner_score:10,
+                            loser_name:"SpicyChedderJack",
+                            loser_score:3
+                        },
+                
+                        
+            ]
+            },
+
+            
+            {
+            rival_name: "Shadowpelt",
+            rival_wins: 2,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"BXR",
+                            winner_score:3,
+                            loser_name:"Shadowpelt",
+                            loser_score:0
+                        },
+                
+                        
+                        {
+                            winner_name:"BXR",
+                            winner_score:3,
+                            loser_name:"Shadowpelt",
+                            loser_score:0
+                        },
+                
+                        
+            ]
+            },
+
+            
+            {
+            rival_name: "BeanutButterBud",
+            rival_wins: 2,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"BXR",
+                            winner_score:3,
+                            loser_name:"BeanutButterBud",
+                            loser_score:0
+                        },
+                
+                        
+                        {
+                            winner_name:"BXR",
+                            winner_score:3,
+                            loser_name:"BeanutButterBud",
+                            loser_score:0
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"BXR",
+                other_player_username:"Sonickick",
+                elo_change: 12.991170398516033,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"SpicyChedderJack",
+                elo_change: 19.701644106222147,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"SpicyChedderJack",
+                elo_change: 24.769549483238507,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"TvError",
+                elo_change: 5.939765139349902,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Lavender",
+                elo_change: -42.7269732894606,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Rodimus Prime",
+                elo_change: 16.950095276668662,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"LilSoonerFanInMO",
+                elo_change: 7.518652289220881,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Lavender",
+                elo_change: -52.38951975798568,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"SpicyChedderJack",
+                elo_change: 30.649834851375545,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"AdamantAutumn_9",
+                elo_change: 7.829257946399821,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Kirabo",
+                elo_change: 21.501035897753127,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Squidlebit",
+                elo_change: 23.705287801376244,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"SpicyChedderJack",
+                elo_change: 30.299078793368835,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"BeanutButterBud",
+                elo_change: 33.86786075591226,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"BrazenWhiteRose",
+                elo_change: -58.82864952532077,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Forgoten",
+                elo_change: 8.129716264312492,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Night",
+                elo_change: -14.307061550329308,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Forgoten",
+                elo_change: 9.335046162581648,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"jadestar63",
+                elo_change: 100.7593259437217,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Shyoshiguy",
+                elo_change: -97.52846367914117,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Mcintosh2002",
+                elo_change: 67.92294467975398,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"jadestar63",
+                elo_change: -113.17341306592743,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"BeanutButterBud",
+                elo_change: 64.59908848281884,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Shadowpelt",
+                elo_change: 132.61427684585465,
+                platform: "start"
+            },
+        
+            {
+                player_username:"BXR",
+                other_player_username:"Shadowpelt",
+                elo_change: 221.99193018831738,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "DreemWyvern",
             elo: 1607.55174252645,
             region: "NA",
             slug: "user/3e6d4bda",
             confidence: 9,
-            position: 26,
+            position: 27,
             player_info: {
                 best_wins: [
                     
@@ -7976,7 +8378,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/73e8d816",
             confidence: 9,
-            position: 27,
+            position: 28,
             player_info: {
                 best_wins: [
                     
@@ -8160,7 +8562,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/df0d8159",
             confidence: 16,
-            position: 28,
+            position: 29,
             player_info: {
                 best_wins: [
                     
@@ -8409,7 +8811,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/ff2f0dc4",
             confidence: 4,
-            position: 29,
+            position: 30,
             player_info: {
                 best_wins: [
                     
@@ -8539,143 +8941,8 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "Panther",
-            elo: 1598.4314121730897,
-            region: "NA",
-            slug: "user/b5d54e8c",
-            confidence: 4,
-            position: 30,
-            player_info: {
-                best_wins: [
-                    
-        {
-            winner_name:"Panther",
-            winner_score:3,
-            loser_name:"Lukiro",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Panther",
-            winner_score:3,
-            loser_name:"PMXHOMIE",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Panther",
-            winner_score:3,
-            loser_name:"Muerto",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Panther",
-            winner_score:3,
-            loser_name:"Johnny Tatsumi",
-            loser_score:0
-        },
-
-        
-                ],
-                rivals: [
-                    
-            {
-            rival_name: "Muerto",
-            rival_wins: 1,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Panther",
-                            winner_score:3,
-                            loser_name:"Muerto",
-                            loser_score:1
-                        },
-                
-                        
-            ]
-            },
-
-            
-            {
-            rival_name: "PMXHOMIE",
-            rival_wins: 1,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Panther",
-                            winner_score:3,
-                            loser_name:"PMXHOMIE",
-                            loser_score:1
-                        },
-                
-                        
-            ]
-            },
-
-            
-            {
-            rival_name: "Lukiro",
-            rival_wins: 1,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Panther",
-                            winner_score:3,
-                            loser_name:"Lukiro",
-                            loser_score:0
-                        },
-                
-                        
-            ]
-            },
-
-            
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Panther",
-                other_player_username:"Johnny Tatsumi",
-                elo_change: 57.291040908792866,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Panther",
-                other_player_username:"Lukiro",
-                elo_change: 96.71671108380383,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Panther",
-                other_player_username:"PMXHOMIE",
-                elo_change: 72.4317303313037,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Panther",
-                other_player_username:"Muerto",
-                elo_change: 221.99192984918932,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "BrazenWhiteRose",
-            elo: 1597.4615787530638,
+            elo: 1598.7012666778762,
             region: "UNK",
             slug: "user/765c53cc",
             confidence: 9,
@@ -8793,21 +9060,21 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"BrazenWhiteRose",
                 other_player_username:"Forgoten",
-                elo_change: 8.209956864588094,
+                elo_change: 8.25136855398091,
                 platform: "start"
             },
         
             {
                 player_username:"BrazenWhiteRose",
                 other_player_username:"LilSoonerFanInMO",
-                elo_change: 15.620859204701901,
+                elo_change: 15.882358182142525,
                 platform: "start"
             },
         
             {
                 player_username:"BrazenWhiteRose",
                 other_player_username:"Lavender",
-                elo_change: 53.56328778534203,
+                elo_change: 54.500065043321,
                 platform: "start"
             },
         
@@ -8858,12 +9125,147 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "Panther",
+            elo: 1598.4313806417106,
+            region: "NA",
+            slug: "user/b5d54e8c",
+            confidence: 4,
+            position: 32,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"Panther",
+            winner_score:3,
+            loser_name:"Lukiro",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Panther",
+            winner_score:3,
+            loser_name:"PMXHOMIE",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"Panther",
+            winner_score:3,
+            loser_name:"Muerto",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"Panther",
+            winner_score:3,
+            loser_name:"Johnny Tatsumi",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "Muerto",
+            rival_wins: 1,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"Panther",
+                            winner_score:3,
+                            loser_name:"Muerto",
+                            loser_score:1
+                        },
+                
+                        
+            ]
+            },
+
+            
+            {
+            rival_name: "PMXHOMIE",
+            rival_wins: 1,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"Panther",
+                            winner_score:3,
+                            loser_name:"PMXHOMIE",
+                            loser_score:1
+                        },
+                
+                        
+            ]
+            },
+
+            
+            {
+            rival_name: "Lukiro",
+            rival_wins: 1,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"Panther",
+                            winner_score:3,
+                            loser_name:"Lukiro",
+                            loser_score:0
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"Panther",
+                other_player_username:"Johnny Tatsumi",
+                elo_change: 57.29101992422716,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Panther",
+                other_player_username:"Lukiro",
+                elo_change: 96.71670777648865,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Panther",
+                other_player_username:"PMXHOMIE",
+                elo_change: 72.43172275267739,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Panther",
+                other_player_username:"Muerto",
+                elo_change: 221.99193018831738,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "Mastrcheap",
-            elo: 1596.7663692328329,
+            elo: 1596.778782668084,
             region: "NA",
             slug: "user/1e186b5c",
             confidence: 15,
-            position: 32,
+            position: 33,
             player_info: {
                 best_wins: [
                     
@@ -8919,105 +9321,105 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Serene Smile",
-                elo_change: 32.94215931665735,
+                elo_change: 32.942469997767375,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Sonikun",
-                elo_change: -7.999873633240213,
+                elo_change: -7.999689115018782,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"LuchikaDRS",
-                elo_change: -12.352232521192036,
+                elo_change: -12.352142929501724,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Serene Smile",
-                elo_change: 44.80620616578153,
+                elo_change: 44.806597511151494,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Sonikun",
-                elo_change: -10.056814960307292,
+                elo_change: -10.056551486663011,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"LuchikaDRS",
-                elo_change: -15.683466364449487,
+                elo_change: -15.68344843118689,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Serene Smile",
-                elo_change: 67.73471049137925,
+                elo_change: 67.73534477867383,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Sonikun",
-                elo_change: -12.96015559014404,
+                elo_change: -12.959739137469796,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"LuchikaDRS",
-                elo_change: -21.144607825949606,
+                elo_change: -21.144723615870817,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Serene Smile",
-                elo_change: 123.56908185342627,
+                elo_change: 123.57077900588365,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Sonikun",
-                elo_change: -15.223454112411673,
+                elo_change: -15.222703333235359,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"LuchikaDRS",
-                elo_change: -27.360126526703652,
+                elo_change: -27.360264968396677,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Serene Smile",
-                elo_change: 309.7975356792174,
+                elo_change: 309.80458865343826,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"Sonikun",
-                elo_change: -5.109095485624039,
+                elo_change: -5.108464901944899,
                 platform: "start"
             },
         
             {
                 player_username:"Mastrcheap",
                 other_player_username:"LuchikaDRS",
-                elo_change: -4.193497253606893,
+                elo_change: -4.193269359542683,
                 platform: "start"
             },
         
@@ -9031,7 +9433,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/f2206539",
             confidence: 12,
-            position: 33,
+            position: 34,
             player_info: {
                 best_wins: [
                     
@@ -9220,7 +9622,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/6ea2e0a7",
             confidence: 6,
-            position: 34,
+            position: 35,
             player_info: {
                 best_wins: [
                     
@@ -9351,7 +9753,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d040bfdf",
             confidence: 4,
-            position: 35,
+            position: 36,
             player_info: {
                 best_wins: [
                     
@@ -9494,7 +9896,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/8512922f",
             confidence: 7,
-            position: 36,
+            position: 37,
             player_info: {
                 best_wins: [
                     
@@ -9636,11 +10038,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Night",
-            elo: 1560.1193620255165,
+            elo: 1560.1248078611911,
             region: "NA",
             slug: "user/8ae49298",
             confidence: 18,
-            position: 37,
+            position: 38,
             player_info: {
                 best_wins: [
                     
@@ -9663,16 +10065,16 @@ export const rating_list:Array<UserRatingItem> = [
         {
             winner_name:"Night",
             winner_score:3,
-            loser_name:"BrazenWhiteRose",
-            loser_score:0
+            loser_name:"BXR",
+            loser_score:1
         },
 
         
         {
             winner_name:"Night",
             winner_score:3,
-            loser_name:"BXR",
-            loser_score:1
+            loser_name:"BrazenWhiteRose",
+            loser_score:0
         },
 
         
@@ -9818,28 +10220,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Night",
                 other_player_username:"TomoA",
-                elo_change: -29.66428403563509,
+                elo_change: -29.663084462836878,
                 platform: "start"
             },
         
             {
                 player_username:"Night",
                 other_player_username:"Monkey :)",
-                elo_change: -53.945103801749156,
+                elo_change: -53.94252200381948,
                 platform: "start"
             },
         
             {
                 player_username:"Night",
                 other_player_username:"TomoA",
-                elo_change: -58.04718547641096,
+                elo_change: -58.04560200562082,
                 platform: "start"
             },
         
             {
                 player_username:"Night",
                 other_player_username:"Monkey :)",
-                elo_change: -86.45462856228937,
+                elo_change: -86.45454756813274,
                 platform: "start"
             },
         
@@ -9947,11 +10349,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Cythrin",
-            elo: 1551.9957811309903,
+            elo: 1551.9971607876942,
             region: "NA",
             slug: "user/11c04680",
             confidence: 10,
-            position: 38,
+            position: 39,
             player_info: {
                 best_wins: [
                     
@@ -10081,42 +10483,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Cythrin",
                 other_player_username:"PhilSchwifty",
-                elo_change: 26.308223543716394,
+                elo_change: 26.308132020976245,
                 platform: "start"
             },
         
             {
                 player_username:"Cythrin",
                 other_player_username:"Intimidaving",
-                elo_change: -66.3494735136369,
+                elo_change: -66.34926197133427,
                 platform: "start"
             },
         
             {
                 player_username:"Cythrin",
                 other_player_username:"Garryth",
-                elo_change: 32.971886599560094,
+                elo_change: 32.97182092564276,
                 platform: "start"
             },
         
             {
                 player_username:"Cythrin",
                 other_player_username:"Jrock",
-                elo_change: 24.66368973427302,
+                elo_change: 24.663584143346498,
                 platform: "start"
             },
         
             {
                 player_username:"Cythrin",
                 other_player_username:"Intimidaving",
-                elo_change: 88.27360302209513,
+                elo_change: 88.27424270526535,
                 platform: "start"
             },
         
             {
                 player_username:"Cythrin",
                 other_player_username:"Intimidaving",
-                elo_change: 146.05849186599926,
+                elo_change: 146.0592830848143,
                 platform: "start"
             },
         
@@ -10154,11 +10556,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Gex",
-            elo: 1551.858521700845,
+            elo: 1551.8660344554505,
             region: "UNK",
             slug: "user/55542af6",
             confidence: 30,
-            position: 39,
+            position: 40,
             player_info: {
                 best_wins: [
                     
@@ -10344,91 +10746,91 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Gex",
                 other_player_username:"Oguri Cap",
-                elo_change: 7.3083950311145145,
+                elo_change: 7.308314214296161,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"E2DEKU",
-                elo_change: -27.28283783142092,
+                elo_change: -27.283934936613832,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Sonikun",
-                elo_change: -7.137009760355113,
+                elo_change: -7.1366304865107395,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Troggz93",
-                elo_change: 6.629512351873927,
+                elo_change: 6.6294920282900875,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Reapers Ruling Rat",
-                elo_change: 4.968993985508405,
+                elo_change: 4.968941764182546,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"KingofNinjas789",
-                elo_change: 42.80687081976589,
+                elo_change: 42.80903864440461,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Sonikun",
-                elo_change: -7.862614489729367,
+                elo_change: -7.862275438165398,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"KingofNinjas789",
-                elo_change: -9.777084396359669,
+                elo_change: -9.775842669973827,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Troggz93",
-                elo_change: 12.738314717699723,
+                elo_change: 12.738327115735956,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Reapers Ruling Rat",
-                elo_change: 8.810766932033857,
+                elo_change: 8.810727806566092,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"KingofNinjas789",
-                elo_change: 50.61598599228,
+                elo_change: 50.61833715753801,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"Sonikun",
-                elo_change: -8.342793627994524,
+                elo_change: -8.34265749211363,
                 platform: "start"
             },
         
             {
                 player_username:"Gex",
                 other_player_username:"KingofNinjas789",
-                elo_change: -9.604501845910818,
+                elo_change: -9.60232707452451,
                 platform: "start"
             },
         
@@ -10561,7 +10963,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/6bb4bdb4",
             confidence: 13,
-            position: 40,
+            position: 41,
             player_info: {
                 best_wins: [
                     
@@ -10757,7 +11159,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/6aa40c20",
             confidence: 4,
-            position: 41,
+            position: 42,
             player_info: {
                 best_wins: [
                     
@@ -10861,123 +11263,59 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "BXR",
-            elo: 1546.1400649568072,
+            username: "Kitasan Black",
+            elo: 1547.1281383987175,
             region: "NA",
-            slug: "user/5106f940",
-            confidence: 21,
-            position: 42,
+            slug: "user/1c7daef6",
+            confidence: 8,
+            position: 43,
             player_info: {
                 best_wins: [
                     
         {
-            winner_name:"BXR",
+            winner_name:"Kitasan Black",
             winner_score:3,
-            loser_name:"jadestar63",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"Mcintosh2002",
+            loser_name:"Zrrkon",
             loser_score:0
         },
 
         
         {
-            winner_name:"BXR",
+            winner_name:"Kitasan Black",
             winner_score:3,
-            loser_name:"Shadowpelt",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"SpicyChedderJack",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:10,
-            loser_name:"SpicyChedderJack",
-            loser_score:3
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"SpicyChedderJack",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"LilSoonerFanInMO",
+            loser_name:"Lavender",
             loser_score:1
         },
 
         
         {
-            winner_name:"BXR",
+            winner_name:"Kitasan Black",
             winner_score:3,
-            loser_name:"BeanutButterBud",
+            loser_name:"Ceasar little",
             loser_score:0
         },
 
         
         {
-            winner_name:"BXR",
+            winner_name:"Kitasan Black",
             winner_score:3,
-            loser_name:"BeanutButterBud",
-            loser_score:0
+            loser_name:"Fish Liquor",
+            loser_score:1
         },
 
         
         {
-            winner_name:"BXR",
+            winner_name:"Kitasan Black",
             winner_score:3,
-            loser_name:"Sonickick",
-            loser_score:0
+            loser_name:"E30",
+            loser_score:2
         },
 
         
         {
-            winner_name:"BXR",
+            winner_name:"Kitasan Black",
             winner_score:3,
-            loser_name:"Rodimus Prime",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"Forgoten",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"Forgoten",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"BXR",
-            winner_score:3,
-            loser_name:"TvError",
+            loser_name:"Zarlet",
             loser_score:0
         },
 
@@ -10986,84 +11324,42 @@ export const rating_list:Array<UserRatingItem> = [
                 rivals: [
                     
             {
-            rival_name: "SpicyChedderJack",
-            rival_wins: 3,
-            rival_losses:0,
+            rival_name: "Ceasar little",
+            rival_wins: 1,
+            rival_losses:1,
             recent_sets: [
                 
                         {
-                            winner_name:"BXR",
+                            winner_name:"Kitasan Black",
                             winner_score:3,
-                            loser_name:"SpicyChedderJack",
+                            loser_name:"Ceasar little",
                             loser_score:0
                         },
                 
                         
-                        {
-                            winner_name:"BXR",
-                            winner_score:10,
-                            loser_name:"SpicyChedderJack",
-                            loser_score:3
-                        },
-                
-                        
-                        {
-                            winner_name:"BXR",
-                            winner_score:3,
-                            loser_name:"SpicyChedderJack",
-                            loser_score:0
-                        },
-                
-                        
+                    {
+                        loser_name:"Kitasan Black",
+                        loser_score:3,
+                        winner_name:"Ceasar little",
+                        winner_score:2
+                    },
+            
+                    
             ]
             },
 
             
             {
-            rival_name: "Shadowpelt",
-            rival_wins: 2,
+            rival_name: "Lavender",
+            rival_wins: 1,
             rival_losses:0,
             recent_sets: [
                 
                         {
-                            winner_name:"BXR",
+                            winner_name:"Kitasan Black",
                             winner_score:3,
-                            loser_name:"Shadowpelt",
-                            loser_score:0
-                        },
-                
-                        
-                        {
-                            winner_name:"BXR",
-                            winner_score:3,
-                            loser_name:"Shadowpelt",
-                            loser_score:0
-                        },
-                
-                        
-            ]
-            },
-
-            
-            {
-            rival_name: "BeanutButterBud",
-            rival_wins: 2,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"BXR",
-                            winner_score:3,
-                            loser_name:"BeanutButterBud",
-                            loser_score:0
-                        },
-                
-                        
-                        {
-                            winner_name:"BXR",
-                            winner_score:3,
-                            loser_name:"BeanutButterBud",
-                            loser_score:0
+                            loser_name:"Lavender",
+                            loser_score:1
                         },
                 
                         
@@ -11076,149 +11372,58 @@ export const rating_list:Array<UserRatingItem> = [
             player_elo_history: [
                 
             {
-                player_username:"BXR",
-                other_player_username:"Sonickick",
-                elo_change: 16.909032078669497,
+                player_username:"Kitasan Black",
+                other_player_username:"Ceasar little",
+                elo_change: -97.04071453303982,
                 platform: "start"
             },
         
             {
-                player_username:"BXR",
-                other_player_username:"SpicyChedderJack",
-                elo_change: 19.638129972104252,
+                player_username:"Kitasan Black",
+                other_player_username:"Zarlet",
+                elo_change: 10.945316839811767,
                 platform: "start"
             },
         
             {
-                player_username:"BXR",
-                other_player_username:"SpicyChedderJack",
-                elo_change: 25.53317968979559,
+                player_username:"Kitasan Black",
+                other_player_username:"Fish Liquor",
+                elo_change: 35.217031399873804,
                 platform: "start"
             },
         
             {
-                player_username:"BXR",
-                other_player_username:"TvError",
-                elo_change: 8.646881113376594,
+                player_username:"Kitasan Black",
+                other_player_username:"E30",
+                elo_change: 44.853913201596015,
                 platform: "start"
             },
         
             {
-                player_username:"BXR",
+                player_username:"Kitasan Black",
+                other_player_username:"Ceasar little",
+                elo_change: 56.15318153947214,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Kitasan Black",
+                other_player_username:"Zrrkon",
+                elo_change: 166.04385392086374,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Kitasan Black",
                 other_player_username:"Lavender",
-                elo_change: -41.941899903802096,
+                elo_change: 283.58540757492847,
                 platform: "start"
             },
         
             {
-                player_username:"BXR",
-                other_player_username:"Rodimus Prime",
-                elo_change: 23.261148837662176,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"LilSoonerFanInMO",
-                elo_change: 12.816286935116068,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Lavender",
-                elo_change: -54.40437406203796,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"SpicyChedderJack",
-                elo_change: 30.299078793368835,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"BeanutButterBud",
-                elo_change: 33.86786075591226,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"BrazenWhiteRose",
-                elo_change: -58.82864952532077,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Forgoten",
-                elo_change: 8.129716264312492,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Night",
-                elo_change: -14.307061550329308,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Forgoten",
-                elo_change: 9.335046162581648,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"jadestar63",
-                elo_change: 100.7593259437217,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Shyoshiguy",
-                elo_change: -97.52846367914117,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Mcintosh2002",
-                elo_change: 67.92294467975398,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"jadestar63",
-                elo_change: -113.17341306592743,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"BeanutButterBud",
-                elo_change: 64.59908848281884,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Shadowpelt",
-                elo_change: 132.61427684585465,
-                platform: "start"
-            },
-        
-            {
-                player_username:"BXR",
-                other_player_username:"Shadowpelt",
-                elo_change: 221.99193018831738,
+                player_username:"Kitasan Black",
+                other_player_username:"Pokke",
+                elo_change: -102.62985154478861,
                 platform: "start"
             },
         
@@ -11228,11 +11433,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "RNGG",
-            elo: 1545.6854216906606,
+            elo: 1545.6864244950082,
             region: "UNK",
             slug: "user/3a7bb97c",
             confidence: 8,
-            position: 43,
+            position: 44,
             player_info: {
                 best_wins: [
                     
@@ -11322,225 +11527,56 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"RNGG",
                 other_player_username:"GooeyLagoon",
-                elo_change: 27.894114456334364,
+                elo_change: 27.894073406512234,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"Will Power",
-                elo_change: 50.66987865047372,
+                elo_change: 50.66982155391224,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"Spyder_306",
-                elo_change: 27.633833589684627,
+                elo_change: 27.633880253959887,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"Raich",
-                elo_change: -48.48888286624401,
+                elo_change: -48.48825787651617,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"GooeyLagoon",
-                elo_change: 76.89838987997723,
+                elo_change: 76.89840144620484,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"Will Power",
-                elo_change: 108.3018997096874,
+                elo_change: 108.30195552938449,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"Spyder_306",
-                elo_change: 164.16683291796312,
+                elo_change: 164.1670343021865,
                 platform: "start"
             },
         
             {
                 player_username:"RNGG",
                 other_player_username:"Raich",
-                elo_change: -11.390644647215822,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
-            username: "Kitasan Black",
-            elo: 1545.3446849114093,
-            region: "NA",
-            slug: "user/1c7daef6",
-            confidence: 8,
-            position: 44,
-            player_info: {
-                best_wins: [
-                    
-        {
-            winner_name:"Kitasan Black",
-            winner_score:3,
-            loser_name:"Zrrkon",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Kitasan Black",
-            winner_score:3,
-            loser_name:"Ceasar little",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Kitasan Black",
-            winner_score:3,
-            loser_name:"Lavender",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Kitasan Black",
-            winner_score:3,
-            loser_name:"Fish Liquor",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Kitasan Black",
-            winner_score:3,
-            loser_name:"E30",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"Kitasan Black",
-            winner_score:3,
-            loser_name:"Zarlet",
-            loser_score:0
-        },
-
-        
-                ],
-                rivals: [
-                    
-            {
-            rival_name: "Ceasar little",
-            rival_wins: 1,
-            rival_losses:1,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Kitasan Black",
-                            winner_score:3,
-                            loser_name:"Ceasar little",
-                            loser_score:0
-                        },
-                
-                        
-                    {
-                        loser_name:"Kitasan Black",
-                        loser_score:3,
-                        winner_name:"Ceasar little",
-                        winner_score:2
-                    },
-            
-                    
-            ]
-            },
-
-            
-            {
-            rival_name: "Lavender",
-            rival_wins: 1,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Kitasan Black",
-                            winner_score:3,
-                            loser_name:"Lavender",
-                            loser_score:1
-                        },
-                
-                        
-            ]
-            },
-
-            
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Ceasar little",
-                elo_change: -96.41361104088219,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Zarlet",
-                elo_change: 11.037027114554576,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Fish Liquor",
-                elo_change: 35.428399795264795,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"E30",
-                elo_change: 45.018545065898934,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Ceasar little",
-                elo_change: 56.365346668071425,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Zrrkon",
-                elo_change: 166.20967453327717,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Lavender",
-                elo_change: 280.32915432001323,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Kitasan Black",
-                other_player_username:"Pokke",
-                elo_change: -102.62985154478861,
+                elo_change: -11.390484120635847,
                 platform: "start"
             },
         
@@ -11902,7 +11938,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Anima",
-            elo: 1543.2970352377206,
+            elo: 1543.3040518941068,
             region: "NA",
             slug: "user/baf89dd1",
             confidence: 9,
@@ -11980,28 +12016,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Anima",
                 other_player_username:"Sonikun",
-                elo_change: -24.825547955734464,
+                elo_change: -24.824009029592617,
                 platform: "challonge"
             },
         
             {
                 player_username:"Anima",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 63.55704285126512,
+                elo_change: 63.55942000328491,
                 platform: "challonge"
             },
         
             {
                 player_username:"Anima",
                 other_player_username:"Sonikun",
-                elo_change: -10.549463494693782,
+                elo_change: -10.548577897461882,
                 platform: "challonge"
             },
         
             {
                 player_username:"Anima",
                 other_player_username:"Rennikz",
-                elo_change: 155.78284089702788,
+                elo_change: 155.78505587802056,
                 platform: "challonge"
             },
         
@@ -12046,7 +12082,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Neptastic",
-            elo: 1542.5872434167568,
+            elo: 1542.5967247899227,
             region: "NA",
             slug: "user/68bf3255",
             confidence: 12,
@@ -12130,14 +12166,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Neptastic",
                 other_player_username:"Sonikun",
-                elo_change: -10.417406650168687,
+                elo_change: -10.416650807516362,
                 platform: "challonge"
             },
         
             {
                 player_username:"Neptastic",
                 other_player_username:"Oguri Cap",
-                elo_change: 56.149001489484135,
+                elo_change: 56.157727019997765,
                 platform: "challonge"
             },
         
@@ -12625,7 +12661,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "MysteryRacer21",
-            elo: 1538.537905395678,
+            elo: 1538.5535087809224,
             region: "UNK",
             slug: "user/acdcd517",
             confidence: 12,
@@ -12703,49 +12739,49 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"Sonikun",
-                elo_change: 64.62403949561144,
+                elo_change: 64.62392263946276,
                 platform: "challonge"
             },
         
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"KingofNinjas789",
-                elo_change: -13.962971360035453,
+                elo_change: -13.962300427316904,
                 platform: "challonge"
             },
         
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"Sonikun",
-                elo_change: -14.107151253679376,
+                elo_change: -14.106602105139245,
                 platform: "challonge"
             },
         
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"JGotchaBEEzy",
-                elo_change: 23.053285076728116,
+                elo_change: 23.06216314879589,
                 platform: "challonge"
             },
         
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 43.35509915591592,
+                elo_change: 43.35674504862709,
                 platform: "challonge"
             },
         
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"Sonikun",
-                elo_change: -23.804378451906587,
+                elo_change: -23.80235084300557,
                 platform: "challonge"
             },
         
             {
                 player_username:"MysteryRacer21",
                 other_player_username:"Rennikz",
-                elo_change: 128.2767734930262,
+                elo_change: 128.27872207948053,
                 platform: "challonge"
             },
         
@@ -12790,7 +12826,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Intimidaving",
-            elo: 1535.270858534677,
+            elo: 1535.2737538444799,
             region: "NA",
             slug: "user/e896ee0b",
             confidence: 16,
@@ -12974,49 +13010,49 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Intimidaving",
                 other_player_username:"Cytosine",
-                elo_change: 8.155045324013145,
+                elo_change: 8.154933964885686,
                 platform: "start"
             },
         
             {
                 player_username:"Intimidaving",
                 other_player_username:"Cythrin",
-                elo_change: 57.744357012559476,
+                elo_change: 57.744132108088706,
                 platform: "start"
             },
         
             {
                 player_username:"Intimidaving",
                 other_player_username:"Jrock",
-                elo_change: 20.650948947834877,
+                elo_change: 20.650678659382947,
                 platform: "start"
             },
         
             {
                 player_username:"Intimidaving",
                 other_player_username:"Cythrin",
-                elo_change: -34.66526903620752,
+                elo_change: -34.66548800216901,
                 platform: "start"
             },
         
             {
                 player_username:"Intimidaving",
                 other_player_username:"Cythrin",
-                elo_change: -59.079075842669454,
+                elo_change: -59.07936750890599,
                 platform: "start"
             },
         
             {
                 player_username:"Intimidaving",
                 other_player_username:"TomoA",
-                elo_change: -34.58020132371166,
+                elo_change: -34.578785494950125,
                 platform: "start"
             },
         
             {
                 player_username:"Intimidaving",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: -111.32171930725258,
+                elo_change: -111.31912264196308,
                 platform: "start"
             },
         
@@ -13089,7 +13125,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "jadestar63",
-            elo: 1524.788162455147,
+            elo: 1524.8183255253523,
             region: "NA",
             slug: "user/1a73f5dc",
             confidence: 22,
@@ -13263,28 +13299,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"jadestar63",
                 other_player_username:"Tron_ultimate_XX",
-                elo_change: 2.6906093493075787,
+                elo_change: 2.6923886520310134,
                 platform: "start"
             },
         
             {
                 player_username:"jadestar63",
                 other_player_username:"EinAblaze",
-                elo_change: 11.474057632094855,
+                elo_change: 11.477870781715865,
                 platform: "start"
             },
         
             {
                 player_username:"jadestar63",
                 other_player_username:"Chosen Undead",
-                elo_change: -24.197333951364044,
+                elo_change: -24.191627560482175,
                 platform: "start"
             },
         
             {
                 player_username:"jadestar63",
                 other_player_username:"Fish Liquor",
-                elo_change: -56.05057340070607,
+                elo_change: -56.031709173726995,
                 platform: "start"
             },
         
@@ -13651,7 +13687,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Sprite",
-            elo: 1517.5683483560847,
+            elo: 1517.578249748708,
             region: "NA",
             slug: "user/189e57fd",
             confidence: 19,
@@ -13817,84 +13853,84 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Sprite",
                 other_player_username:"FGCConex",
-                elo_change: 9.260153264453947,
+                elo_change: 9.25995602436683,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 35.88470064745479,
+                elo_change: 35.885867118603755,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"Burnt Bread",
-                elo_change: -23.341171571889163,
+                elo_change: -23.341562392250353,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"TomoA",
-                elo_change: -18.750054290682556,
+                elo_change: -18.75017483577517,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"KingofNinjas789",
-                elo_change: -15.80528224026807,
+                elo_change: -15.803181247651992,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"Troggz93",
-                elo_change: 18.96983720060257,
+                elo_change: 18.96961906543993,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"Reapers Ruling Rat",
-                elo_change: 15.096499619625092,
+                elo_change: 15.096198090917369,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"TomoA",
-                elo_change: -32.60329544136334,
+                elo_change: -32.60275290164009,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"KingofNinjas789",
-                elo_change: -28.51922111606723,
+                elo_change: -28.514154996752723,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"Troggz93",
-                elo_change: 40.214340850840244,
+                elo_change: 40.214110214816856,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"Reapers Ruling Rat",
-                elo_change: 27.70680014524305,
+                elo_change: 27.706503724903087,
                 platform: "start"
             },
         
             {
                 player_username:"Sprite",
                 other_player_username:"TomoA",
-                elo_change: -95.52668154266576,
+                elo_change: -95.52390094707062,
                 platform: "start"
             },
         
@@ -13953,7 +13989,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "E2DEKU",
-            elo: 1516.3339726493386,
+            elo: 1516.4610449973,
             region: "NA",
             slug: "user/29555b35",
             confidence: 46,
@@ -14159,133 +14195,133 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"E2DEKU",
                 other_player_username:"Patneko",
-                elo_change: 2.070353124859139,
+                elo_change: 2.0718465661843766,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Sonikun",
-                elo_change: -3.332131868703982,
+                elo_change: -3.332838966143754,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Rodimus Prime",
-                elo_change: 2.477475718261985,
+                elo_change: 2.4813850730022295,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Patneko",
-                elo_change: 2.4581422096046026,
+                elo_change: 2.4606193624740627,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Sonikun",
-                elo_change: -3.6147032138028408,
+                elo_change: -3.6153820887047914,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Rodimus Prime",
-                elo_change: 2.739616836690857,
+                elo_change: 2.747636892586115,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Patneko",
-                elo_change: 3.0018858205189645,
+                elo_change: 3.006184893237105,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Sonikun",
-                elo_change: -3.957524635002528,
+                elo_change: -3.9581228204856416,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Rodimus Prime",
-                elo_change: 3.0904559838465957,
+                elo_change: 3.1049300668205433,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Patneko",
-                elo_change: 3.79492662687926,
+                elo_change: 3.802784224957577,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Sonikun",
-                elo_change: -4.371264300959183,
+                elo_change: -4.3716780909883255,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Rodimus Prime",
-                elo_change: 3.582094216101268,
+                elo_change: 3.6074228017687346,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Patneko",
-                elo_change: 4.963635914342149,
+                elo_change: 4.978721735345971,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Sonikun",
-                elo_change: -4.835303574595628,
+                elo_change: -4.835313734237616,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Rodimus Prime",
-                elo_change: 4.311126799688282,
+                elo_change: 4.3564255815390425,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Fish Liquor",
-                elo_change: 10.477869157581608,
+                elo_change: 10.477852512369736,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Gex",
-                elo_change: 29.38452734943212,
+                elo_change: 29.38504462985179,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Serene Smile",
-                elo_change: -19.609163145712955,
+                elo_change: -19.608976979041017,
                 platform: "start"
             },
         
             {
                 player_username:"E2DEKU",
                 other_player_username:"Sonikun",
-                elo_change: -4.79512880759512,
+                elo_change: -4.794579101140243,
                 platform: "start"
             },
         
@@ -15207,7 +15243,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "thechriss2004s",
-            elo: 1493.869351231224,
+            elo: 1493.8746998981662,
             region: "UNK",
             slug: "user/c2944890",
             confidence: 24,
@@ -15307,112 +15343,112 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Spyder_306",
-                elo_change: 6.518606660218438,
+                elo_change: 6.51857561404745,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"TomoA",
-                elo_change: -10.217964703349935,
+                elo_change: -10.217460405967813,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Monkey :)",
-                elo_change: -15.183445040197057,
+                elo_change: -15.183092894190167,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Spyder_306",
-                elo_change: 9.510135204490325,
+                elo_change: 9.510105752667641,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"TomoA",
-                elo_change: -15.1513235469979,
+                elo_change: -15.150587103383486,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Monkey :)",
-                elo_change: -18.398166127486547,
+                elo_change: -18.39759495636622,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Ace Wonder",
-                elo_change: 22.740184004035882,
+                elo_change: 22.740315277866785,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Sonikun",
-                elo_change: -5.143296379265848,
+                elo_change: -5.142953189060563,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Ace Wonder",
-                elo_change: 28.596219007956506,
+                elo_change: 28.59638293527587,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Sonikun",
-                elo_change: -5.569234774266988,
+                elo_change: -5.568839009891235,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Ace Wonder",
-                elo_change: 37.52062027549141,
+                elo_change: 37.52082834916678,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Sonikun",
-                elo_change: -5.913495038830206,
+                elo_change: -5.913036152959194,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Ace Wonder",
-                elo_change: 50.887222059277065,
+                elo_change: 50.88747268641441,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Sonikun",
-                elo_change: -5.929278218155787,
+                elo_change: -5.928756769910251,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Ace Wonder",
-                elo_change: 67.14554252506605,
+                elo_change: 67.14575983720215,
                 platform: "start"
             },
         
             {
                 player_username:"thechriss2004s",
                 other_player_username:"Sonikun",
-                elo_change: -5.300543352625937,
+                elo_change: -5.299988748610531,
                 platform: "start"
             },
         
@@ -15478,7 +15514,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Zrrkon",
-            elo: 1492.6811787032175,
+            elo: 1493.6897672085572,
             region: "NA",
             slug: "user/6db54991",
             confidence: 16,
@@ -15612,28 +15648,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Zrrkon",
                 other_player_username:"Fish Liquor",
-                elo_change: 27.8926875402733,
+                elo_change: 27.82439029571492,
                 platform: "start"
             },
         
             {
                 player_username:"Zrrkon",
                 other_player_username:"Lavender",
-                elo_change: -45.6832784049443,
+                elo_change: -44.966692693409186,
                 platform: "start"
             },
         
             {
                 player_username:"Zrrkon",
                 other_player_username:"Yat0ro",
-                elo_change: 33.935188752511294,
+                elo_change: 33.89483643757876,
                 platform: "start"
             },
         
             {
                 player_username:"Zrrkon",
                 other_player_username:"Kitasan Black",
-                elo_change: -37.708174509853734,
+                elo_change: -37.30752215655821,
                 platform: "start"
             },
         
@@ -16535,7 +16571,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Serene Smile",
-            elo: 1478.4360959167316,
+            elo: 1478.44676167625,
             region: "NA",
             slug: "user/3b3752be",
             confidence: 27,
@@ -16685,154 +16721,154 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Serene Smile",
                 other_player_username:"Monkey :)",
-                elo_change: -22.51095597678568,
+                elo_change: -22.511085813556974,
                 platform: "challonge"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Mastrcheap",
-                elo_change: -15.90376786889692,
+                elo_change: -15.903973343293956,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"bweans",
-                elo_change: 10.070214165290508,
+                elo_change: 10.070614317689433,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Burnt Bread",
-                elo_change: -6.192444185346403,
+                elo_change: -6.191599888512883,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Mastrcheap",
-                elo_change: -18.985197409972216,
+                elo_change: -18.985404614426443,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"bweans",
-                elo_change: 11.9452459523186,
+                elo_change: 11.945572456680111,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Burnt Bread",
-                elo_change: -7.544696063939,
+                elo_change: -7.543757754930539,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Mastrcheap",
-                elo_change: -23.77615709611632,
+                elo_change: -23.776371062103635,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"bweans",
-                elo_change: 14.705745479435564,
+                elo_change: 14.705908609033031,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Burnt Bread",
-                elo_change: -9.806496258875995,
+                elo_change: -9.80549169277333,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Mastrcheap",
-                elo_change: -31.977000653998857,
+                elo_change: -31.97727234417289,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"bweans",
-                elo_change: 18.970926759428266,
+                elo_change: 18.97079428862412,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Burnt Bread",
-                elo_change: -14.121102083665619,
+                elo_change: -14.120217777945982,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Mastrcheap",
-                elo_change: -47.92801125920482,
+                elo_change: -47.928661498232714,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"bweans",
-                elo_change: 25.259059245438266,
+                elo_change: 25.258602571149822,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Burnt Bread",
-                elo_change: -24.340661961199203,
+                elo_change: -24.340861824868853,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Sturmfresser",
-                elo_change: 7.808993405129968,
+                elo_change: 7.808844890375212,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Sonikun",
-                elo_change: 91.32614902064415,
+                elo_change: 91.32865977355596,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 50.8447816630935,
+                elo_change: 50.8473203793817,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"E2DEKU",
-                elo_change: 82.16194464858972,
+                elo_change: 82.16278904782462,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Sonikun",
-                elo_change: -10.355299910574331,
+                elo_change: -10.354141677232747,
                 platform: "start"
             },
         
             {
                 player_username:"Serene Smile",
                 other_player_username:"Sonikun",
-                elo_change: -12.443549252629737,
+                elo_change: -12.441880924581255,
                 platform: "start"
             },
         
@@ -16877,7 +16913,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Nago",
-            elo: 1474.5876415025004,
+            elo: 1474.5887326505342,
             region: "NA",
             slug: "user/c2f3dbb5",
             confidence: 12,
@@ -16979,42 +17015,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Nago",
                 other_player_username:"ghostlymilk13",
-                elo_change: 23.960560080651476,
+                elo_change: 23.960482578469964,
                 platform: "start"
             },
         
             {
                 player_username:"Nago",
                 other_player_username:"Xeagas",
-                elo_change: 62.23138991324731,
+                elo_change: 62.23124779821546,
                 platform: "start"
             },
         
             {
                 player_username:"Nago",
                 other_player_username:"YOGAMEWIZARD",
-                elo_change: -63.66013937814364,
+                elo_change: -63.65945650438903,
                 platform: "start"
             },
         
             {
                 player_username:"Nago",
                 other_player_username:"ghostlymilk13",
-                elo_change: 43.77129429667593,
+                elo_change: 43.771240639234975,
                 platform: "start"
             },
         
             {
                 player_username:"Nago",
                 other_player_username:"Xeagas",
-                elo_change: 101.8964106428225,
+                elo_change: 101.8963757431195,
                 platform: "start"
             },
         
             {
                 player_username:"Nago",
                 other_player_username:"YOGAMEWIZARD",
-                elo_change: -61.96968763894961,
+                elo_change: -61.96897119031314,
                 platform: "start"
             },
         
@@ -17386,7 +17422,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "NuclearTaco2042",
-            elo: 1466.8221628552094,
+            elo: 1466.8288742707366,
             region: "NA",
             slug: "user/fb0eb1bf",
             confidence: 8,
@@ -17446,56 +17482,56 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"DGF",
-                elo_change: 30.542593563003265,
+                elo_change: 30.54237314939087,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"YOGAMEWIZARD",
-                elo_change: 74.36453619293684,
+                elo_change: 74.36571758001719,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"KingofNinjas789",
-                elo_change: -11.826662965851028,
+                elo_change: -11.825204125390428,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"Raich",
-                elo_change: -34.81751271978237,
+                elo_change: -34.81830513203499,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"DGF",
-                elo_change: 78.14070829853472,
+                elo_change: 78.14053693494952,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"YOGAMEWIZARD",
-                elo_change: 199.38061713974184,
+                elo_change: 199.384393840837,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"KingofNinjas789",
-                elo_change: -6.861083625088213,
+                elo_change: -6.859777784792186,
                 platform: "start"
             },
         
             {
                 player_username:"NuclearTaco2042",
                 other_player_username:"Raich",
-                elo_change: -12.101033028285656,
+                elo_change: -12.100860192240361,
                 platform: "start"
             },
         
@@ -17621,7 +17657,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Lukiro",
-            elo: 1452.2656341273737,
+            elo: 1452.265626402898,
             region: "NA",
             slug: "user/537b5669",
             confidence: 5,
@@ -17689,35 +17725,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Lukiro",
                 other_player_username:"Thejimmy246",
-                elo_change: 94.92150416395202,
+                elo_change: 94.92150236764701,
                 platform: "start"
             },
         
             {
                 player_username:"Lukiro",
                 other_player_username:"hyperHICO",
-                elo_change: 153.57827240063375,
+                elo_change: 153.57828970877063,
                 platform: "start"
             },
         
             {
                 player_username:"Lukiro",
                 other_player_username:"Panther",
-                elo_change: -34.575152902332775,
+                elo_change: -34.57517217523082,
                 platform: "start"
             },
         
             {
                 player_username:"Lukiro",
                 other_player_username:"Thejimmy246",
-                elo_change: 183.1404931239058,
+                elo_change: 183.1404983178188,
                 platform: "start"
             },
         
             {
                 player_username:"Lukiro",
                 other_player_username:"Muerto",
-                elo_change: -94.79948265878511,
+                elo_change: -94.79949181610755,
                 platform: "start"
             },
         
@@ -17902,7 +17938,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Woe90",
-            elo: 1446.7842982153961,
+            elo: 1446.7851910230627,
             region: "NA",
             slug: "user/ec318e4c",
             confidence: 6,
@@ -17988,42 +18024,388 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Woe90",
                 other_player_username:"Basil_Underscore",
-                elo_change: 38.464748791137936,
+                elo_change: 38.46474147095137,
                 platform: "start"
             },
         
             {
                 player_username:"Woe90",
                 other_player_username:"DGF",
-                elo_change: 49.92058207638388,
+                elo_change: 49.9206931418762,
                 platform: "start"
             },
         
             {
                 player_username:"Woe90",
                 other_player_username:"Raich",
-                elo_change: -31.371168671100577,
+                elo_change: -31.370730354499983,
                 platform: "start"
             },
         
             {
                 player_username:"Woe90",
                 other_player_username:"Basil_Underscore",
-                elo_change: 102.53835200078129,
+                elo_change: 102.53842385352641,
                 platform: "start"
             },
         
             {
                 player_username:"Woe90",
                 other_player_username:"DGF",
-                elo_change: 147.96419362485403,
+                elo_change: 147.96432331488722,
                 platform: "start"
             },
         
             {
                 player_username:"Woe90",
                 other_player_username:"Raich",
-                elo_change: -10.73240960666044,
+                elo_change: -10.732260403678538,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
+            username: "Lavender",
+            elo: 1439.3913896412043,
+            region: "UNK",
+            slug: "user/96ab06a3",
+            confidence: 29,
+            position: 79,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"BXR",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Zrrkon",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Fish Liquor",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"winderling",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Lucy the Lamia",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Elitebabar25",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"LilSoonerFanInMO",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"JrJam",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Cheerustre",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Conball123",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Sturmfresser",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Lavender",
+            winner_score:3,
+            loser_name:"Forgoten",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "LilSoonerFanInMO",
+            rival_wins: 2,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"Lavender",
+                            winner_score:3,
+                            loser_name:"LilSoonerFanInMO",
+                            loser_score:2
+                        },
+                
+                        
+                        {
+                            winner_name:"Lavender",
+                            winner_score:3,
+                            loser_name:"LilSoonerFanInMO",
+                            loser_score:2
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"Lavender",
+                other_player_username:"Forgoten",
+                elo_change: 4.323779150581686,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Sturmfresser",
+                elo_change: 5.382516707610648,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Zrrkon",
+                elo_change: 32.285170923445094,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Pokke",
+                elo_change: -11.276689450991853,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Kitasan Black",
+                elo_change: -24.87097234245084,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"EinAblaze",
+                elo_change: -33.120892687687274,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Lucy the Lamia",
+                elo_change: 26.83770972812499,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Jay314",
+                elo_change: -28.533108032280097,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Conball123",
+                elo_change: 19.025246324987393,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"BXR",
+                elo_change: 44.61522538256918,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"BrazenWhiteRose",
+                elo_change: -13.828024656341313,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"BXR",
+                elo_change: 52.631378705120824,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"BrazenWhiteRose",
+                elo_change: -16.087196107061573,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Elitebabar25",
+                elo_change: 37.793838854626074,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Fish Liquor",
+                elo_change: 41.55715829262249,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Mr.Pengu",
+                elo_change: -32.59416675603575,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Night",
+                elo_change: -5.514173497926549,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"JrJam",
+                elo_change: 47.33924497599173,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Shyoshiguy",
+                elo_change: -28.287239432175056,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"winderling",
+                elo_change: 51.638534388644985,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"jadestar63",
+                elo_change: -14.853682922444932,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Cheerustre",
+                elo_change: 42.72833925502505,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Occurring Gap",
+                elo_change: -8.238601242071127,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"LilSoonerFanInMO",
+                elo_change: 70.09129255809808,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Shyoshiguy",
+                elo_change: -53.56407430705144,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Cheerustre",
+                elo_change: 67.67991057165091,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Occurring Gap",
+                elo_change: -31.244360443104597,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"LilSoonerFanInMO",
+                elo_change: 203.25761226934878,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Lavender",
+                other_player_username:"Shyoshiguy",
+                elo_change: -155.78238656962117,
                 platform: "start"
             },
         
@@ -18037,7 +18419,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e59d420a",
             confidence: 2,
-            position: 79,
+            position: 80,
             player_info: {
                 best_wins: [
                     
@@ -18119,12 +18501,121 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "Ceasar little",
+            elo: 1437.538119868748,
+            region: "NA",
+            slug: "user/1d706489",
+            confidence: 4,
+            position: 81,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"Ceasar little",
+            winner_score:3,
+            loser_name:"Kitasan Black",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"Ceasar little",
+            winner_score:3,
+            loser_name:"FGCConex",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "Kitasan Black",
+            rival_wins: 1,
+            rival_losses:1,
+            recent_sets: [
+                
+                    {
+                        loser_name:"Ceasar little",
+                        loser_score:3,
+                        winner_name:"Kitasan Black",
+                        winner_score:0
+                    },
+            
+                    
+                        {
+                            winner_name:"Ceasar little",
+                            winner_score:3,
+                            loser_name:"Kitasan Black",
+                            loser_score:2
+                        },
+                
+                        
+            ]
+            },
+
+            
+            {
+            rival_name: "FGCConex",
+            rival_wins: 1,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"Ceasar little",
+                            winner_score:3,
+                            loser_name:"FGCConex",
+                            loser_score:0
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"Ceasar little",
+                other_player_username:"Kitasan Black",
+                elo_change: 190.7821951389585,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Ceasar little",
+                other_player_username:"FGCConex",
+                elo_change: 150.6427473260319,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Ceasar little",
+                other_player_username:"Pokke",
+                elo_change: -20.817394496860743,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Ceasar little",
+                other_player_username:"Kitasan Black",
+                elo_change: -33.06942809938164,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "izank11",
             elo: 1437.0640811616497,
             region: "EU",
             slug: "user/21a74f03",
             confidence: 15,
-            position: 80,
+            position: 82,
             player_info: {
                 best_wins: [
                     
@@ -18353,121 +18844,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "Ceasar little",
-            elo: 1436.2072027138606,
-            region: "NA",
-            slug: "user/1d706489",
-            confidence: 4,
-            position: 81,
-            player_info: {
-                best_wins: [
-                    
-        {
-            winner_name:"Ceasar little",
-            winner_score:3,
-            loser_name:"Kitasan Black",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"Ceasar little",
-            winner_score:3,
-            loser_name:"FGCConex",
-            loser_score:0
-        },
-
-        
-                ],
-                rivals: [
-                    
-            {
-            rival_name: "Kitasan Black",
-            rival_wins: 1,
-            rival_losses:1,
-            recent_sets: [
-                
-                    {
-                        loser_name:"Ceasar little",
-                        loser_score:3,
-                        winner_name:"Kitasan Black",
-                        winner_score:0
-                    },
-            
-                    
-                        {
-                            winner_name:"Ceasar little",
-                            winner_score:3,
-                            loser_name:"Kitasan Black",
-                            loser_score:2
-                        },
-                
-                        
-            ]
-            },
-
-            
-            {
-            rival_name: "FGCConex",
-            rival_wins: 1,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Ceasar little",
-                            winner_score:3,
-                            loser_name:"FGCConex",
-                            loser_score:0
-                        },
-                
-                        
-            ]
-            },
-
-            
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Ceasar little",
-                other_player_username:"Kitasan Black",
-                elo_change: 190.23086925421399,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Ceasar little",
-                other_player_username:"FGCConex",
-                elo_change: 150.5340128653811,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Ceasar little",
-                other_player_username:"Pokke",
-                elo_change: -20.9454350132512,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Ceasar little",
-                other_player_username:"Kitasan Black",
-                elo_change: -33.61224439248326,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "Raoden",
             elo: 1435.7515966272738,
             region: "OCE",
             slug: "user/6d13f391",
             confidence: 9,
-            position: 82,
+            position: 83,
             player_info: {
                 best_wins: [
                     
@@ -18635,7 +19017,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/7ac74f62",
             confidence: 4,
-            position: 83,
+            position: 84,
             player_info: {
                 best_wins: [
                     
@@ -18731,352 +19113,6 @@ export const rating_list:Array<UserRatingItem> = [
                 player_username:"Valcan",
                 other_player_username:"Charamie",
                 elo_change: -102.62985762427797,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
-            username: "Lavender",
-            elo: 1433.1378918800306,
-            region: "UNK",
-            slug: "user/96ab06a3",
-            confidence: 29,
-            position: 84,
-            player_info: {
-                best_wins: [
-                    
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"BXR",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Zrrkon",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Fish Liquor",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"winderling",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Lucy the Lamia",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Elitebabar25",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"LilSoonerFanInMO",
-            loser_score:2
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"JrJam",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Cheerustre",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Conball123",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Sturmfresser",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Lavender",
-            winner_score:3,
-            loser_name:"Forgoten",
-            loser_score:0
-        },
-
-        
-                ],
-                rivals: [
-                    
-            {
-            rival_name: "LilSoonerFanInMO",
-            rival_wins: 2,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Lavender",
-                            winner_score:3,
-                            loser_name:"LilSoonerFanInMO",
-                            loser_score:2
-                        },
-                
-                        
-                        {
-                            winner_name:"Lavender",
-                            winner_score:3,
-                            loser_name:"LilSoonerFanInMO",
-                            loser_score:2
-                        },
-                
-                        
-            ]
-            },
-
-            
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Lavender",
-                other_player_username:"Forgoten",
-                elo_change: 4.371327199015468,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Sturmfresser",
-                elo_change: 5.4612388928460405,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Zrrkon",
-                elo_change: 32.17960301323774,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Pokke",
-                elo_change: -10.917596137201144,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Kitasan Black",
-                elo_change: -24.250897070773817,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"EinAblaze",
-                elo_change: -32.357096420859534,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Lucy the Lamia",
-                elo_change: 26.879725567053356,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Jay314",
-                elo_change: -27.515611262909943,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Conball123",
-                elo_change: 19.06436366014691,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"BXR",
-                elo_change: 40.04001914157402,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"BrazenWhiteRose",
-                elo_change: -13.43823069309019,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"BXR",
-                elo_change: 47.700996102475756,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"BrazenWhiteRose",
-                elo_change: -16.087196107061573,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Elitebabar25",
-                elo_change: 37.793838854626074,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Fish Liquor",
-                elo_change: 41.55715829262249,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Mr.Pengu",
-                elo_change: -32.59416675603575,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Night",
-                elo_change: -5.514173497926549,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"JrJam",
-                elo_change: 47.33924497599173,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Shyoshiguy",
-                elo_change: -28.287239432175056,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"winderling",
-                elo_change: 51.638534388644985,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"jadestar63",
-                elo_change: -14.853682922444932,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Cheerustre",
-                elo_change: 42.72833925502505,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Occurring Gap",
-                elo_change: -8.238601242071127,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"LilSoonerFanInMO",
-                elo_change: 70.09129255809808,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Shyoshiguy",
-                elo_change: -53.56407430705144,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Cheerustre",
-                elo_change: 67.67991057165091,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Occurring Gap",
-                elo_change: -31.244360443104597,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"LilSoonerFanInMO",
-                elo_change: 203.25761226934878,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lavender",
-                other_player_username:"Shyoshiguy",
-                elo_change: -155.78238656962117,
                 platform: "start"
             },
         
@@ -19733,12 +19769,221 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "SpicyChedderJack",
+            elo: 1421.390284101903,
+            region: "NA",
+            slug: "user/2321d491",
+            confidence: 14,
+            position: 89,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"Kirabo",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"BeanutButterBud",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"BeanutButterBud",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"Squidlebit",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"Sonickick",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"Konk",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"AdamantAutumn_9",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"SpicyChedderJack",
+            winner_score:3,
+            loser_name:"Renna",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "BeanutButterBud",
+            rival_wins: 2,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"SpicyChedderJack",
+                            winner_score:3,
+                            loser_name:"BeanutButterBud",
+                            loser_score:2
+                        },
+                
+                        
+                        {
+                            winner_name:"SpicyChedderJack",
+                            winner_score:3,
+                            loser_name:"BeanutButterBud",
+                            loser_score:1
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Sonickick",
+                elo_change: 25.25126618578406,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"BXR",
+                elo_change: -18.873231149121693,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"BXR",
+                elo_change: -25.097668204117326,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"BXR",
+                elo_change: -25.681994767684728,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Squidlebit",
+                elo_change: 43.83684290189626,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Kirabo",
+                elo_change: 39.77644071439795,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"AdamantAutumn_9",
+                elo_change: 52.86013340008003,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"BeanutButterBud",
+                elo_change: 72.9678758761313,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"BXR",
+                elo_change: -30.307718384812688,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Renna",
+                elo_change: 58.90968763916021,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Shadowpelt",
+                elo_change: -102.31487929893092,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Konk",
+                elo_change: 138.616775532779,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"BeanutButterBud",
+                elo_change: 210.25886242144043,
+                platform: "start"
+            },
+        
+            {
+                player_username:"SpicyChedderJack",
+                other_player_username:"Shadowpelt",
+                elo_change: -168.81210876509886,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "amberrr",
             elo: 1421.2776980031322,
             region: "NA",
             slug: "user/a1a4571a",
             confidence: 5,
-            position: 89,
+            position: 90,
             player_info: {
                 best_wins: [
                     
@@ -19854,7 +20099,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d59b53aa",
             confidence: 5,
-            position: 90,
+            position: 91,
             player_info: {
                 best_wins: [
                     
@@ -20012,7 +20257,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/5f5ba9a4",
             confidence: 5,
-            position: 91,
+            position: 92,
             player_info: {
                 best_wins: [
                     
@@ -20132,11 +20377,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Yat0ro",
-            elo: 1401.5233117535722,
+            elo: 1401.779610568394,
             region: "ASIA",
             slug: "user/7c8a7f9a",
             confidence: 13,
-            position: 92,
+            position: 93,
             player_info: {
                 best_wins: [
                     
@@ -20242,35 +20487,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Yat0ro",
                 other_player_username:"Jay314",
-                elo_change: 48.73436040082379,
+                elo_change: 48.866462271724686,
                 platform: "start"
             },
         
             {
                 player_username:"Yat0ro",
                 other_player_username:"Pokke",
-                elo_change: -11.82478080587066,
+                elo_change: -11.745595583572594,
                 platform: "start"
             },
         
             {
                 player_username:"Yat0ro",
                 other_player_username:"Tron_ultimate_XX",
-                elo_change: 8.851610047518989,
+                elo_change: 8.85620434333373,
                 platform: "start"
             },
         
             {
                 player_username:"Yat0ro",
                 other_player_username:"FGCConex",
-                elo_change: 20.97003167704338,
+                elo_change: 20.968420280947612,
                 platform: "start"
             },
         
             {
                 player_username:"Yat0ro",
                 other_player_username:"Zrrkon",
-                elo_change: -28.070068825891212,
+                elo_change: -28.02804000398737,
                 platform: "start"
             },
         
@@ -20340,7 +20585,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/a672a454",
             confidence: 10,
-            position: 93,
+            position: 94,
             player_info: {
                 best_wins: [
                     
@@ -20515,7 +20760,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/7eb3b2b2",
             confidence: 5,
-            position: 94,
+            position: 95,
             player_info: {
                 best_wins: [
                     
@@ -20631,7 +20876,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/b3e0db36",
             confidence: 10,
-            position: 95,
+            position: 96,
             player_info: {
                 best_wins: [
                     
@@ -20794,11 +21039,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "NepGear",
-            elo: 1395.7511556042189,
+            elo: 1395.812633032293,
             region: "NA",
             slug: "user/8ba5a69e",
             confidence: 12,
-            position: 96,
+            position: 97,
             player_info: {
                 best_wins: [
                     
@@ -20854,70 +21099,70 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"NepGear",
                 other_player_username:"bweans",
-                elo_change: 30.986640699293503,
+                elo_change: 30.985704735907802,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"Reilly",
-                elo_change: -12.056099397692378,
+                elo_change: -12.051637092663668,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"bweans",
-                elo_change: 44.32583948391357,
+                elo_change: 44.32496027760112,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"Reilly",
-                elo_change: -13.86186681122308,
+                elo_change: -13.85516436886951,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"bweans",
-                elo_change: 71.0423361853575,
+                elo_change: 71.04256792450451,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"Reilly",
-                elo_change: -15.303919720579188,
+                elo_change: -15.293793704295467,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"bweans",
-                elo_change: 134.09177375297963,
+                elo_change: 134.0987383410711,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"Reilly",
-                elo_change: -12.967032444283404,
+                elo_change: -12.9545603230074,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"bweans",
-                elo_change: 263.3181293893364,
+                elo_change: 263.33452103820446,
                 platform: "start"
             },
         
             {
                 player_username:"NepGear",
                 other_player_username:"Reilly",
-                elo_change: -4.518898890632727,
+                elo_change: -4.512957153909042,
                 platform: "start"
             },
         
@@ -20941,11 +21186,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "PMXHOMIE",
-            elo: 1395.060216579256,
+            elo: 1395.0601206815008,
             region: "NA",
             slug: "user/98004a72",
             confidence: 5,
-            position: 97,
+            position: 98,
             player_info: {
                 best_wins: [
                     
@@ -21027,35 +21272,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"PMXHOMIE",
                 other_player_username:"Babel",
-                elo_change: 68.06857904600406,
+                elo_change: 68.06856865556324,
                 platform: "start"
             },
         
             {
                 player_username:"PMXHOMIE",
                 other_player_username:"MH Rox",
-                elo_change: 92.56627355956266,
+                elo_change: 92.56627312407318,
                 platform: "start"
             },
         
             {
                 player_username:"PMXHOMIE",
                 other_player_username:"Muerto",
-                elo_change: 274.9535738906093,
+                elo_change: 274.9534884212378,
                 platform: "start"
             },
         
             {
                 player_username:"PMXHOMIE",
                 other_player_username:"Panther",
-                elo_change: -21.716094293320793,
+                elo_change: -21.71610075427452,
                 platform: "start"
             },
         
             {
                 player_username:"PMXHOMIE",
                 other_player_username:"Muerto",
-                elo_change: -168.8121156235993,
+                elo_change: -168.81210876509886,
                 platform: "start"
             },
         
@@ -21065,11 +21310,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Fish Liquor",
-            elo: 1392.1727660459696,
+            elo: 1392.7745596142317,
             region: "NA",
             slug: "user/660ad9c1",
             confidence: 40,
-            position: 98,
+            position: 99,
             player_info: {
                 best_wins: [
                     
@@ -21271,126 +21516,126 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Shyoshiguy",
-                elo_change: 23.14336050737029,
+                elo_change: 23.108740812267342,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Zrrkon",
-                elo_change: -11.462648377677397,
+                elo_change: -11.442948667098108,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Kitasan Black",
-                elo_change: -5.763249125150878,
+                elo_change: -5.707568431668278,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Jay314",
-                elo_change: -15.477155163382577,
+                elo_change: -15.416479435303472,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"TvError",
-                elo_change: 5.966980615009788,
+                elo_change: 6.238866297183222,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Zarlet",
-                elo_change: 12.014251511470093,
+                elo_change: 12.001853327007439,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"EinAblaze",
-                elo_change: 16.35220698519379,
+                elo_change: 16.34212490930213,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Jay314",
-                elo_change: 26.61562492194753,
+                elo_change: 26.599917097757952,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"jadestar63",
-                elo_change: 36.63873198329361,
+                elo_change: 36.624492373924795,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Chosen Undead",
-                elo_change: -11.928294358333005,
+                elo_change: -11.934300670974835,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Rodimus Prime",
-                elo_change: 13.187480972900175,
+                elo_change: 13.28944164420409,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Sonikun",
-                elo_change: -2.1783957639611344,
+                elo_change: -2.179694655553476,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Rodimus Prime",
-                elo_change: 16.152028976067186,
+                elo_change: 16.33763767141295,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"LuchikaDRS",
-                elo_change: -2.441134265123992,
+                elo_change: -2.44109685855301,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Zarlet",
-                elo_change: 21.037584269209674,
+                elo_change: 21.03779687459837,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Zarlet",
-                elo_change: 21.61579565016791,
+                elo_change: 21.61605810858873,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"E2DEKU",
-                elo_change: -9.771919031132029,
+                elo_change: -9.771863065539947,
                 platform: "start"
             },
         
             {
                 player_username:"Fish Liquor",
                 other_player_username:"Oguri Cap",
-                elo_change: -34.07907150868141,
+                elo_change: -34.07900496410616,
                 platform: "start"
             },
         
@@ -21554,11 +21799,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Muerto",
-            elo: 1389.8220051165347,
+            elo: 1389.8221463855136,
             region: "NA",
             slug: "user/4cbbd678",
             confidence: 6,
-            position: 99,
+            position: 100,
             player_info: {
                 best_wins: [
                     
@@ -21648,42 +21893,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Muerto",
                 other_player_username:"Azor DC",
-                elo_change: 78.63380259779001,
+                elo_change: 78.63374421155027,
                 platform: "start"
             },
         
             {
                 player_username:"Muerto",
                 other_player_username:"PMXHOMIE",
-                elo_change: -150.48986522361656,
+                elo_change: -150.48966059557006,
                 platform: "start"
             },
         
             {
                 player_username:"Muerto",
                 other_player_username:"hyperHICO",
-                elo_change: 87.75942292123545,
+                elo_change: 87.75942011071083,
                 platform: "start"
             },
         
             {
                 player_username:"Muerto",
                 other_player_username:"Lukiro",
-                elo_change: 127.71466937091441,
+                elo_change: 127.71466970686356,
                 platform: "start"
             },
         
             {
                 player_username:"Muerto",
                 other_player_username:"PMXHOMIE",
-                elo_change: 198.83382699499998,
+                elo_change: 198.833830576237,
                 platform: "start"
             },
         
             {
                 player_username:"Muerto",
                 other_player_username:"Panther",
-                elo_change: -102.62985154478861,
+                elo_change: -102.62985762427797,
                 platform: "start"
             },
         
@@ -21693,11 +21938,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Shyoshiguy",
-            elo: 1387.2665145030771,
+            elo: 1387.3305835535098,
             region: "EU",
             slug: "user/53532547",
             confidence: 17,
-            position: 100,
+            position: 101,
             player_info: {
                 best_wins: [
                     
@@ -21819,14 +22064,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Shyoshiguy",
                 other_player_username:"Fish Liquor",
-                elo_change: -37.91594277458648,
+                elo_change: -37.85264114666916,
                 platform: "start"
             },
         
             {
                 player_username:"Shyoshiguy",
                 other_player_username:"FGCConex",
-                elo_change: -55.9381338343926,
+                elo_change: -55.93736641187729,
                 platform: "start"
             },
         
@@ -21945,7 +22190,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/a5a1315a",
             confidence: 8,
-            position: 101,
+            position: 102,
             player_info: {
                 best_wins: [
                     
@@ -22110,11 +22355,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "E30",
-            elo: 1381.8232249159405,
+            elo: 1382.898610647042,
             region: "NA",
             slug: "user/17970918",
             confidence: 4,
-            position: 102,
+            position: 103,
             player_info: {
                 best_wins: [
                     
@@ -22180,28 +22425,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"E30",
                 other_player_username:"Pokke",
-                elo_change: -29.505441117026066,
+                elo_change: -29.527968760517524,
                 platform: "start"
             },
         
             {
                 player_username:"E30",
                 other_player_username:"Jay314",
-                elo_change: 179.19364213782933,
+                elo_change: 179.79938141967114,
                 platform: "start"
             },
         
             {
                 player_username:"E30",
                 other_player_username:"Sturmfresser",
-                elo_change: 107.0778237894051,
+                elo_change: 107.1883917808259,
                 platform: "start"
             },
         
             {
                 player_username:"E30",
                 other_player_username:"Kitasan Black",
-                elo_change: -24.942799894267864,
+                elo_change: -24.5611937929375,
                 platform: "start"
             },
         
@@ -22215,7 +22460,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/9d7e0975",
             confidence: 6,
-            position: 103,
+            position: 104,
             player_info: {
                 best_wins: [
                     
@@ -22354,7 +22599,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/dac7a670",
             confidence: 6,
-            position: 104,
+            position: 105,
             player_info: {
                 best_wins: [
                     
@@ -22485,7 +22730,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/446391b4",
             confidence: 9,
-            position: 105,
+            position: 106,
             player_info: {
                 best_wins: [
                     
@@ -22627,7 +22872,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/d36e8af5",
             confidence: 6,
-            position: 106,
+            position: 107,
             player_info: {
                 best_wins: [
                     
@@ -22754,11 +22999,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Oguri Cap",
-            elo: 1367.0780338125621,
+            elo: 1367.12397499568,
             region: "UNK",
             slug: "user/c7e96de0",
             confidence: 43,
-            position: 107,
+            position: 108,
             player_info: {
                 best_wins: [
                     
@@ -22936,154 +23181,154 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Neptastic",
-                elo_change: -16.786353301732788,
+                elo_change: -16.78880448389168,
                 platform: "challonge"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 62.75539148130724,
+                elo_change: 62.747586396698125,
                 platform: "challonge"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sonikun",
-                elo_change: -6.448247738352393,
+                elo_change: -6.449039646955725,
                 platform: "challonge"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Hachi",
-                elo_change: -10.468322757991018,
+                elo_change: -10.470467564605997,
                 platform: "challonge"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sora",
-                elo_change: 15.705483685550234,
+                elo_change: 15.714298613805113,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Burnt Bread",
-                elo_change: -2.3197298433583455,
+                elo_change: -2.3197825929089504,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sora",
-                elo_change: 17.567198023520632,
+                elo_change: 17.577826708791918,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Burnt Bread",
-                elo_change: -2.273813744739755,
+                elo_change: -2.273824055588193,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sora",
-                elo_change: 19.899198346750836,
+                elo_change: 19.911779854583756,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Burnt Bread",
-                elo_change: -2.2346008371612243,
+                elo_change: -2.2345637548135073,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sora",
-                elo_change: 22.836644553249926,
+                elo_change: 22.850589167744147,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Burnt Bread",
-                elo_change: -2.217710101430839,
+                elo_change: -2.2176291049484007,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sora",
-                elo_change: 26.971082906786705,
+                elo_change: 26.982332570189556,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Burnt Bread",
-                elo_change: -2.281312361530354,
+                elo_change: -2.2812474466006734,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: -10.856692000980502,
+                elo_change: -10.856100746670563,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"FGCConex",
-                elo_change: 22.942603510082336,
+                elo_change: 22.942658966348517,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"TomoA",
-                elo_change: -2.8550296852308747,
+                elo_change: -2.8549030923222745,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"XJ-9",
-                elo_change: 24.00215719619041,
+                elo_change: 24.002209011701098,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Gex",
-                elo_change: -6.180514506331519,
+                elo_change: -6.180320553390175,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Sturmfresser",
-                elo_change: 25.548281298820257,
+                elo_change: 25.54832435762046,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"Fish Liquor",
-                elo_change: 37.80593973987402,
+                elo_change: 37.80599926342052,
                 platform: "start"
             },
         
             {
                 player_username:"Oguri Cap",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: -9.181029783089798,
+                elo_change: -9.180356604885901,
                 platform: "start"
             },
         
@@ -23240,11 +23485,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "LitAtNightShow",
-            elo: 1360.7752026814364,
+            elo: 1361.2340372357364,
             region: "NA",
             slug: "user/1240f77a",
             confidence: 10,
-            position: 108,
+            position: 109,
             player_info: {
                 best_wins: [
                     
@@ -23300,70 +23545,70 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Burnt Bread",
-                elo_change: -8.860140848648825,
+                elo_change: -8.87051333448585,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Rodimus Prime",
-                elo_change: 20.653042489994277,
+                elo_change: 20.614172177588898,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Burnt Bread",
-                elo_change: -9.892217148177451,
+                elo_change: -9.905580236534206,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Rodimus Prime",
-                elo_change: 26.773937221870483,
+                elo_change: 26.738979911458046,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Burnt Bread",
-                elo_change: -11.267230371041478,
+                elo_change: -11.285138552858143,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Rodimus Prime",
-                elo_change: 37.238697929720956,
+                elo_change: 37.222908190962926,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Burnt Bread",
-                elo_change: -13.159600955935502,
+                elo_change: -13.185068870555142,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Rodimus Prime",
-                elo_change: 58.71545937211249,
+                elo_change: 58.77954792491687,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Burnt Bread",
-                elo_change: -15.35625692563167,
+                elo_change: -15.396791119853106,
                 platform: "start"
             },
         
             {
                 player_username:"LitAtNightShow",
                 other_player_username:"Rodimus Prime",
-                elo_change: 125.92951191717316,
+                elo_change: 126.52152114509613,
                 platform: "start"
             },
         
@@ -23377,7 +23622,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d875b9a3",
             confidence: 5,
-            position: 109,
+            position: 110,
             player_info: {
                 best_wins: [
                     
@@ -23471,11 +23716,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Xeagas",
-            elo: 1354.0714089036603,
+            elo: 1354.0718918115283,
             region: "NA",
             slug: "user/07774503",
             confidence: 7,
-            position: 110,
+            position: 111,
             player_info: {
                 best_wins: [
                     
@@ -23565,14 +23810,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Xeagas",
                 other_player_username:"Nago",
-                elo_change: -80.62835084119456,
+                elo_change: -80.62806127582553,
                 platform: "start"
             },
         
             {
                 player_username:"Xeagas",
                 other_player_username:"Nago",
-                elo_change: -149.21573432007244,
+                elo_change: -149.21554097757348,
                 platform: "start"
             },
         
@@ -23621,7 +23866,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e9a5af54",
             confidence: 4,
-            position: 111,
+            position: 112,
             player_info: {
                 best_wins: [
                     
@@ -23704,7 +23949,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/372c4302",
             confidence: 4,
-            position: 112,
+            position: 113,
             player_info: {
                 best_wins: [
                     
@@ -23809,11 +24054,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Jay314",
-            elo: 1351.4177616580218,
+            elo: 1352.510379732685,
             region: "NA",
             slug: "user/f9b0632f",
             confidence: 11,
-            position: 113,
+            position: 114,
             player_info: {
                 best_wins: [
                     
@@ -23911,42 +24156,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Jay314",
                 other_player_username:"Yat0ro",
-                elo_change: -37.83252472334084,
+                elo_change: -38.02073336882199,
                 platform: "start"
             },
         
             {
                 player_username:"Jay314",
                 other_player_username:"E30",
-                elo_change: -39.8115856117513,
+                elo_change: -39.90416900651826,
                 platform: "start"
             },
         
             {
                 player_username:"Jay314",
                 other_player_username:"Fish Liquor",
-                elo_change: 56.339394637793475,
+                elo_change: 56.28777938854796,
                 platform: "start"
             },
         
             {
                 player_username:"Jay314",
                 other_player_username:"Chosen Undead",
-                elo_change: -19.61904812491025,
+                elo_change: -19.77651387466949,
                 platform: "start"
             },
         
             {
                 player_username:"Jay314",
                 other_player_username:"Lavender",
-                elo_change: 93.08265542280174,
+                elo_change: 94.60072455229533,
                 platform: "start"
             },
         
             {
                 player_username:"Jay314",
                 other_player_username:"Fish Liquor",
-                elo_change: -86.8357032711449,
+                elo_change: -86.77128128672257,
                 platform: "start"
             },
         
@@ -23995,7 +24240,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/de31c924",
             confidence: 4,
-            position: 114,
+            position: 115,
             player_info: {
                 best_wins: [
                     
@@ -24078,7 +24323,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4bdff17b",
             confidence: 4,
-            position: 115,
+            position: 116,
             player_info: {
                 best_wins: [
                     
@@ -24161,7 +24406,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/fc6f4a3f",
             confidence: 8,
-            position: 116,
+            position: 117,
             player_info: {
                 best_wins: [
                     
@@ -24280,7 +24525,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/fac03a9e",
             confidence: 6,
-            position: 117,
+            position: 118,
             player_info: {
                 best_wins: [
                     
@@ -24411,7 +24656,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/c0741203",
             confidence: 5,
-            position: 118,
+            position: 119,
             player_info: {
                 best_wins: [
                     
@@ -24523,11 +24768,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Ace Wonder",
-            elo: 1338.962641262773,
+            elo: 1338.9646242779202,
             region: "NA",
             slug: "user/05e47dd9",
             confidence: 13,
-            position: 119,
+            position: 120,
             player_info: {
                 best_wins: [
                     
@@ -24633,63 +24878,63 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Ace Wonder",
                 other_player_username:"thechriss2004s",
-                elo_change: -22.695844312959025,
+                elo_change: -22.695653746038488,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"ShadowMikey",
-                elo_change: 14.096940921196165,
+                elo_change: 14.097020002531963,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"thechriss2004s",
-                elo_change: -30.951542755840364,
+                elo_change: -30.95130635767805,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"ShadowMikey",
-                elo_change: 18.62071101035599,
+                elo_change: 18.620815831816344,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"thechriss2004s",
-                elo_change: -47.220653409463694,
+                elo_change: -47.22034154445191,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"ShadowMikey",
-                elo_change: 26.181619767146685,
+                elo_change: 26.18176686042625,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"thechriss2004s",
-                elo_change: -85.30546432390884,
+                elo_change: -85.30505099946595,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"ShadowMikey",
-                elo_change: 38.944790779834875,
+                elo_change: 38.9449855325779,
                 platform: "start"
             },
         
             {
                 player_username:"Ace Wonder",
                 other_player_username:"thechriss2004s",
-                elo_change: -171.56530223843424,
+                elo_change: -171.56499712664345,
                 platform: "start"
             },
         
@@ -24727,11 +24972,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "BUMBACHUNGA",
-            elo: 1337.6136497134455,
+            elo: 1337.6296547089078,
             region: "NA",
             slug: "user/39dcdc1f",
             confidence: 49,
-            position: 120,
+            position: 121,
             player_info: {
                 best_wins: [
                     
@@ -24967,126 +25212,126 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Oguri Cap",
-                elo_change: -44.6198095132122,
+                elo_change: -44.615640093445336,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -3.3264725221715707,
+                elo_change: -3.3263768426756997,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Anima",
-                elo_change: -15.054284322941385,
+                elo_change: -15.055030516159832,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"MysteryRacer21",
-                elo_change: -11.011641927446817,
+                elo_change: -11.012187724642217,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -8.804837318172076,
+                elo_change: -8.804425564369922,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Rennikz",
-                elo_change: 17.742362763827487,
+                elo_change: 17.742565447688094,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"KingofNinjas789",
-                elo_change: -8.831488937157246,
+                elo_change: -8.83102380192895,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Rennikz",
-                elo_change: -46.015797561076624,
+                elo_change: -46.017953295209054,
                 platform: "challonge"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Oguri Cap",
-                elo_change: 10.016401024632614,
+                elo_change: 10.016173304727772,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Sprite",
-                elo_change: -13.369201159854128,
+                elo_change: -13.36980209167109,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Intimidaving",
-                elo_change: 27.897399513857863,
+                elo_change: 27.898046695027915,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"TomoA",
-                elo_change: -5.314151814833167,
+                elo_change: -5.314358621674273,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Zarlet",
-                elo_change: 11.555378994146167,
+                elo_change: 11.555502123918359,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Serene Smile",
-                elo_change: -11.554073668202136,
+                elo_change: -11.55488402136939,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Oguri Cap",
-                elo_change: 8.35410188210517,
+                elo_change: 8.353858252111877,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Sonikun",
-                elo_change: -3.1443458409125924,
+                elo_change: -3.144308170316208,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Reilly",
-                elo_change: -8.241026192703657,
+                elo_change: -8.232862272354623,
                 platform: "start"
             },
         
             {
                 player_username:"BUMBACHUNGA",
                 other_player_username:"Reilly",
-                elo_change: -9.3042956201798,
+                elo_change: -9.297070032489273,
                 platform: "start"
             },
         
@@ -25313,11 +25558,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Rennikz",
-            elo: 1337.372615389845,
+            elo: 1337.3881965626933,
             region: "NA",
             slug: "user/1ef47506",
             confidence: 8,
-            position: 121,
+            position: 122,
             player_info: {
                 best_wins: [
                     
@@ -25357,35 +25602,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Rennikz",
                 other_player_username:"JGotchaBEEzy",
-                elo_change: 38.501112931880925,
+                elo_change: 38.51111077334053,
                 platform: "challonge"
             },
         
             {
                 player_username:"Rennikz",
                 other_player_username:"MysteryRacer21",
-                elo_change: -47.06128402270838,
+                elo_change: -47.06236997754104,
                 platform: "challonge"
             },
         
             {
                 player_username:"Rennikz",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: -41.74071023810461,
+                elo_change: -41.73988965640979,
                 platform: "challonge"
             },
         
             {
                 player_username:"Rennikz",
                 other_player_username:"Anima",
-                elo_change: -86.22180313983267,
+                elo_change: -86.22399768007926,
                 platform: "challonge"
             },
         
             {
                 player_username:"Rennikz",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: 340.5669389572354,
+                elo_change: 340.57498220200864,
                 platform: "challonge"
             },
         
@@ -25420,7 +25665,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/96021352",
             confidence: 4,
-            position: 122,
+            position: 123,
             player_info: {
                 best_wins: [
                     
@@ -25503,7 +25748,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/e4075444",
             confidence: 10,
-            position: 123,
+            position: 124,
             player_info: {
                 best_wins: [
                     
@@ -25670,7 +25915,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4ac53514",
             confidence: 14,
-            position: 124,
+            position: 125,
             player_info: {
                 best_wins: [
                     
@@ -25879,7 +26124,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/66b96b3f",
             confidence: 11,
-            position: 125,
+            position: 126,
             player_info: {
                 best_wins: [
                     
@@ -26039,11 +26284,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Yellow_SB2",
-            elo: 1329.6867928703307,
+            elo: 1329.6942130489122,
             region: "NA",
             slug: "user/2a9e97ae",
             confidence: 10,
-            position: 126,
+            position: 127,
             player_info: {
                 best_wins: [
                     
@@ -26099,70 +26344,70 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"ShadowMikey",
-                elo_change: 16.235172419062337,
+                elo_change: 16.235129610291096,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"Monkey :)",
-                elo_change: -14.37119378558782,
+                elo_change: -14.37086774572299,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"ShadowMikey",
-                elo_change: 22.127570086431206,
+                elo_change: 22.127521889264244,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"Monkey :)",
-                elo_change: -17.761589863150675,
+                elo_change: -17.761105260701925,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"ShadowMikey",
-                elo_change: 33.334740629333965,
+                elo_change: 33.33469724879069,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"Monkey :)",
-                elo_change: -22.98887348062749,
+                elo_change: -22.98806824608846,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"ShadowMikey",
-                elo_change: 60.23427107278803,
+                elo_change: 60.23432572925071,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"Monkey :)",
-                elo_change: -30.760476256186166,
+                elo_change: -30.758876657184828,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"ShadowMikey",
-                elo_change: 155.82355987464257,
+                elo_change: 155.82486315844176,
                 platform: "start"
             },
         
             {
                 player_username:"Yellow_SB2",
                 other_player_username:"Monkey :)",
-                elo_change: -22.186387826375267,
+                elo_change: -22.183406677428138,
                 platform: "start"
             },
         
@@ -26176,7 +26421,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/658d1883",
             confidence: 4,
-            position: 127,
+            position: 128,
             player_info: {
                 best_wins: [
                     
@@ -26259,7 +26504,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/762af489",
             confidence: 4,
-            position: 128,
+            position: 129,
             player_info: {
                 best_wins: [
                     
@@ -26342,7 +26587,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/1dc503f3",
             confidence: 6,
-            position: 129,
+            position: 130,
             player_info: {
                 best_wins: [
                     
@@ -26502,52 +26747,36 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "SpicyChedderJack",
-            elo: 1319.4266856376844,
+            username: "Lucy the Lamia",
+            elo: 1315.690752951414,
             region: "NA",
-            slug: "user/2321d491",
-            confidence: 10,
-            position: 130,
+            slug: "user/9b67998a",
+            confidence: 7,
+            position: 131,
             player_info: {
                 best_wins: [
                     
         {
-            winner_name:"SpicyChedderJack",
+            winner_name:"Lucy the Lamia",
             winner_score:3,
-            loser_name:"BeanutButterBud",
+            loser_name:"CjSphinx",
+            loser_score:1
+        },
+
+        
+        {
+            winner_name:"Lucy the Lamia",
+            winner_score:3,
+            loser_name:"Tron_ultimate_XX",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"Lucy the Lamia",
+            winner_score:3,
+            loser_name:"serraph",
             loser_score:2
-        },
-
-        
-        {
-            winner_name:"SpicyChedderJack",
-            winner_score:3,
-            loser_name:"BeanutButterBud",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"SpicyChedderJack",
-            winner_score:3,
-            loser_name:"Sonickick",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"SpicyChedderJack",
-            winner_score:3,
-            loser_name:"Konk",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"SpicyChedderJack",
-            winner_score:3,
-            loser_name:"Renna",
-            loser_score:0
         },
 
         
@@ -26555,24 +26784,16 @@ export const rating_list:Array<UserRatingItem> = [
                 rivals: [
                     
             {
-            rival_name: "BeanutButterBud",
-            rival_wins: 2,
+            rival_name: "serraph",
+            rival_wins: 1,
             rival_losses:0,
             recent_sets: [
                 
                         {
-                            winner_name:"SpicyChedderJack",
+                            winner_name:"Lucy the Lamia",
                             winner_score:3,
-                            loser_name:"BeanutButterBud",
+                            loser_name:"serraph",
                             loser_score:2
-                        },
-                
-                        
-                        {
-                            winner_name:"SpicyChedderJack",
-                            winner_score:3,
-                            loser_name:"BeanutButterBud",
-                            loser_score:1
                         },
                 
                         
@@ -26585,72 +26806,51 @@ export const rating_list:Array<UserRatingItem> = [
             player_elo_history: [
                 
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"Sonickick",
-                elo_change: 42.07664947066996,
+                player_username:"Lucy the Lamia",
+                other_player_username:"Chosen Undead",
+                elo_change: -14.553889514611228,
                 platform: "start"
             },
         
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"BXR",
-                elo_change: -21.324686477307978,
+                player_username:"Lucy the Lamia",
+                other_player_username:"Tron_ultimate_XX",
+                elo_change: 18.31388550616157,
                 platform: "start"
             },
         
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"BXR",
-                elo_change: -30.643772376346078,
+                player_username:"Lucy the Lamia",
+                other_player_username:"Lavender",
+                elo_change: -67.77796828646751,
                 platform: "start"
             },
         
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"BeanutButterBud",
-                elo_change: 72.9678758761313,
+                player_username:"Lucy the Lamia",
+                other_player_username:"CjSphinx",
+                elo_change: 147.406027311833,
                 platform: "start"
             },
         
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"BXR",
-                elo_change: -30.307718384812688,
+                player_username:"Lucy the Lamia",
+                other_player_username:"DreemWyvern",
+                elo_change: -28.238612029294018,
                 platform: "start"
             },
         
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"Renna",
-                elo_change: 58.90968763916021,
+                player_username:"Lucy the Lamia",
+                other_player_username:"serraph",
+                elo_change: 179.85626742477302,
                 platform: "start"
             },
         
             {
-                player_username:"SpicyChedderJack",
-                other_player_username:"Shadowpelt",
-                elo_change: -102.31487929893092,
-                platform: "start"
-            },
-        
-            {
-                player_username:"SpicyChedderJack",
-                other_player_username:"Konk",
-                elo_change: 138.616775532779,
-                platform: "start"
-            },
-        
-            {
-                player_username:"SpicyChedderJack",
-                other_player_username:"BeanutButterBud",
-                elo_change: 210.25886242144043,
-                platform: "start"
-            },
-        
-            {
-                player_username:"SpicyChedderJack",
-                other_player_username:"Shadowpelt",
-                elo_change: -168.81210876509886,
+                player_username:"Lucy the Lamia",
+                other_player_username:"amberrr",
+                elo_change: -69.31495746098085,
                 platform: "start"
             },
         
@@ -26664,7 +26864,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/482bb1df",
             confidence: 11,
-            position: 131,
+            position: 132,
             player_info: {
                 best_wins: [
                     
@@ -26815,118 +27015,6 @@ export const rating_list:Array<UserRatingItem> = [
                 player_username:"JR121",
                 other_player_username:"Sorana",
                 elo_change: -102.62985762427797,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
-            username: "Lucy the Lamia",
-            elo: 1313.7589451390145,
-            region: "NA",
-            slug: "user/9b67998a",
-            confidence: 7,
-            position: 132,
-            player_info: {
-                best_wins: [
-                    
-        {
-            winner_name:"Lucy the Lamia",
-            winner_score:3,
-            loser_name:"CjSphinx",
-            loser_score:1
-        },
-
-        
-        {
-            winner_name:"Lucy the Lamia",
-            winner_score:3,
-            loser_name:"Tron_ultimate_XX",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"Lucy the Lamia",
-            winner_score:3,
-            loser_name:"serraph",
-            loser_score:2
-        },
-
-        
-                ],
-                rivals: [
-                    
-            {
-            rival_name: "serraph",
-            rival_wins: 1,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"Lucy the Lamia",
-                            winner_score:3,
-                            loser_name:"serraph",
-                            loser_score:2
-                        },
-                
-                        
-            ]
-            },
-
-            
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"Chosen Undead",
-                elo_change: -14.456834860567142,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"Tron_ultimate_XX",
-                elo_change: 18.49900434302458,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"Lavender",
-                elo_change: -69.9919495897741,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"CjSphinx",
-                elo_change: 147.406027311833,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"DreemWyvern",
-                elo_change: -28.238612029294018,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"serraph",
-                elo_change: 179.85626742477302,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Lucy the Lamia",
-                other_player_username:"amberrr",
-                elo_change: -69.31495746098085,
                 platform: "start"
             },
         
@@ -27367,7 +27455,7 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "YOGAMEWIZARD",
-            elo: 1304.6936989013022,
+            elo: 1304.698355156087,
             region: "NA",
             slug: "user/38b9de27",
             confidence: 6,
@@ -27419,42 +27507,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"YOGAMEWIZARD",
                 other_player_username:"NuclearTaco2042",
-                elo_change: -50.074405192099675,
+                elo_change: -50.074304968163005,
                 platform: "start"
             },
         
             {
                 player_username:"YOGAMEWIZARD",
                 other_player_username:"Nago",
-                elo_change: 132.05634138528194,
+                elo_change: 132.05719376996876,
                 platform: "start"
             },
         
             {
                 player_username:"YOGAMEWIZARD",
                 other_player_username:"Monkey :)",
-                elo_change: -18.01966419377254,
+                elo_change: -18.01891775403851,
                 platform: "start"
             },
         
             {
                 player_username:"YOGAMEWIZARD",
                 other_player_username:"NuclearTaco2042",
-                elo_change: -117.35575758705613,
+                elo_change: -117.35607932616017,
                 platform: "start"
             },
         
             {
                 player_username:"YOGAMEWIZARD",
                 other_player_username:"Nago",
-                elo_change: 221.3071277731617,
+                elo_change: 221.3089439493799,
                 platform: "start"
             },
         
             {
                 player_username:"YOGAMEWIZARD",
                 other_player_username:"Monkey :)",
-                elo_change: -13.219943284213059,
+                elo_change: -13.218480514899966,
                 platform: "start"
             },
         
@@ -28191,12 +28279,95 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "EinAblaze",
+            elo: 1290.860481399469,
+            region: "SA",
+            slug: "user/6334a6bc",
+            confidence: 4,
+            position: 145,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"EinAblaze",
+            winner_score:3,
+            loser_name:"Lavender",
+            loser_score:2
+        },
+
+        
+        {
+            winner_name:"EinAblaze",
+            winner_score:3,
+            loser_name:"TvError",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "Lavender",
+            rival_wins: 1,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"EinAblaze",
+                            winner_score:3,
+                            loser_name:"Lavender",
+                            loser_score:2
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"EinAblaze",
+                other_player_username:"TvError",
+                elo_change: 40.337783962348794,
+                platform: "start"
+            },
+        
+            {
+                player_username:"EinAblaze",
+                other_player_username:"Lavender",
+                elo_change: 217.3266206270489,
+                platform: "start"
+            },
+        
+            {
+                player_username:"EinAblaze",
+                other_player_username:"jadestar63",
+                elo_change: -16.444379503779828,
+                platform: "start"
+            },
+        
+            {
+                player_username:"EinAblaze",
+                other_player_username:"Fish Liquor",
+                elo_change: -100.35954368614875,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "LuckyNaegi",
             elo: 1288.9417188884563,
             region: "NA",
             slug: "user/84d50933",
             confidence: 27,
-            position: 145,
+            position: 146,
             player_info: {
                 best_wins: [
                     
@@ -28515,27 +28686,27 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "EinAblaze",
-            elo: 1287.8234896819458,
-            region: "SA",
-            slug: "user/6334a6bc",
+            username: "Kirabo",
+            elo: 1285.525505225348,
+            region: "UNK",
+            slug: "NONE",
             confidence: 4,
-            position: 146,
+            position: 147,
             player_info: {
                 best_wins: [
                     
         {
-            winner_name:"EinAblaze",
+            winner_name:"Kirabo",
             winner_score:3,
-            loser_name:"Lavender",
-            loser_score:2
+            loser_name:"Squidlebit",
+            loser_score:0
         },
 
         
         {
-            winner_name:"EinAblaze",
+            winner_name:"Kirabo",
             winner_score:3,
-            loser_name:"TvError",
+            loser_name:"AdamantAutumn_9",
             loser_score:0
         },
 
@@ -28544,16 +28715,16 @@ export const rating_list:Array<UserRatingItem> = [
                 rivals: [
                     
             {
-            rival_name: "Lavender",
+            rival_name: "Squidlebit",
             rival_wins: 1,
             rival_losses:0,
             recent_sets: [
                 
                         {
-                            winner_name:"EinAblaze",
+                            winner_name:"Kirabo",
                             winner_score:3,
-                            loser_name:"Lavender",
-                            loser_score:2
+                            loser_name:"Squidlebit",
+                            loser_score:0
                         },
                 
                         
@@ -28566,30 +28737,30 @@ export const rating_list:Array<UserRatingItem> = [
             player_elo_history: [
                 
             {
-                player_username:"EinAblaze",
-                other_player_username:"TvError",
-                elo_change: 39.28178396454655,
+                player_username:"Kirabo",
+                other_player_username:"AdamantAutumn_9",
+                elo_change: 56.545449364027945,
                 platform: "start"
             },
         
             {
-                player_username:"EinAblaze",
-                other_player_username:"Lavender",
-                elo_change: 215.48021658490597,
+                player_username:"Kirabo",
+                other_player_username:"Squidlebit",
+                elo_change: 145.17893257588548,
                 platform: "start"
             },
         
             {
-                player_username:"EinAblaze",
-                other_player_username:"jadestar63",
-                elo_change: -16.435578363188597,
+                player_username:"Kirabo",
+                other_player_username:"SpicyChedderJack",
+                elo_change: -42.03148550375977,
                 platform: "start"
             },
         
             {
-                player_username:"EinAblaze",
-                other_player_username:"Fish Liquor",
-                elo_change: -100.5029325043181,
+                player_username:"Kirabo",
+                other_player_username:"BXR",
+                elo_change: -24.16739121080559,
                 platform: "start"
             },
         
@@ -28603,7 +28774,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/ee332be2",
             confidence: 8,
-            position: 147,
+            position: 148,
             player_info: {
                 best_wins: [
                     
@@ -28718,11 +28889,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "EX Falchion",
-            elo: 1282.2936858995615,
+            elo: 1282.295638463048,
             region: "NA",
             slug: "user/7929fcfc",
             confidence: 8,
-            position: 148,
+            position: 149,
             player_info: {
                 best_wins: [
                     
@@ -28804,42 +28975,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"EX Falchion",
                 other_player_username:"MisfitxPanda",
-                elo_change: 43.964866756033416,
+                elo_change: 43.96500662573635,
                 platform: "start"
             },
         
             {
                 player_username:"EX Falchion",
                 other_player_username:"Tortree",
-                elo_change: 44.48965277219054,
+                elo_change: 44.48981980016197,
                 platform: "start"
             },
         
             {
                 player_username:"EX Falchion",
                 other_player_username:"Monkey :)",
-                elo_change: -12.616916867174496,
+                elo_change: -12.616213091363761,
                 platform: "start"
             },
         
             {
                 player_username:"EX Falchion",
                 other_player_username:"MisfitxPanda",
-                elo_change: 106.71631416296373,
+                elo_change: 106.71652756814387,
                 platform: "start"
             },
         
             {
                 player_username:"EX Falchion",
                 other_player_username:"Tortree",
-                elo_change: 132.83248143133017,
+                elo_change: 132.83289151792394,
                 platform: "start"
             },
         
             {
                 player_username:"EX Falchion",
                 other_player_username:"Monkey :)",
-                elo_change: -4.757700209485392,
+                elo_change: -4.757381811258028,
                 platform: "start"
             },
         
@@ -28863,11 +29034,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Will Power",
-            elo: 1281.794596899476,
+            elo: 1281.7949312117094,
             region: "NA",
             slug: "user/7107641c",
             confidence: 4,
-            position: 149,
+            position: 150,
             player_info: {
                 best_wins: [
                     
@@ -28915,28 +29086,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Will Power",
                 other_player_username:"MobiusRaven",
-                elo_change: 72.61749053525136,
+                elo_change: 72.61748913350334,
                 platform: "start"
             },
         
             {
                 player_username:"Will Power",
                 other_player_username:"RNGG",
-                elo_change: -41.200227095650234,
+                elo_change: -41.20005702381218,
                 platform: "start"
             },
         
             {
                 player_username:"Will Power",
                 other_player_username:"MobiusRaven",
-                elo_change: 178.1350563468086,
+                elo_change: 178.13506456853474,
                 platform: "start"
             },
         
             {
                 player_username:"Will Power",
                 other_player_username:"RNGG",
-                elo_change: -77.75772288693383,
+                elo_change: -77.75756546651655,
                 platform: "start"
             },
         
@@ -28950,7 +29121,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/90465418",
             confidence: 8,
-            position: 150,
+            position: 151,
             player_info: {
                 best_wins: [
                     
@@ -29069,7 +29240,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/6d93888d",
             confidence: 5,
-            position: 151,
+            position: 152,
             player_info: {
                 best_wins: [
                     
@@ -29193,7 +29364,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/fc6763c6",
             confidence: 4,
-            position: 152,
+            position: 153,
             player_info: {
                 best_wins: [
                     
@@ -29276,7 +29447,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/cfe9de71",
             confidence: 8,
-            position: 153,
+            position: 154,
             player_info: {
                 best_wins: [
                     
@@ -29391,11 +29562,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "hyperHICO",
-            elo: 1271.999365176371,
+            elo: 1271.999376346154,
             region: "NA",
             slug: "user/7d316eac",
             confidence: 4,
-            position: 154,
+            position: 155,
             player_info: {
                 best_wins: [
                     
@@ -29461,28 +29632,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"hyperHICO",
                 other_player_username:"Lukiro",
-                elo_change: -109.57416440257043,
+                elo_change: -109.57415620363918,
                 platform: "start"
             },
         
             {
                 player_username:"hyperHICO",
                 other_player_username:"Babel",
-                elo_change: 115.70372076591661,
+                elo_change: 115.70372667610104,
                 platform: "start"
             },
         
             {
                 player_username:"hyperHICO",
                 other_player_username:"Johnny Tatsumi",
-                elo_change: 174.3181734031898,
+                elo_change: 174.31818262047386,
                 platform: "start"
             },
         
             {
                 player_username:"hyperHICO",
                 other_player_username:"Muerto",
-                elo_change: -58.448364590165056,
+                elo_change: -58.44837674678183,
                 platform: "start"
             },
         
@@ -29496,7 +29667,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/a8d0b49a",
             confidence: 4,
-            position: 155,
+            position: 156,
             player_info: {
                 best_wins: [
                     
@@ -29597,7 +29768,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4fce4e32",
             confidence: 5,
-            position: 156,
+            position: 157,
             player_info: {
                 best_wins: [
                     
@@ -29713,7 +29884,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4aece8e1",
             confidence: 4,
-            position: 157,
+            position: 158,
             player_info: {
                 best_wins: [
                     
@@ -29796,7 +29967,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/9c40bb79",
             confidence: 6,
-            position: 158,
+            position: 159,
             player_info: {
                 best_wins: [
                     
@@ -29875,7 +30046,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/fc8d6bc7",
             confidence: 3,
-            position: 159,
+            position: 160,
             player_info: {
                 best_wins: [
                     
@@ -29943,7 +30114,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/bde43c0a",
             confidence: 4,
-            position: 160,
+            position: 161,
             player_info: {
                 best_wins: [
                     
@@ -30026,7 +30197,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/8fc24423",
             confidence: 4,
-            position: 161,
+            position: 162,
             player_info: {
                 best_wins: [
                     
@@ -30105,11 +30276,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Thejimmy246",
-            elo: 1256.696610796186,
+            elo: 1256.6966447263053,
             region: "NA",
             slug: "user/721214b2",
             confidence: 4,
-            position: 162,
+            position: 163,
             player_info: {
                 best_wins: [
                     
@@ -30175,28 +30346,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Thejimmy246",
                 other_player_username:"Lukiro",
-                elo_change: -68.35669889898759,
+                elo_change: -68.3566439223107,
                 platform: "start"
             },
         
             {
                 player_username:"Thejimmy246",
                 other_player_username:"MH Rox",
-                elo_change: 139.07151160706735,
+                elo_change: 139.07149584408853,
                 platform: "start"
             },
         
             {
                 player_username:"Thejimmy246",
                 other_player_username:"Azor DC",
-                elo_change: 209.78835111966828,
+                elo_change: 209.7883387653228,
                 platform: "start"
             },
         
             {
                 player_username:"Thejimmy246",
                 other_player_username:"Lukiro",
-                elo_change: -173.8065530315621,
+                elo_change: -173.80654596079535,
                 platform: "start"
             },
         
@@ -30210,7 +30381,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/c4ffdadf",
             confidence: 2,
-            position: 163,
+            position: 164,
             player_info: {
                 best_wins: [
                     
@@ -30267,11 +30438,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Johnny Tatsumi",
-            elo: 1253.888902469928,
+            elo: 1253.8889001684827,
             region: "NA",
             slug: "user/d09de9c8",
             confidence: 4,
-            position: 164,
+            position: 165,
             player_info: {
                 best_wins: [
                     
@@ -30319,28 +30490,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Johnny Tatsumi",
                 other_player_username:"JBC6382",
-                elo_change: 79.08992220247274,
+                elo_change: 79.08991707789187,
                 platform: "start"
             },
         
             {
                 player_username:"Johnny Tatsumi",
                 other_player_username:"Panther",
-                elo_change: -22.676250290656526,
+                elo_change: -22.676242609136807,
                 platform: "start"
             },
         
             {
                 player_username:"Johnny Tatsumi",
                 other_player_username:"Taki",
-                elo_change: 203.25761850055778,
+                elo_change: 203.25761226934878,
                 platform: "start"
             },
         
             {
                 player_username:"Johnny Tatsumi",
                 other_player_username:"hyperHICO",
-                elo_change: -155.7823879424459,
+                elo_change: -155.78238656962117,
                 platform: "start"
             },
         
@@ -30354,7 +30525,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/185022ba",
             confidence: 2,
-            position: 165,
+            position: 166,
             player_info: {
                 best_wins: [
                     
@@ -30415,7 +30586,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/35ad67c1",
             confidence: 4,
-            position: 166,
+            position: 167,
             player_info: {
                 best_wins: [
                     
@@ -30498,7 +30669,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/fa6091d8",
             confidence: 2,
-            position: 167,
+            position: 168,
             player_info: {
                 best_wins: [
                     
@@ -30559,7 +30730,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/bab3159b",
             confidence: 4,
-            position: 168,
+            position: 169,
             player_info: {
                 best_wins: [
                     
@@ -30642,7 +30813,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/28d1d61b",
             confidence: 4,
-            position: 169,
+            position: 170,
             player_info: {
                 best_wins: [
                     
@@ -30743,7 +30914,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/d2d60ba3",
             confidence: 9,
-            position: 170,
+            position: 171,
             player_info: {
                 best_wins: [
                     
@@ -30869,7 +31040,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/15219533",
             confidence: 14,
-            position: 171,
+            position: 172,
             player_info: {
                 best_wins: [
                     
@@ -31054,7 +31225,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/b3740aa8",
             confidence: 4,
-            position: 172,
+            position: 173,
             player_info: {
                 best_wins: [
                     
@@ -31069,7 +31240,7 @@ export const rating_list:Array<UserRatingItem> = [
         {
             winner_name:"Arvald",
             winner_score:3,
-            loser_name:"Richi the Moon",
+            loser_name:"Riichi the Moon",
             loser_score:0
         },
 
@@ -31101,7 +31272,7 @@ export const rating_list:Array<UserRatingItem> = [
                 
             {
                 player_username:"Arvald",
-                other_player_username:"Richi the Moon",
+                other_player_username:"Riichi the Moon",
                 elo_change: 76.25471898036267,
                 platform: "start"
             },
@@ -31137,7 +31308,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4f12aafb",
             confidence: 4,
-            position: 173,
+            position: 174,
             player_info: {
                 best_wins: [
                     
@@ -31220,7 +31391,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/51fc25d3",
             confidence: 4,
-            position: 174,
+            position: 175,
             player_info: {
                 best_wins: [
                     
@@ -31321,7 +31492,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e62334f2",
             confidence: 4,
-            position: 175,
+            position: 176,
             player_info: {
                 best_wins: [
                     
@@ -31400,11 +31571,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "JGotchaBEEzy",
-            elo: 1227.4081521449773,
+            elo: 1227.516239782566,
             region: "NA",
             slug: "user/f144924e",
             confidence: 10,
-            position: 176,
+            position: 177,
             player_info: {
                 best_wins: [
                     
@@ -31468,21 +31639,21 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"JGotchaBEEzy",
                 other_player_username:"MysteryRacer21",
-                elo_change: -15.220384905584297,
+                elo_change: -15.226066904938534,
                 platform: "challonge"
             },
         
             {
                 player_username:"JGotchaBEEzy",
                 other_player_username:"Rennikz",
-                elo_change: -42.34789676056107,
+                elo_change: -42.36044755660487,
                 platform: "challonge"
             },
         
             {
                 player_username:"JGotchaBEEzy",
                 other_player_username:"Patneko",
-                elo_change: 48.565320113380494,
+                elo_change: 48.691640546367125,
                 platform: "start"
             },
         
@@ -31545,7 +31716,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/9680cb1d",
             confidence: 2,
-            position: 177,
+            position: 178,
             player_info: {
                 best_wins: [
                     
@@ -31606,7 +31777,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "NONE",
             confidence: 4,
-            position: 178,
+            position: 179,
             player_info: {
                 best_wins: [
                     
@@ -31707,7 +31878,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4b1d555b",
             confidence: 3,
-            position: 179,
+            position: 180,
             player_info: {
                 best_wins: [
                     
@@ -31783,7 +31954,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/122c8f1a",
             confidence: 4,
-            position: 180,
+            position: 181,
             player_info: {
                 best_wins: [
                     
@@ -31862,11 +32033,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Mahihkan Sky",
-            elo: 1220.976881415903,
+            elo: 1220.9775408614369,
             region: "NA",
             slug: "user/1981f799",
             confidence: 8,
-            position: 181,
+            position: 182,
             player_info: {
                 best_wins: [
                     
@@ -31888,28 +32059,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Mahihkan Sky",
                 other_player_username:"Yui",
-                elo_change: -10.830185335511715,
+                elo_change: -10.83001967900168,
                 platform: "start"
             },
         
             {
                 player_username:"Mahihkan Sky",
                 other_player_username:"Yui",
-                elo_change: -12.458078347900027,
+                elo_change: -12.45790330241607,
                 platform: "start"
             },
         
             {
                 player_username:"Mahihkan Sky",
                 other_player_username:"Yui",
-                elo_change: -14.703321228277673,
+                elo_change: -14.703146150251996,
                 platform: "start"
             },
         
             {
                 player_username:"Mahihkan Sky",
                 other_player_username:"Yui",
-                elo_change: -18.019124231176193,
+                elo_change: -18.018980565662105,
                 platform: "start"
             },
         
@@ -31951,7 +32122,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/c2d92d7a",
             confidence: 4,
-            position: 182,
+            position: 183,
             player_info: {
                 best_wins: [
                     
@@ -32052,7 +32223,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/1df290d4",
             confidence: 2,
-            position: 183,
+            position: 184,
             player_info: {
                 best_wins: [
                     
@@ -32113,7 +32284,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/27f8b03b",
             confidence: 3,
-            position: 184,
+            position: 185,
             player_info: {
                 best_wins: [
                     
@@ -32176,12 +32347,190 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "LilSoonerFanInMO",
+            elo: 1212.6519177759371,
+            region: "NA",
+            slug: "user/6c0bad01",
+            confidence: 13,
+            position: 186,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"LilSoonerFanInMO",
+            winner_score:3,
+            loser_name:"jak_d_ripr",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"LilSoonerFanInMO",
+            winner_score:3,
+            loser_name:"jak_d_ripr",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"LilSoonerFanInMO",
+            winner_score:3,
+            loser_name:"Rodimus Prime",
+            loser_score:0
+        },
+
+        
+        {
+            winner_name:"LilSoonerFanInMO",
+            winner_score:3,
+            loser_name:"TvError",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "jak_d_ripr",
+            rival_wins: 3,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"LilSoonerFanInMO",
+                            winner_score:3,
+                            loser_name:"jak_d_ripr",
+                            loser_score:0
+                        },
+                
+                        
+                        {
+                            winner_name:"LilSoonerFanInMO",
+                            winner_score:3,
+                            loser_name:"jak_d_ripr",
+                            loser_score:0
+                        },
+                
+                        
+                        {
+                            winner_name:"LilSoonerFanInMO",
+                            winner_score:3,
+                            loser_name:"jak_d_ripr",
+                            loser_score:0
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"Rodimus Prime",
+                elo_change: 58.84400813127195,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"BrazenWhiteRose",
+                elo_change: -6.2997292126185584,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"TvError",
+                elo_change: 55.1902760850312,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"BXR",
+                elo_change: -6.50401906758475,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"Chicken Fish",
+                elo_change: -44.95164089826653,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"jak_d_ripr",
+                elo_change: 75.90171034522768,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"jadestar63",
+                elo_change: -6.134535705732333,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"DRAGUN-Xrd",
+                elo_change: -41.91046683448758,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"jak_d_ripr",
+                elo_change: 120.55969022770614,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"Lavender",
+                elo_change: -48.67656407259892,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"DRAGUN-Xrd",
+                elo_change: -113.06848968339818,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"jak_d_ripr",
+                elo_change: 221.54358393680707,
+                platform: "start"
+            },
+        
+            {
+                player_username:"LilSoonerFanInMO",
+                other_player_username:"Lavender",
+                elo_change: -201.84190547542005,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "bweans",
-            elo: 1209.0198219163337,
+            elo: 1209.0363944800101,
             region: "NA",
             slug: "user/71dad7ab",
             confidence: 22,
-            position: 185,
+            position: 187,
             player_info: {
                 best_wins: [
                     
@@ -32219,70 +32568,70 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"bweans",
                 other_player_username:"NepGear",
-                elo_change: -11.811895998171849,
+                elo_change: -11.80933963207599,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"Serene Smile",
-                elo_change: -8.205564518868641,
+                elo_change: -8.205779930483914,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"NepGear",
-                elo_change: -14.949305306486167,
+                elo_change: -14.946138003658234,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"Serene Smile",
-                elo_change: -9.21475477812919,
+                elo_change: -9.214854642781802,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"NepGear",
-                elo_change: -20.386067590745597,
+                elo_change: -20.382141663657876,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"Serene Smile",
-                elo_change: -10.637235337305583,
+                elo_change: -10.637149153269775,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"NepGear",
-                elo_change: -31.066722695547924,
+                elo_change: -31.06243209556942,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"Serene Smile",
-                elo_change: -12.695612386372659,
+                elo_change: -12.695271502291916,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"NepGear",
-                elo_change: -51.279015095541126,
+                elo_change: -51.27707505443664,
                 platform: "start"
             },
         
             {
                 player_username:"bweans",
                 other_player_username:"Serene Smile",
-                elo_change: -15.36272649720945,
+                elo_change: -15.362145962476234,
                 platform: "start"
             },
         
@@ -32376,11 +32725,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Jrock",
-            elo: 1208.148708619317,
+            elo: 1208.1493099937634,
             region: "NA",
             slug: "user/9f54ff46",
             confidence: 6,
-            position: 186,
+            position: 188,
             player_info: {
                 best_wins: [
                     
@@ -32428,21 +32777,21 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Jrock",
                 other_player_username:"Garryth",
-                elo_change: 122.21116685413904,
+                elo_change: 122.2113789251539,
                 platform: "start"
             },
         
             {
                 player_username:"Jrock",
                 other_player_username:"Intimidaving",
-                elo_change: -20.26861075040142,
+                elo_change: -20.268321126279034,
                 platform: "start"
             },
         
             {
                 player_username:"Jrock",
                 other_player_username:"Cythrin",
-                elo_change: -15.292903262882419,
+                elo_change: -15.292803583573232,
                 platform: "start"
             },
         
@@ -32472,190 +32821,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "LilSoonerFanInMO",
-            elo: 1207.74592872398,
-            region: "NA",
-            slug: "user/6c0bad01",
-            confidence: 13,
-            position: 187,
-            player_info: {
-                best_wins: [
-                    
-        {
-            winner_name:"LilSoonerFanInMO",
-            winner_score:3,
-            loser_name:"jak_d_ripr",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"LilSoonerFanInMO",
-            winner_score:3,
-            loser_name:"jak_d_ripr",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"LilSoonerFanInMO",
-            winner_score:3,
-            loser_name:"Rodimus Prime",
-            loser_score:0
-        },
-
-        
-        {
-            winner_name:"LilSoonerFanInMO",
-            winner_score:3,
-            loser_name:"TvError",
-            loser_score:0
-        },
-
-        
-                ],
-                rivals: [
-                    
-            {
-            rival_name: "jak_d_ripr",
-            rival_wins: 3,
-            rival_losses:0,
-            recent_sets: [
-                
-                        {
-                            winner_name:"LilSoonerFanInMO",
-                            winner_score:3,
-                            loser_name:"jak_d_ripr",
-                            loser_score:0
-                        },
-                
-                        
-                        {
-                            winner_name:"LilSoonerFanInMO",
-                            winner_score:3,
-                            loser_name:"jak_d_ripr",
-                            loser_score:0
-                        },
-                
-                        
-                        {
-                            winner_name:"LilSoonerFanInMO",
-                            winner_score:3,
-                            loser_name:"jak_d_ripr",
-                            loser_score:0
-                        },
-                
-                        
-            ]
-            },
-
-            
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"Rodimus Prime",
-                elo_change: 57.36861895227912,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"BrazenWhiteRose",
-                elo_change: -6.132481711806804,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"TvError",
-                elo_change: 54.466848646480685,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"BXR",
-                elo_change: -9.37843900281041,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"Chicken Fish",
-                elo_change: -44.95164089826653,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"jak_d_ripr",
-                elo_change: 75.90171034522768,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"jadestar63",
-                elo_change: -6.134535705732333,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"DRAGUN-Xrd",
-                elo_change: -41.91046683448758,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"jak_d_ripr",
-                elo_change: 120.55969022770614,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"Lavender",
-                elo_change: -48.67656407259892,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"DRAGUN-Xrd",
-                elo_change: -113.06848968339818,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"jak_d_ripr",
-                elo_change: 221.54358393680707,
-                platform: "start"
-            },
-        
-            {
-                player_username:"LilSoonerFanInMO",
-                other_player_username:"Lavender",
-                elo_change: -201.84190547542005,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "Night_Hunter47",
             elo: 1207.1438097508774,
             region: "UNK",
             slug: "user/ce6ace6e",
             confidence: 9,
-            position: 188,
+            position: 189,
             player_info: {
                 best_wins: [
                     
@@ -32789,7 +32960,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/3dc120df",
             confidence: 3,
-            position: 189,
+            position: 190,
             player_info: {
                 best_wins: [
                     
@@ -32857,7 +33028,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/da9a49ee",
             confidence: 6,
-            position: 190,
+            position: 191,
             player_info: {
                 best_wins: [
                     
@@ -32954,7 +33125,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/416f7ec8",
             confidence: 3,
-            position: 191,
+            position: 192,
             player_info: {
                 best_wins: [
                     
@@ -33018,11 +33189,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Azor DC",
-            elo: 1199.3113845455127,
+            elo: 1199.3114262192885,
             region: "NA",
             slug: "user/2bfab1f8",
             confidence: 4,
-            position: 192,
+            position: 193,
             player_info: {
                 best_wins: [
                     
@@ -33070,28 +33241,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Azor DC",
                 other_player_username:"Taki",
-                elo_change: 90.14891766291203,
+                elo_change: 90.1488886524794,
                 platform: "start"
             },
         
             {
                 player_username:"Azor DC",
                 other_player_username:"Muerto",
-                elo_change: -56.10648022885448,
+                elo_change: -56.106405517364465,
                 platform: "start"
             },
         
             {
                 player_username:"Azor DC",
                 other_player_username:"JBC6382",
-                elo_change: 225.13911436586898,
+                elo_change: 225.13908471259128,
                 platform: "start"
             },
         
             {
                 player_username:"Azor DC",
                 other_player_username:"Thejimmy246",
-                elo_change: -209.8701672544138,
+                elo_change: -209.87014162841774,
                 platform: "start"
             },
         
@@ -33105,7 +33276,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/083e6044",
             confidence: 3,
-            position: 193,
+            position: 194,
             player_info: {
                 best_wins: [
                     
@@ -33173,7 +33344,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/80057efe",
             confidence: 4,
-            position: 194,
+            position: 195,
             player_info: {
                 best_wins: [
                     
@@ -33248,7 +33419,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d0a2e213",
             confidence: 2,
-            position: 195,
+            position: 196,
             player_info: {
                 best_wins: [
                     
@@ -33309,7 +33480,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/58880ea3",
             confidence: 3,
-            position: 196,
+            position: 197,
             player_info: {
                 best_wins: [
                     
@@ -33377,7 +33548,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/7f625bcc",
             confidence: 2,
-            position: 197,
+            position: 198,
             player_info: {
                 best_wins: [
                     
@@ -33438,7 +33609,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/a5e78a1c",
             confidence: 4,
-            position: 198,
+            position: 199,
             player_info: {
                 best_wins: [
                     
@@ -33521,7 +33692,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/11736757",
             confidence: 8,
-            position: 199,
+            position: 200,
             player_info: {
                 best_wins: [
                     
@@ -33666,7 +33837,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e3f7ad75",
             confidence: 6,
-            position: 200,
+            position: 201,
             player_info: {
                 best_wins: [
                     
@@ -33763,7 +33934,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/bf9fe465",
             confidence: 3,
-            position: 201,
+            position: 202,
             player_info: {
                 best_wins: [
                     
@@ -33831,7 +34002,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/c879ce4d",
             confidence: 3,
-            position: 202,
+            position: 203,
             player_info: {
                 best_wins: [
                     
@@ -33899,7 +34070,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/31112584",
             confidence: 3,
-            position: 203,
+            position: 204,
             player_info: {
                 best_wins: [
                     
@@ -33963,11 +34134,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "FGCConex",
-            elo: 1176.7844483123215,
+            elo: 1176.9850937407973,
             region: "NA",
             slug: "user/fbefc4eb",
             confidence: 6,
-            position: 204,
+            position: 205,
             player_info: {
                 best_wins: [
                     
@@ -33997,42 +34168,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"FGCConex",
                 other_player_username:"Zarlet",
-                elo_change: 89.57627463961308,
+                elo_change: 89.56777273667012,
                 platform: "start"
             },
         
             {
                 player_username:"FGCConex",
                 other_player_username:"Ceasar little",
-                elo_change: -62.15089277724587,
+                elo_change: -61.95338515613798,
                 platform: "start"
             },
         
             {
                 player_username:"FGCConex",
                 other_player_username:"Shyoshiguy",
-                elo_change: 223.92583118097184,
+                elo_change: 223.93181809844828,
                 platform: "start"
             },
         
             {
                 player_username:"FGCConex",
                 other_player_username:"Yat0ro",
-                elo_change: -20.82024157534022,
+                elo_change: -20.816243064526816,
                 platform: "start"
             },
         
             {
                 player_username:"FGCConex",
                 other_player_username:"Sprite",
-                elo_change: -11.011858926307923,
+                elo_change: -11.011359875073595,
                 platform: "start"
             },
         
             {
                 player_username:"FGCConex",
                 other_player_username:"Oguri Cap",
-                elo_change: -192.7346642293694,
+                elo_change: -192.7335089985827,
                 platform: "start"
             },
         
@@ -34046,7 +34217,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/3c1de75f",
             confidence: 3,
-            position: 205,
+            position: 206,
             player_info: {
                 best_wins: [
                     
@@ -34114,7 +34285,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/9a951dfd",
             confidence: 7,
-            position: 206,
+            position: 207,
             player_info: {
                 best_wins: [
                     
@@ -34218,7 +34389,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/fbcc0f46",
             confidence: 3,
-            position: 207,
+            position: 208,
             player_info: {
                 best_wins: [
                     
@@ -34286,7 +34457,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/3280cc9d",
             confidence: 3,
-            position: 208,
+            position: 209,
             player_info: {
                 best_wins: [
                     
@@ -34354,7 +34525,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/84628656",
             confidence: 3,
-            position: 209,
+            position: 210,
             player_info: {
                 best_wins: [
                     
@@ -34422,7 +34593,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/1aa33ba7",
             confidence: 3,
-            position: 210,
+            position: 211,
             player_info: {
                 best_wins: [
                     
@@ -34490,7 +34661,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/88d57280",
             confidence: 6,
-            position: 211,
+            position: 212,
             player_info: {
                 best_wins: [
                     
@@ -34583,11 +34754,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "DGF",
-            elo: 1163.5820201404285,
+            elo: 1163.5831594921199,
             region: "NA",
             slug: "user/567c6499",
             confidence: 10,
-            position: 212,
+            position: 213,
             player_info: {
                 best_wins: [
                     
@@ -34643,42 +34814,42 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"DGF",
                 other_player_username:"NuclearTaco2042",
-                elo_change: -15.009557992709233,
+                elo_change: -15.009124417571456,
                 platform: "start"
             },
         
             {
                 player_username:"DGF",
                 other_player_username:"EMP_Obama",
-                elo_change: 46.656519153607405,
+                elo_change: 46.65654831536153,
                 platform: "start"
             },
         
             {
                 player_username:"DGF",
                 other_player_username:"Woe90",
-                elo_change: -20.667608406962472,
+                elo_change: -20.667636842427328,
                 platform: "start"
             },
         
             {
                 player_username:"DGF",
                 other_player_username:"NuclearTaco2042",
-                elo_change: -25.3363941991322,
+                elo_change: -25.33575744946188,
                 platform: "start"
             },
         
             {
                 player_username:"DGF",
                 other_player_username:"EMP_Obama",
-                elo_change: 94.0156878679818,
+                elo_change: 94.01569711556499,
                 platform: "start"
             },
         
             {
                 player_username:"DGF",
                 other_player_username:"Woe90",
-                elo_change: -44.88513320941911,
+                elo_change: -44.885074156408336,
                 platform: "start"
             },
         
@@ -34716,11 +34887,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Sora",
-            elo: 1158.9179954876602,
+            elo: 1159.1403083896312,
             region: "NA",
             slug: "user/8b5441d9",
             confidence: 10,
-            position: 213,
+            position: 214,
             player_info: {
                 best_wins: [
                     
@@ -34776,70 +34947,70 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Sora",
                 other_player_username:"Oguri Cap",
-                elo_change: -22.868032560888196,
+                elo_change: -22.88131536636297,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Patneko",
-                elo_change: 28.988704012423796,
+                elo_change: 28.99128280917307,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Oguri Cap",
-                elo_change: -29.924312151724962,
+                elo_change: -29.944494297351184,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Patneko",
-                elo_change: 40.005869013819165,
+                elo_change: 40.01405847006117,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Oguri Cap",
-                elo_change: -42.8846224632955,
+                elo_change: -42.91838998388198,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Patneko",
-                elo_change: 60.854657001222904,
+                elo_change: 60.87633590569635,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Oguri Cap",
-                elo_change: -73.76897990174734,
+                elo_change: -73.83346834949475,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Patneko",
-                elo_change: 108.26790636465125,
+                elo_change: 108.3235805560007,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Oguri Cap",
-                elo_change: -209.9312514696146,
+                elo_change: -209.97324214559035,
                 platform: "start"
             },
         
             {
                 player_username:"Sora",
                 other_player_username:"Patneko",
-                elo_change: 150.17805764281366,
+                elo_change: 150.4859607913811,
                 platform: "start"
             },
         
@@ -34849,11 +35020,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "PhilSchwifty",
-            elo: 1156.0306130763784,
+            elo: 1156.03090459944,
             region: "NA",
             slug: "user/c1562482",
             confidence: 3,
-            position: 214,
+            position: 215,
             player_info: {
                 best_wins: [
                     
@@ -34893,21 +35064,21 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"PhilSchwifty",
                 other_player_username:"Cythrin",
-                elo_change: -24.302179445616957,
+                elo_change: -24.302031823780226,
                 platform: "start"
             },
         
             {
                 player_username:"PhilSchwifty",
                 other_player_username:"Cytosine",
-                elo_change: 168.1649276542338,
+                elo_change: 168.16488525546242,
                 platform: "start"
             },
         
             {
                 player_username:"PhilSchwifty",
                 other_player_username:"Garryth",
-                elo_change: -137.83213513223848,
+                elo_change: -137.83194883224223,
                 platform: "start"
             },
         
@@ -34921,7 +35092,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/dbfd16f6",
             confidence: 9,
-            position: 215,
+            position: 216,
             player_info: {
                 best_wins: [
                     
@@ -35029,7 +35200,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/303576d6",
             confidence: 3,
-            position: 216,
+            position: 217,
             player_info: {
                 best_wins: [
                     
@@ -35097,7 +35268,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/837fdd82",
             confidence: 3,
-            position: 217,
+            position: 218,
             player_info: {
                 best_wins: [
                     
@@ -35165,7 +35336,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/21423639",
             confidence: 3,
-            position: 218,
+            position: 219,
             player_info: {
                 best_wins: [
                     
@@ -35233,7 +35404,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e66fed6c",
             confidence: 6,
-            position: 219,
+            position: 220,
             player_info: {
                 best_wins: [
                     
@@ -35330,7 +35501,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/5ee90cc1",
             confidence: 3,
-            position: 220,
+            position: 221,
             player_info: {
                 best_wins: [
                     
@@ -35398,7 +35569,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d52c923c",
             confidence: 4,
-            position: 221,
+            position: 222,
             player_info: {
                 best_wins: [
                     
@@ -35481,7 +35652,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/9743e9a4",
             confidence: 3,
-            position: 222,
+            position: 223,
             player_info: {
                 best_wins: [
                     
@@ -35549,7 +35720,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/fd95e81e",
             confidence: 8,
-            position: 223,
+            position: 224,
             player_info: {
                 best_wins: [
                     
@@ -35676,7 +35847,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/54c008f5",
             confidence: 1,
-            position: 224,
+            position: 225,
             player_info: {
                 best_wins: [
                     
@@ -35704,7 +35875,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/c1b22919",
             confidence: 2,
-            position: 225,
+            position: 226,
             player_info: {
                 best_wins: [
                     
@@ -35761,11 +35932,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Garryth",
-            elo: 1132.541686404277,
+            elo: 1132.5419876287983,
             region: "UNK",
             slug: "user/224be1e3",
             confidence: 3,
-            position: 226,
+            position: 227,
             player_info: {
                 best_wins: [
                     
@@ -35805,21 +35976,21 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Garryth",
                 other_player_username:"Jrock",
-                elo_change: -162.59800595924344,
+                elo_change: -162.5980327476825,
                 platform: "start"
             },
         
             {
                 player_username:"Garryth",
                 other_player_username:"PhilSchwifty",
-                elo_change: 168.7283618244694,
+                elo_change: 168.72849782039134,
                 platform: "start"
             },
         
             {
                 player_username:"Garryth",
                 other_player_username:"Cythrin",
-                elo_change: -23.58866946094895,
+                elo_change: -23.588477443910506,
                 platform: "start"
             },
         
@@ -35833,7 +36004,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/c574e40c",
             confidence: 4,
-            position: 227,
+            position: 228,
             player_info: {
                 best_wins: [
                     
@@ -35916,7 +36087,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/7c2711a3",
             confidence: 9,
-            position: 228,
+            position: 229,
             player_info: {
                 best_wins: [
                     
@@ -36045,12 +36216,87 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "Squidlebit",
+            elo: 1131.4701302610229,
+            region: "NA",
+            slug: "user/6ef96bc5",
+            confidence: 4,
+            position: 230,
+            player_info: {
+                best_wins: [
+                    
+        {
+            winner_name:"Squidlebit",
+            winner_score:3,
+            loser_name:"AdamantAutumn_9",
+            loser_score:0
+        },
+
+        
+                ],
+                rivals: [
+                    
+            {
+            rival_name: "AdamantAutumn_9",
+            rival_wins: 1,
+            rival_losses:0,
+            recent_sets: [
+                
+                        {
+                            winner_name:"Squidlebit",
+                            winner_score:3,
+                            loser_name:"AdamantAutumn_9",
+                            loser_score:0
+                        },
+                
+                        
+            ]
+            },
+
+            
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"Squidlebit",
+                other_player_username:"Kirabo",
+                elo_change: -76.47484004407443,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Squidlebit",
+                other_player_username:"SpicyChedderJack",
+                elo_change: -50.17127837951148,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Squidlebit",
+                other_player_username:"AdamantAutumn_9",
+                elo_change: 136.47558821000916,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Squidlebit",
+                other_player_username:"BXR",
+                elo_change: -28.3593395254004,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "Monomin",
             elo: 1130.8907434907358,
             region: "ASIA",
             slug: "user/dec4d91c",
             confidence: 1,
-            position: 229,
+            position: 231,
             player_info: {
                 best_wins: [
                     
@@ -36078,7 +36324,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4ed7c3d8",
             confidence: 1,
-            position: 230,
+            position: 232,
             player_info: {
                 best_wins: [
                     
@@ -36106,7 +36352,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/00d3b365",
             confidence: 6,
-            position: 231,
+            position: 233,
             player_info: {
                 best_wins: [
                     
@@ -36203,7 +36449,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/f6448670",
             confidence: 4,
-            position: 232,
+            position: 234,
             player_info: {
                 best_wins: [
                     
@@ -36218,7 +36464,7 @@ export const rating_list:Array<UserRatingItem> = [
         {
             winner_name:"Haji",
             winner_score:3,
-            loser_name:"Richi the Moon",
+            loser_name:"Riichi the Moon",
             loser_score:0
         },
 
@@ -36227,7 +36473,7 @@ export const rating_list:Array<UserRatingItem> = [
                 rivals: [
                     
             {
-            rival_name: "Richi the Moon",
+            rival_name: "Riichi the Moon",
             rival_wins: 1,
             rival_losses:0,
             recent_sets: [
@@ -36235,7 +36481,7 @@ export const rating_list:Array<UserRatingItem> = [
                         {
                             winner_name:"Haji",
                             winner_score:3,
-                            loser_name:"Richi the Moon",
+                            loser_name:"Riichi the Moon",
                             loser_score:0
                         },
                 
@@ -36264,7 +36510,7 @@ export const rating_list:Array<UserRatingItem> = [
         
             {
                 player_username:"Haji",
-                other_player_username:"Richi the Moon",
+                other_player_username:"Riichi the Moon",
                 elo_change: 289.3917443302456,
                 platform: "start"
             },
@@ -36286,7 +36532,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/bf47b7d7",
             confidence: 3,
-            position: 233,
+            position: 235,
             player_info: {
                 best_wins: [
                     
@@ -36354,7 +36600,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/7f275363",
             confidence: 6,
-            position: 234,
+            position: 236,
             player_info: {
                 best_wins: [
                     
@@ -36451,7 +36697,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/49643a92",
             confidence: 3,
-            position: 235,
+            position: 237,
             player_info: {
                 best_wins: [
                     
@@ -36519,7 +36765,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/d80beb64",
             confidence: 3,
-            position: 236,
+            position: 238,
             player_info: {
                 best_wins: [
                     
@@ -36587,7 +36833,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/72d44357",
             confidence: 2,
-            position: 237,
+            position: 239,
             player_info: {
                 best_wins: [
                     
@@ -36622,7 +36868,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/f2e6f8ac",
             confidence: 3,
-            position: 238,
+            position: 240,
             player_info: {
                 best_wins: [
                     
@@ -36690,7 +36936,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4ec8ccc0",
             confidence: 3,
-            position: 239,
+            position: 241,
             player_info: {
                 best_wins: [
                     
@@ -36758,7 +37004,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/9e860dfb",
             confidence: 1,
-            position: 240,
+            position: 242,
             player_info: {
                 best_wins: [
                     
@@ -36782,11 +37028,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Yanase Koi",
-            elo: 1103.5412881268355,
+            elo: 1103.5420301186148,
             region: "NA",
             slug: "user/d0181ec4",
             confidence: 8,
-            position: 241,
+            position: 243,
             player_info: {
                 best_wins: [
                     
@@ -36834,14 +37080,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Yanase Koi",
                 other_player_username:"TomoA",
-                elo_change: -6.0580375574845675,
+                elo_change: -6.057683014580334,
                 platform: "start"
             },
         
             {
                 player_username:"Yanase Koi",
                 other_player_username:"TomoA",
-                elo_change: -8.10150457361874,
+                elo_change: -8.101117124743723,
                 platform: "start"
             },
         
@@ -36897,7 +37143,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/166e4773",
             confidence: 3,
-            position: 242,
+            position: 244,
             player_info: {
                 best_wins: [
                     
@@ -36965,7 +37211,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/3835e240",
             confidence: 7,
-            position: 243,
+            position: 245,
             player_info: {
                 best_wins: [
                     
@@ -37073,11 +37319,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "coolcalmsam",
-            elo: 1098.9946645645266,
+            elo: 1099.0467386804971,
             region: "UNK",
             slug: "user/5ad1dd20",
             confidence: 5,
-            position: 244,
+            position: 246,
             player_info: {
                 best_wins: [
                     
@@ -37091,35 +37337,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"coolcalmsam",
                 other_player_username:"Reilly",
-                elo_change: -6.860750042740619,
+                elo_change: -6.858358053231086,
                 platform: "start"
             },
         
             {
                 player_username:"coolcalmsam",
                 other_player_username:"Reilly",
-                elo_change: -8.23147619667634,
+                elo_change: -8.22769751120859,
                 platform: "start"
             },
         
             {
                 player_username:"coolcalmsam",
                 other_player_username:"Reilly",
-                elo_change: -10.18102886991528,
+                elo_change: -10.17459893962473,
                 platform: "start"
             },
         
             {
                 player_username:"coolcalmsam",
                 other_player_username:"Reilly",
-                elo_change: -12.880548602582394,
+                elo_change: -12.86828159497054,
                 platform: "start"
             },
         
             {
                 player_username:"coolcalmsam",
                 other_player_username:"Reilly",
-                elo_change: -12.851531723558764,
+                elo_change: -12.824325220467927,
                 platform: "start"
             },
         
@@ -37133,7 +37379,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/074204cf",
             confidence: 3,
-            position: 245,
+            position: 247,
             player_info: {
                 best_wins: [
                     
@@ -37201,7 +37447,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/c126dc36",
             confidence: 1,
-            position: 246,
+            position: 248,
             player_info: {
                 best_wins: [
                     
@@ -37229,7 +37475,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/dc7ae033",
             confidence: 1,
-            position: 247,
+            position: 249,
             player_info: {
                 best_wins: [
                     
@@ -37257,7 +37503,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/a26b48ff",
             confidence: 6,
-            position: 248,
+            position: 250,
             player_info: {
                 best_wins: [
                     
@@ -37349,12 +37595,40 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "Conball123",
+            elo: 1094.1988030526177,
+            region: "NA",
+            slug: "user/3b62a5e2",
+            confidence: 1,
+            position: 251,
+            player_info: {
+                best_wins: [
+                    
+                ],
+                rivals: [
+                    
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"Conball123",
+                other_player_username:"Lavender",
+                elo_change: -55.80119694738232,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "Luff",
             elo: 1093.743616088998,
             region: "NA",
             slug: "user/5e00823d",
             confidence: 2,
-            position: 249,
+            position: 252,
             player_info: {
                 best_wins: [
                     
@@ -37384,12 +37658,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "Conball123",
-            elo: 1090.4885431072562,
+            username: "Sonickick",
+            elo: 1086.3796497865212,
             region: "NA",
-            slug: "user/3b62a5e2",
-            confidence: 1,
-            position: 250,
+            slug: "user/618804cf",
+            confidence: 2,
+            position: 253,
             player_info: {
                 best_wins: [
                     
@@ -37401,9 +37675,16 @@ export const rating_list:Array<UserRatingItem> = [
             player_elo_history: [
                 
             {
-                player_username:"Conball123",
-                other_player_username:"Lavender",
-                elo_change: -59.51145689274381,
+                player_username:"Sonickick",
+                other_player_username:"SpicyChedderJack",
+                elo_change: -44.87788854645464,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Sonickick",
+                other_player_username:"BXR",
+                elo_change: -18.742461667024145,
                 platform: "start"
             },
         
@@ -37417,7 +37698,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/2955cbd9",
             confidence: 3,
-            position: 251,
+            position: 254,
             player_info: {
                 best_wins: [
                     
@@ -37485,7 +37766,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/bd9ed189",
             confidence: 3,
-            position: 252,
+            position: 255,
             player_info: {
                 best_wins: [
                     
@@ -37549,11 +37830,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "GooeyLagoon",
-            elo: 1079.9041712406204,
+            elo: 1079.9043682237739,
             region: "NA",
             slug: "user/30406b52",
             confidence: 2,
-            position: 253,
+            position: 256,
             player_info: {
                 best_wins: [
                     
@@ -37567,14 +37848,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"GooeyLagoon",
                 other_player_username:"RNGG",
-                elo_change: -20.23438626841994,
+                elo_change: -20.2343008136329,
                 platform: "start"
             },
         
             {
                 player_username:"GooeyLagoon",
                 other_player_username:"RNGG",
-                elo_change: -49.86144249095969,
+                elo_change: -49.86133096259323,
                 platform: "start"
             },
         
@@ -37584,11 +37865,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Zarlet",
-            elo: 1077.94763095635,
+            elo: 1078.0272307977132,
             region: "NA",
             slug: "user/f7d2e818",
             confidence: 12,
-            position: 254,
+            position: 257,
             player_info: {
                 best_wins: [
                     
@@ -37644,84 +37925,84 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Zarlet",
                 other_player_username:"FGCConex",
-                elo_change: -33.36821992847467,
+                elo_change: -33.367347239092396,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Kitasan Black",
-                elo_change: -4.280629129041472,
+                elo_change: -4.232357067779731,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Chosen Undead",
-                elo_change: -4.630344562112214,
+                elo_change: -4.623683903742631,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Fish Liquor",
-                elo_change: -21.47488891624448,
+                elo_change: -21.45377745381961,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Duel",
-                elo_change: 49.309495806757695,
+                elo_change: 49.31024823611574,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Fish Liquor",
-                elo_change: -43.266868051531674,
+                elo_change: -43.268125161808484,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Duel",
-                elo_change: 99.45006886341343,
+                elo_change: 99.45187592411548,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Fish Liquor",
-                elo_change: -55.881586354846604,
+                elo_change: -55.884006925911535,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"BUMBACHUNGA",
-                elo_change: -44.72000935460028,
+                elo_change: -44.718159256841545,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Sonikun",
-                elo_change: -4.687954513972727,
+                elo_change: -4.687376895028592,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Sonikun",
-                elo_change: -5.217631520754594,
+                elo_change: -5.216762242624554,
                 platform: "start"
             },
         
             {
                 player_username:"Zarlet",
                 other_player_username:"Sonikun",
-                elo_change: -3.2838013822424728,
+                elo_change: -3.28329721586897,
                 platform: "start"
             },
         
@@ -37735,7 +38016,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d59b652b",
             confidence: 2,
-            position: 255,
+            position: 258,
             player_info: {
                 best_wins: [
                     
@@ -37770,7 +38051,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/036e9ab7",
             confidence: 3,
-            position: 256,
+            position: 259,
             player_info: {
                 best_wins: [
                     
@@ -37838,7 +38119,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/db8a585a",
             confidence: 2,
-            position: 257,
+            position: 260,
             player_info: {
                 best_wins: [
                     
@@ -37869,11 +38150,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "ghostlymilk13",
-            elo: 1064.8495822434015,
+            elo: 1064.8499237721646,
             region: "NA",
             slug: "user/a2e111cc",
             confidence: 2,
-            position: 258,
+            position: 261,
             player_info: {
                 best_wins: [
                     
@@ -37887,14 +38168,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"ghostlymilk13",
                 other_player_username:"Nago",
-                elo_change: -26.239304702007757,
+                elo_change: -26.239195577260034,
                 platform: "start"
             },
         
             {
                 player_username:"ghostlymilk13",
                 other_player_username:"Nago",
-                elo_change: -58.911113054590714,
+                elo_change: -58.910880650575336,
                 platform: "start"
             },
         
@@ -37908,7 +38189,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/c1665a3e",
             confidence: 2,
-            position: 259,
+            position: 262,
             player_info: {
                 best_wins: [
                     
@@ -37943,7 +38224,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/febc6ee3",
             confidence: 2,
-            position: 260,
+            position: 263,
             player_info: {
                 best_wins: [
                     
@@ -37978,7 +38259,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/44156114",
             confidence: 5,
-            position: 261,
+            position: 264,
             player_info: {
                 best_wins: [
                     
@@ -38068,7 +38349,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/49dfa850",
             confidence: 10,
-            position: 262,
+            position: 265,
             player_info: {
                 best_wins: [
                     
@@ -38170,47 +38451,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "Sonickick",
-            elo: 1053.6016665674133,
-            region: "NA",
-            slug: "user/618804cf",
-            confidence: 2,
-            position: 263,
-            player_info: {
-                best_wins: [
-                    
-                ],
-                rivals: [
-                    
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Sonickick",
-                other_player_username:"SpicyChedderJack",
-                elo_change: -64.91681875942209,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Sonickick",
-                other_player_username:"BXR",
-                elo_change: -31.48151467316461,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "Troggz93",
-            elo: 1050.1038372262235,
+            elo: 1050.1064095231386,
             region: "NA",
             slug: "user/7b5a423d",
             confidence: 5,
-            position: 264,
+            position: 266,
             player_info: {
                 best_wins: [
                     
@@ -38224,35 +38470,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Troggz93",
                 other_player_username:"Monkey :)",
-                elo_change: -17.25226442308508,
+                elo_change: -17.251484280932573,
                 platform: "challonge"
             },
         
             {
                 player_username:"Troggz93",
                 other_player_username:"Gex",
-                elo_change: -11.686188965456722,
+                elo_change: -11.68584395455673,
                 platform: "start"
             },
         
             {
                 player_username:"Troggz93",
                 other_player_username:"Sprite",
-                elo_change: -17.386392579943504,
+                elo_change: -17.385908158405982,
                 platform: "start"
             },
         
             {
                 player_username:"Troggz93",
                 other_player_username:"Gex",
-                elo_change: -23.370938428189675,
+                elo_change: -23.370416769169424,
                 platform: "start"
             },
         
             {
                 player_username:"Troggz93",
                 other_player_username:"Sprite",
-                elo_change: -30.200378377101515,
+                elo_change: -30.19993731379668,
                 platform: "start"
             },
         
@@ -38266,7 +38512,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e6362858",
             confidence: 1,
-            position: 265,
+            position: 267,
             player_info: {
                 best_wins: [
                     
@@ -38294,7 +38540,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/8560f933",
             confidence: 5,
-            position: 266,
+            position: 268,
             player_info: {
                 best_wins: [
                     
@@ -38376,7 +38622,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/57c6d0db",
             confidence: 3,
-            position: 267,
+            position: 269,
             player_info: {
                 best_wins: [
                     
@@ -38440,11 +38686,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Basil_Underscore",
-            elo: 1036.5235175616917,
+            elo: 1036.5237638924807,
             region: "NA",
             slug: "user/53028014",
             confidence: 2,
-            position: 268,
+            position: 270,
             player_info: {
                 best_wins: [
                     
@@ -38458,14 +38704,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Basil_Underscore",
                 other_player_username:"Woe90",
-                elo_change: -27.358233589076008,
+                elo_change: -27.358135957370678,
                 platform: "start"
             },
         
             {
                 player_username:"Basil_Underscore",
                 other_player_username:"Woe90",
-                elo_change: -86.11824884923226,
+                elo_change: -86.11810015014862,
                 platform: "start"
             },
         
@@ -38479,7 +38725,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/dc4ad8b8",
             confidence: 2,
-            position: 269,
+            position: 271,
             player_info: {
                 best_wins: [
                     
@@ -38510,11 +38756,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Reapers Ruling Rat",
-            elo: 1035.153991523673,
+            elo: 1035.1551007446844,
             region: "NA",
             slug: "user/fcc41777",
             confidence: 7,
-            position: 270,
+            position: 272,
             player_info: {
                 best_wins: [
                     
@@ -38536,28 +38782,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Reapers Ruling Rat",
                 other_player_username:"Gex",
-                elo_change: -7.865045305986314,
+                elo_change: -7.864775702001452,
                 platform: "start"
             },
         
             {
                 player_username:"Reapers Ruling Rat",
                 other_player_username:"Sprite",
-                elo_change: -11.208406008617203,
+                elo_change: -11.208043332957686,
                 platform: "start"
             },
         
             {
                 player_username:"Reapers Ruling Rat",
                 other_player_username:"Gex",
-                elo_change: -13.110473889395507,
+                elo_change: -13.110179420400527,
                 platform: "start"
             },
         
             {
                 player_username:"Reapers Ruling Rat",
                 other_player_username:"Sprite",
-                elo_change: -15.239786628285401,
+                elo_change: -15.239604155913412,
                 platform: "start"
             },
         
@@ -38592,7 +38838,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/0612696e",
             confidence: 2,
-            position: 271,
+            position: 273,
             player_info: {
                 best_wins: [
                     
@@ -38627,7 +38873,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/e7095708",
             confidence: 1,
-            position: 272,
+            position: 274,
             player_info: {
                 best_wins: [
                     
@@ -38655,7 +38901,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/9c2617d3",
             confidence: 2,
-            position: 273,
+            position: 275,
             player_info: {
                 best_wins: [
                     
@@ -38690,7 +38936,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/542c1448",
             confidence: 6,
-            position: 274,
+            position: 276,
             player_info: {
                 best_wins: [
                     
@@ -38795,7 +39041,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/769fd72b",
             confidence: 2,
-            position: 275,
+            position: 277,
             player_info: {
                 best_wins: [
                     
@@ -38830,7 +39076,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/62b0c821",
             confidence: 3,
-            position: 276,
+            position: 278,
             player_info: {
                 best_wins: [
                     
@@ -38894,11 +39140,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Babel",
-            elo: 1024.0590040303782,
+            elo: 1024.0589455909942,
             region: "NA",
             slug: "user/61365b1a",
             confidence: 2,
-            position: 277,
+            position: 279,
             player_info: {
                 best_wins: [
                     
@@ -38912,14 +39158,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Babel",
                 other_player_username:"PMXHOMIE",
-                elo_change: -35.3749625142832,
+                elo_change: -35.375013754349766,
                 platform: "start"
             },
         
             {
                 player_username:"Babel",
                 other_player_username:"hyperHICO",
-                elo_change: -90.56603345533858,
+                elo_change: -90.56604065465604,
                 platform: "start"
             },
         
@@ -38933,7 +39179,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/3326c44c",
             confidence: 2,
-            position: 278,
+            position: 280,
             player_info: {
                 best_wins: [
                     
@@ -38968,7 +39214,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/2a85e43f",
             confidence: 4,
-            position: 279,
+            position: 281,
             player_info: {
                 best_wins: [
                     
@@ -39017,7 +39263,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/196a9e35",
             confidence: 2,
-            position: 280,
+            position: 282,
             player_info: {
                 best_wins: [
                     
@@ -39052,7 +39298,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/0948b393",
             confidence: 3,
-            position: 281,
+            position: 283,
             player_info: {
                 best_wins: [
                     
@@ -39120,7 +39366,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/98003d7c",
             confidence: 6,
-            position: 282,
+            position: 284,
             player_info: {
                 best_wins: [
                     
@@ -39217,7 +39463,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/6a67672a",
             confidence: 2,
-            position: 283,
+            position: 285,
             player_info: {
                 best_wins: [
                     
@@ -39252,7 +39498,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/52a89c65",
             confidence: 2,
-            position: 284,
+            position: 286,
             player_info: {
                 best_wins: [
                     
@@ -39287,7 +39533,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/13f24174",
             confidence: 2,
-            position: 285,
+            position: 287,
             player_info: {
                 best_wins: [
                     
@@ -39322,7 +39568,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d405cd37",
             confidence: 4,
-            position: 286,
+            position: 288,
             player_info: {
                 best_wins: [
                     
@@ -39371,7 +39617,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/145d8947",
             confidence: 2,
-            position: 287,
+            position: 289,
             player_info: {
                 best_wins: [
                     
@@ -39406,7 +39652,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/0827c2d3",
             confidence: 11,
-            position: 288,
+            position: 290,
             player_info: {
                 best_wins: [
                     
@@ -39546,7 +39792,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/90df00fa",
             confidence: 4,
-            position: 289,
+            position: 291,
             player_info: {
                 best_wins: [
                     
@@ -39591,11 +39837,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Sturmfresser",
-            elo: 992.0552385871038,
+            elo: 992.8205167623997,
             region: "UNK",
             slug: "user/1c7ede55",
             confidence: 5,
-            position: 290,
+            position: 292,
             player_info: {
                 best_wins: [
                     
@@ -39617,35 +39863,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Sturmfresser",
                 other_player_username:"Tron_ultimate_XX",
-                elo_change: 120.02729314020553,
+                elo_change: 120.37951287523185,
                 platform: "start"
             },
         
             {
                 player_username:"Sturmfresser",
                 other_player_username:"Lavender",
-                elo_change: -10.548120501561812,
+                elo_change: -10.215838908136334,
                 platform: "start"
             },
         
             {
                 player_username:"Sturmfresser",
                 other_player_username:"E30",
-                elo_change: -36.05901424801539,
+                elo_change: -35.97925260175532,
                 platform: "start"
             },
         
             {
                 player_username:"Sturmfresser",
                 other_player_username:"Serene Smile",
-                elo_change: -5.659806334792847,
+                elo_change: -5.659589659934227,
                 platform: "start"
             },
         
             {
                 player_username:"Sturmfresser",
                 other_player_username:"Oguri Cap",
-                elo_change: -225.70511346873172,
+                elo_change: -225.70431494300624,
                 platform: "start"
             },
         
@@ -39659,7 +39905,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/0269e4c9",
             confidence: 1,
-            position: 291,
+            position: 293,
             player_info: {
                 best_wins: [
                     
@@ -39683,11 +39929,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Chopsuey",
-            elo: 988.3809360592213,
+            elo: 988.3819239510509,
             region: "NA",
             slug: "user/5e94fdfd",
             confidence: 14,
-            position: 292,
+            position: 294,
             player_info: {
                 best_wins: [
                     
@@ -39701,70 +39947,70 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -1.5909539373155894,
+                elo_change: -1.5908575068824575,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -1.6209233770377978,
+                elo_change: -1.6208222542755948,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -1.7557759474256045,
+                elo_change: -1.755678398194732,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -1.7955096710795715,
+                elo_change: -1.795406598295699,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -1.9721270711228271,
+                elo_change: -1.9720297545109133,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -2.0268848820289804,
+                elo_change: -2.026781017429016,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -2.2666940703189766,
+                elo_change: -2.266599098484562,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -2.3460177786042777,
+                elo_change: -2.345915004126141,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -2.6726694200135626,
+                elo_change: -2.672578711574033,
                 platform: "start"
             },
         
             {
                 player_username:"Chopsuey",
                 other_player_username:"LuchikaDRS",
-                elo_change: -2.793848634422943,
+                elo_change: -2.7937485537673865,
                 platform: "start"
             },
         
@@ -39806,7 +40052,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/8337f031",
             confidence: 1,
-            position: 293,
+            position: 295,
             player_info: {
                 best_wins: [
                     
@@ -39830,11 +40076,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "MH Rox",
-            elo: 986.3502116025925,
+            elo: 986.3501539494966,
             region: "NA",
             slug: "user/7a992013",
             confidence: 2,
-            position: 294,
+            position: 296,
             player_info: {
                 best_wins: [
                     
@@ -39848,14 +40094,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"MH Rox",
                 other_player_username:"PMXHOMIE",
-                elo_change: -43.86212523391896,
+                elo_change: -43.862167520813045,
                 platform: "start"
             },
         
             {
                 player_username:"MH Rox",
                 other_player_username:"Thejimmy246",
-                elo_change: -119.78766316348856,
+                elo_change: -119.78767852969031,
                 platform: "start"
             },
         
@@ -39869,7 +40115,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/c72360b0",
             confidence: 2,
-            position: 295,
+            position: 297,
             player_info: {
                 best_wins: [
                     
@@ -39904,7 +40150,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/6f730045",
             confidence: 2,
-            position: 296,
+            position: 298,
             player_info: {
                 best_wins: [
                     
@@ -39939,7 +40185,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/010c68cf",
             confidence: 2,
-            position: 297,
+            position: 299,
             player_info: {
                 best_wins: [
                     
@@ -39974,7 +40220,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/433db665",
             confidence: 2,
-            position: 298,
+            position: 300,
             player_info: {
                 best_wins: [
                     
@@ -40009,7 +40255,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/4387cc66",
             confidence: 2,
-            position: 299,
+            position: 301,
             player_info: {
                 best_wins: [
                     
@@ -40040,11 +40286,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Rodimus Prime",
-            elo: 978.754203292174,
+            elo: 978.0191610406961,
             region: "NA",
             slug: "user/821eef35",
             confidence: 20,
-            position: 300,
+            position: 302,
             player_info: {
                 best_wins: [
                     
@@ -40074,140 +40320,140 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"LitAtNightShow",
-                elo_change: -5.900810648198785,
+                elo_change: -5.948196596806497,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"E2DEKU",
-                elo_change: -3.749008911718761,
+                elo_change: -3.782149289971244,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"LitAtNightShow",
-                elo_change: -6.631728028648467,
+                elo_change: -6.695624716719863,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"E2DEKU",
-                elo_change: -4.153404975147168,
+                elo_change: -4.197946901071418,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"LitAtNightShow",
-                elo_change: -7.673967986847742,
+                elo_change: -7.764612881316793,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"E2DEKU",
-                elo_change: -4.6890302868248455,
+                elo_change: -4.750945805047422,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"LitAtNightShow",
-                elo_change: -9.293370370641242,
+                elo_change: -9.432708229734658,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"E2DEKU",
-                elo_change: -5.432666589761084,
+                elo_change: -5.522954893054475,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"LitAtNightShow",
-                elo_change: -12.168375569587852,
+                elo_change: -12.415495044572936,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"E2DEKU",
-                elo_change: -6.519501172935406,
+                elo_change: -6.660099012488217,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Fish Liquor",
-                elo_change: -19.586820455707766,
+                elo_change: -20.113898692441353,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Fish Liquor",
-                elo_change: -26.515894507600933,
+                elo_change: -27.499460003708464,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Reilly",
-                elo_change: -5.52823997589303,
+                elo_change: -5.751109819279918,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Reilly",
-                elo_change: -6.520979036263498,
+                elo_change: -6.820620563421244,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Leafywashere2222",
-                elo_change: 79.65509132309228,
+                elo_change: 82.59515783484142,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"KingofNinjas789",
-                elo_change: -2.8626633424809143,
+                elo_change: -2.9639176358674604,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Patneko",
-                elo_change: -81.86535082426826,
+                elo_change: -87.31916010361124,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"LilSoonerFanInMO",
-                elo_change: -117.74692749115843,
+                elo_change: -128.25976758809543,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"Forgoten",
-                elo_change: 114.43277392852065,
+                elo_change: 113.46782613286655,
                 platform: "start"
             },
         
             {
                 player_username:"Rodimus Prime",
                 other_player_username:"BXR",
-                elo_change: -38.49492178575474,
+                elo_change: -22.14515514980326,
                 platform: "start"
             },
         
@@ -40221,7 +40467,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/5df8b159",
             confidence: 2,
-            position: 301,
+            position: 303,
             player_info: {
                 best_wins: [
                     
@@ -40256,7 +40502,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/ff3b91d4",
             confidence: 1,
-            position: 302,
+            position: 304,
             player_info: {
                 best_wins: [
                     
@@ -40284,7 +40530,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/62835d94",
             confidence: 4,
-            position: 303,
+            position: 305,
             player_info: {
                 best_wins: [
                     
@@ -40333,7 +40579,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/3bbfaf54",
             confidence: 4,
-            position: 304,
+            position: 306,
             player_info: {
                 best_wins: [
                     
@@ -40378,11 +40624,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Spyder_306",
-            elo: 972.8331321500848,
+            elo: 972.8339681431253,
             region: "NA",
             slug: "user/d308c688",
             confidence: 4,
-            position: 305,
+            position: 307,
             player_info: {
                 best_wins: [
                     
@@ -40396,28 +40642,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Spyder_306",
                 other_player_username:"thechriss2004s",
-                elo_change: -12.239651016917378,
+                elo_change: -12.23937718168429,
                 platform: "start"
             },
         
             {
                 player_username:"Spyder_306",
                 other_player_username:"RNGG",
-                elo_change: -15.551763394576938,
+                elo_change: -15.551780330073143,
                 platform: "start"
             },
         
             {
                 player_username:"Spyder_306",
                 other_player_username:"thechriss2004s",
-                elo_change: -16.127507770479497,
+                elo_change: -16.127127637994136,
                 platform: "start"
             },
         
             {
                 player_username:"Spyder_306",
                 other_player_username:"RNGG",
-                elo_change: -133.2479456679414,
+                elo_change: -133.24774670712316,
                 platform: "start"
             },
         
@@ -40431,7 +40677,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/7582e6f9",
             confidence: 2,
-            position: 306,
+            position: 308,
             player_info: {
                 best_wins: [
                     
@@ -40466,7 +40712,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/63a6f7e9",
             confidence: 2,
-            position: 307,
+            position: 309,
             player_info: {
                 best_wins: [
                     
@@ -40501,7 +40747,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/daaac772",
             confidence: 1,
-            position: 308,
+            position: 310,
             player_info: {
                 best_wins: [
                     
@@ -40529,7 +40775,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/796a78af",
             confidence: 4,
-            position: 309,
+            position: 311,
             player_info: {
                 best_wins: [
                     
@@ -40574,11 +40820,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Patneko",
-            elo: 961.9121073568703,
+            elo: 962.1065434858224,
             region: "NA",
             slug: "user/01913282",
             confidence: 18,
-            position: 310,
+            position: 312,
             player_info: {
                 best_wins: [
                     
@@ -40634,84 +40880,84 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Patneko",
                 other_player_username:"E2DEKU",
-                elo_change: -3.1749050290493415,
+                elo_change: -3.1795157424038507,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"Sora",
-                elo_change: -15.256133145726494,
+                elo_change: -15.277047000544712,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"E2DEKU",
-                elo_change: -3.760779077965708,
+                elo_change: -3.7677341943702913,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"Sora",
-                elo_change: -17.755951959944355,
+                elo_change: -17.786511485712253,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"E2DEKU",
-                elo_change: -4.627961758491665,
+                elo_change: -4.639171697266875,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"Sora",
-                elo_change: -20.93893269884154,
+                elo_change: -20.98574973241591,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"E2DEKU",
-                elo_change: -5.975547861551604,
+                elo_change: -5.995150130840784,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"Sora",
-                elo_change: -23.92389061019071,
+                elo_change: -23.996421568458345,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"E2DEKU",
-                elo_change: -8.10507206310308,
+                elo_change: -8.14235469810842,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"Sora",
-                elo_change: -17.320973662588813,
+                elo_change: -17.40176397178493,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"JGotchaBEEzy",
-                elo_change: -29.923132715603515,
+                elo_change: -30.115899993307266,
                 platform: "start"
             },
         
             {
                 player_username:"Patneko",
                 other_player_username:"Rodimus Prime",
-                elo_change: 93.60440061067959,
+                elo_change: 94.32287637178854,
                 platform: "start"
             },
         
@@ -40767,7 +41013,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/782cc87f",
             confidence: 1,
-            position: 311,
+            position: 313,
             player_info: {
                 best_wins: [
                     
@@ -40790,12 +41036,61 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "AdamantAutumn_9",
+            elo: 961.4962443500036,
+            region: "NA",
+            slug: "user/d1f81572",
+            confidence: 4,
+            position: 314,
+            player_info: {
+                best_wins: [
+                    
+                ],
+                rivals: [
+                    
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"AdamantAutumn_9",
+                other_player_username:"Kirabo",
+                elo_change: -28.454611333506705,
+                platform: "start"
+            },
+        
+            {
+                player_username:"AdamantAutumn_9",
+                other_player_username:"BXR",
+                elo_change: -7.793794541596981,
+                platform: "start"
+            },
+        
+            {
+                player_username:"AdamantAutumn_9",
+                other_player_username:"Squidlebit",
+                elo_change: -62.81092825406904,
+                platform: "start"
+            },
+        
+            {
+                player_username:"AdamantAutumn_9",
+                other_player_username:"SpicyChedderJack",
+                elo_change: -89.44442152082365,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "HyperDarkAwesome",
             elo: 959.4717900830799,
             region: "NA",
             slug: "user/852f6d5d",
             confidence: 2,
-            position: 312,
+            position: 315,
             player_info: {
                 best_wins: [
                     
@@ -40830,7 +41125,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/91034fee",
             confidence: 2,
-            position: 313,
+            position: 316,
             player_info: {
                 best_wins: [
                     
@@ -40865,7 +41160,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d79f1d24",
             confidence: 2,
-            position: 314,
+            position: 317,
             player_info: {
                 best_wins: [
                     
@@ -40900,7 +41195,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/db009a46",
             confidence: 2,
-            position: 315,
+            position: 318,
             player_info: {
                 best_wins: [
                     
@@ -40935,7 +41230,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/a25e81b9",
             confidence: 2,
-            position: 316,
+            position: 319,
             player_info: {
                 best_wins: [
                     
@@ -40966,11 +41261,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Cytosine",
-            elo: 944.5933696558652,
+            elo: 944.5935316161388,
             region: "NA",
             slug: "user/0a3458f5",
             confidence: 4,
-            position: 317,
+            position: 320,
             player_info: {
                 best_wins: [
                     
@@ -40984,14 +41279,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Cytosine",
                 other_player_username:"Intimidaving",
-                elo_change: -8.1543174816494,
+                elo_change: -8.15420274970802,
                 platform: "start"
             },
         
             {
                 player_username:"Cytosine",
                 other_player_username:"PhilSchwifty",
-                elo_change: -77.21702257073264,
+                elo_change: -77.21697534240047,
                 platform: "start"
             },
         
@@ -41019,7 +41314,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/db40fd2a",
             confidence: 2,
-            position: 318,
+            position: 321,
             player_info: {
                 best_wins: [
                     
@@ -41054,7 +41349,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/cce78c7b",
             confidence: 2,
-            position: 319,
+            position: 322,
             player_info: {
                 best_wins: [
                     
@@ -41089,7 +41384,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/7c5aa4d0",
             confidence: 1,
-            position: 320,
+            position: 323,
             player_info: {
                 best_wins: [
                     
@@ -41117,7 +41412,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/76321e51",
             confidence: 2,
-            position: 321,
+            position: 324,
             player_info: {
                 best_wins: [
                     
@@ -41147,75 +41442,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "XJ-9",
-            elo: 939.7155513771388,
-            region: "NA",
-            slug: "user/c5542724",
-            confidence: 1,
-            position: 322,
-            player_info: {
-                best_wins: [
-                    
-                ],
-                rivals: [
-                    
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"XJ-9",
-                other_player_username:"Oguri Cap",
-                elo_change: -210.2844486228612,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
-            username: "MobiusRaven",
-            elo: 939.0229834535214,
-            region: "NA",
-            slug: "user/c1ba8619",
-            confidence: 2,
-            position: 323,
-            player_info: {
-                best_wins: [
-                    
-                ],
-                rivals: [
-                    
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"MobiusRaven",
-                other_player_username:"Will Power",
-                elo_change: -45.17242397189534,
-                platform: "start"
-            },
-        
-            {
-                player_username:"MobiusRaven",
-                other_player_username:"Will Power",
-                elo_change: -165.80459257458324,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "Forgoten",
-            elo: 938.9779646508847,
+            elo: 940.411643842459,
             region: "NA",
             slug: "user/d60ab447",
             confidence: 14,
-            position: 324,
+            position: 325,
             player_info: {
                 best_wins: [
                     
@@ -41245,28 +41477,28 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Forgoten",
                 other_player_username:"Lavender",
-                elo_change: -6.416879086964968,
+                elo_change: -6.286444628467166,
                 platform: "start"
             },
         
             {
                 player_username:"Forgoten",
                 other_player_username:"Tron_ultimate_XX",
-                elo_change: -66.76716680542177,
+                elo_change: -67.41725607458932,
                 platform: "start"
             },
         
             {
                 player_username:"Forgoten",
                 other_player_username:"BrazenWhiteRose",
-                elo_change: -4.095415452027851,
+                elo_change: -4.134400549190332,
                 platform: "start"
             },
         
             {
                 player_username:"Forgoten",
                 other_player_username:"Rodimus Prime",
-                elo_change: -26.918863198190024,
+                elo_change: -24.926544098783552,
                 platform: "start"
             },
         
@@ -41345,12 +41577,75 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "XJ-9",
+            elo: 939.7165731096653,
+            region: "NA",
+            slug: "user/c5542724",
+            confidence: 1,
+            position: 326,
+            player_info: {
+                best_wins: [
+                    
+                ],
+                rivals: [
+                    
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"XJ-9",
+                other_player_username:"Oguri Cap",
+                elo_change: -210.28342689033468,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
+            username: "MobiusRaven",
+            elo: 939.0231435294249,
+            region: "NA",
+            slug: "user/c1ba8619",
+            confidence: 2,
+            position: 327,
+            player_info: {
+                best_wins: [
+                    
+                ],
+                rivals: [
+                    
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"MobiusRaven",
+                other_player_username:"Will Power",
+                elo_change: -45.17237224145367,
+                platform: "start"
+            },
+        
+            {
+                player_username:"MobiusRaven",
+                other_player_username:"Will Power",
+                elo_change: -165.80448422912139,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "Keanu",
             elo: 937.1757728832946,
             region: "OCE",
             slug: "user/dd17975a",
             confidence: 2,
-            position: 325,
+            position: 328,
             player_info: {
                 best_wins: [
                     
@@ -41385,7 +41680,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/fe498354",
             confidence: 2,
-            position: 326,
+            position: 329,
             player_info: {
                 best_wins: [
                     
@@ -41420,7 +41715,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/dc8ff2b3",
             confidence: 4,
-            position: 327,
+            position: 330,
             player_info: {
                 best_wins: [
                     
@@ -41469,7 +41764,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/9a82fa41",
             confidence: 1,
-            position: 328,
+            position: 331,
             player_info: {
                 best_wins: [
                     
@@ -41497,7 +41792,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/42a31717",
             confidence: 2,
-            position: 329,
+            position: 332,
             player_info: {
                 best_wins: [
                     
@@ -41532,7 +41827,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/5368fadd",
             confidence: 2,
-            position: 330,
+            position: 333,
             player_info: {
                 best_wins: [
                     
@@ -41567,7 +41862,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/dee47cbf",
             confidence: 2,
-            position: 331,
+            position: 334,
             player_info: {
                 best_wins: [
                     
@@ -41602,7 +41897,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/02330e44",
             confidence: 2,
-            position: 332,
+            position: 335,
             player_info: {
                 best_wins: [
                     
@@ -41637,7 +41932,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "JPN",
             slug: "user/61b6bcce",
             confidence: 2,
-            position: 333,
+            position: 336,
             player_info: {
                 best_wins: [
                     
@@ -41672,7 +41967,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/6a94305f",
             confidence: 2,
-            position: 334,
+            position: 337,
             player_info: {
                 best_wins: [
                     
@@ -41707,7 +42002,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/58054db8",
             confidence: 2,
-            position: 335,
+            position: 338,
             player_info: {
                 best_wins: [
                     
@@ -41738,11 +42033,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "MisfitxPanda",
-            elo: 911.9985052236359,
+            elo: 911.9995286201146,
             region: "NA",
             slug: "user/1140519e",
             confidence: 2,
-            position: 336,
+            position: 339,
             player_info: {
                 best_wins: [
                     
@@ -41756,14 +42051,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"MisfitxPanda",
                 other_player_username:"EX Falchion",
-                elo_change: -36.351903570229524,
+                elo_change: -36.35167081737427,
                 platform: "start"
             },
         
             {
                 player_username:"MisfitxPanda",
                 other_player_username:"EX Falchion",
-                elo_change: -201.64959120613457,
+                elo_change: -201.64880056251116,
                 platform: "start"
             },
         
@@ -41777,7 +42072,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/ed91b2fb",
             confidence: 2,
-            position: 337,
+            position: 340,
             player_info: {
                 best_wins: [
                     
@@ -41812,7 +42107,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/d6d6308d",
             confidence: 2,
-            position: 338,
+            position: 341,
             player_info: {
                 best_wins: [
                     
@@ -41843,11 +42138,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "ShadowMikey",
-            elo: 908.5407551743319,
+            elo: 908.5434352816466,
             region: "NA",
             slug: "user/7bbbd06f",
             confidence: 10,
-            position: 339,
+            position: 342,
             player_info: {
                 best_wins: [
                     
@@ -41861,63 +42156,63 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Yellow_SB2",
-                elo_change: -9.779156249492871,
+                elo_change: -9.77894390729216,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Ace Wonder",
-                elo_change: -9.472577620679886,
+                elo_change: -9.472668313865256,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Yellow_SB2",
-                elo_change: -12.535451987615374,
+                elo_change: -12.535179281020987,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Ace Wonder",
-                elo_change: -11.324272088890893,
+                elo_change: -11.324380775222949,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Yellow_SB2",
-                elo_change: -17.62969435320599,
+                elo_change: -17.629313540836733,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Ace Wonder",
-                elo_change: -14.048480729594075,
+                elo_change: -14.048609656373287,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Yellow_SB2",
-                elo_change: -30.04433259617167,
+                elo_change: -30.043698601212554,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Ace Wonder",
-                elo_change: -18.20049939534192,
+                elo_change: -18.20063253988451,
                 platform: "start"
             },
         
             {
                 player_username:"ShadowMikey",
                 other_player_username:"Yellow_SB2",
-                elo_change: -90.76968542613463,
+                elo_change: -90.76804372410425,
                 platform: "start"
             },
         
@@ -41934,11 +42229,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Leafywashere2222",
-            elo: 906.7109843935731,
+            elo: 907.9010934105165,
             region: "NA",
             slug: "user/c0b61afd",
             confidence: 2,
-            position: 340,
+            position: 343,
             player_info: {
                 best_wins: [
                     
@@ -41952,7 +42247,7 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Leafywashere2222",
                 other_player_username:"Rodimus Prime",
-                elo_change: -97.60224815618392,
+                elo_change: -96.41213913924048,
                 platform: "start"
             },
         
@@ -41973,7 +42268,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/b4ee975c",
             confidence: 4,
-            position: 341,
+            position: 344,
             player_info: {
                 best_wins: [
                     
@@ -42022,7 +42317,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/f129e65c",
             confidence: 2,
-            position: 342,
+            position: 345,
             player_info: {
                 best_wins: [
                     
@@ -42057,7 +42352,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "ASIA",
             slug: "user/7c5276e0",
             confidence: 1,
-            position: 343,
+            position: 346,
             player_info: {
                 best_wins: [
                     
@@ -42085,7 +42380,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/27945744",
             confidence: 2,
-            position: 344,
+            position: 347,
             player_info: {
                 best_wins: [
                     
@@ -42120,7 +42415,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/3a8a318e",
             confidence: 2,
-            position: 345,
+            position: 348,
             player_info: {
                 best_wins: [
                     
@@ -42155,7 +42450,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/9fed2107",
             confidence: 2,
-            position: 346,
+            position: 349,
             player_info: {
                 best_wins: [
                     
@@ -42190,7 +42485,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "OCE",
             slug: "user/1880d160",
             confidence: 2,
-            position: 347,
+            position: 350,
             player_info: {
                 best_wins: [
                     
@@ -42220,47 +42515,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "Pikmin",
-            elo: 891.2390430353746,
-            region: "NA",
-            slug: "user/7a9746a9",
-            confidence: 2,
-            position: 348,
-            player_info: {
-                best_wins: [
-                    
-                ],
-                rivals: [
-                    
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"Pikmin",
-                other_player_username:"Monkey :)",
-                elo_change: -10.3165223993974,
-                platform: "start"
-            },
-        
-            {
-                player_username:"Pikmin",
-                other_player_username:"SABER",
-                elo_change: -248.444434565228,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "Tron_ultimate_XX",
-            elo: 891.0879145232395,
+            elo: 891.4950656475303,
             region: "EU",
             slug: "user/f1c9d121",
             confidence: 13,
-            position: 349,
+            position: 351,
             player_info: {
                 best_wins: [
                     
@@ -42282,35 +42542,35 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Tron_ultimate_XX",
                 other_player_username:"Sturmfresser",
-                elo_change: -42.09181795700613,
+                elo_change: -42.06523759987158,
                 platform: "start"
             },
         
             {
                 player_username:"Tron_ultimate_XX",
                 other_player_username:"Forgoten",
-                elo_change: 101.06449993659521,
+                elo_change: 101.36863989066717,
                 platform: "start"
             },
         
             {
                 player_username:"Tron_ultimate_XX",
                 other_player_username:"Yat0ro",
-                elo_change: -6.662981261709092,
+                elo_change: -6.667458219930495,
                 platform: "start"
             },
         
             {
                 player_username:"Tron_ultimate_XX",
                 other_player_username:"jadestar63",
-                elo_change: -3.3139919279592505,
+                elo_change: -3.316502176926747,
                 platform: "start"
             },
         
             {
                 player_username:"Tron_ultimate_XX",
                 other_player_username:"Lucy the Lamia",
-                elo_change: -8.664809444871025,
+                elo_change: -8.581391424597882,
                 platform: "start"
             },
         
@@ -42375,12 +42635,47 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "Pikmin",
+            elo: 891.2390430353746,
+            region: "NA",
+            slug: "user/7a9746a9",
+            confidence: 2,
+            position: 352,
+            player_info: {
+                best_wins: [
+                    
+                ],
+                rivals: [
+                    
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"Pikmin",
+                other_player_username:"Monkey :)",
+                elo_change: -10.3165223993974,
+                platform: "start"
+            },
+        
+            {
+                player_username:"Pikmin",
+                other_player_username:"SABER",
+                elo_change: -248.444434565228,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "Taki",
-            elo: 889.0029041505787,
+            elo: 889.0029330026775,
             region: "NA",
             slug: "user/11f397a2",
             confidence: 2,
-            position: 350,
+            position: 353,
             player_info: {
                 best_wins: [
                     
@@ -42394,14 +42689,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Taki",
                 other_player_username:"Azor DC",
-                elo_change: -59.155169641280736,
+                elo_change: -59.155161521902414,
                 platform: "start"
             },
         
             {
                 player_username:"Taki",
                 other_player_username:"Johnny Tatsumi",
-                elo_change: -201.84192620814053,
+                elo_change: -201.84190547542005,
                 platform: "start"
             },
         
@@ -42411,11 +42706,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "JBC6382",
-            elo: 884.0184990346277,
+            elo: 884.0185368488793,
             region: "UNK",
             slug: "user/f4951a0d",
             confidence: 2,
-            position: 351,
+            position: 354,
             player_info: {
                 best_wins: [
                     
@@ -42429,14 +42724,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"JBC6382",
                 other_player_username:"Johnny Tatsumi",
-                elo_change: -41.6855806545185,
+                elo_change: -41.68558034205455,
                 platform: "start"
             },
         
             {
                 player_username:"JBC6382",
                 other_player_username:"Azor DC",
-                elo_change: -224.29592031085383,
+                elo_change: -224.29588280906614,
                 platform: "start"
             },
         
@@ -42450,7 +42745,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/8534adee",
             confidence: 2,
-            position: 352,
+            position: 355,
             player_info: {
                 best_wins: [
                     
@@ -42485,7 +42780,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/1c53abf2",
             confidence: 2,
-            position: 353,
+            position: 356,
             player_info: {
                 best_wins: [
                     
@@ -42520,7 +42815,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/041dbfc0",
             confidence: 2,
-            position: 354,
+            position: 357,
             player_info: {
                 best_wins: [
                     
@@ -42555,7 +42850,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "user/4e94d3fb",
             confidence: 2,
-            position: 355,
+            position: 358,
             player_info: {
                 best_wins: [
                     
@@ -42590,7 +42885,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "UNK",
             slug: "NONE",
             confidence: 3,
-            position: 356,
+            position: 359,
             player_info: {
                 best_wins: [
                     
@@ -42628,11 +42923,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "EMP_Obama",
-            elo: 867.1017502430255,
+            elo: 867.1020005239961,
             region: "NA",
             slug: "user/c37474ec",
             confidence: 2,
-            position: 357,
+            position: 360,
             player_info: {
                 best_wins: [
                     
@@ -42646,14 +42941,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"EMP_Obama",
                 other_player_username:"DGF",
-                elo_change: -54.88742344789796,
+                elo_change: -54.88723438199554,
                 platform: "start"
             },
         
             {
                 player_username:"EMP_Obama",
                 other_player_username:"DGF",
-                elo_change: -228.0108263090765,
+                elo_change: -228.01076509400832,
                 platform: "start"
             },
         
@@ -42667,7 +42962,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/ecdea93a",
             confidence: 2,
-            position: 358,
+            position: 361,
             player_info: {
                 best_wins: [
                     
@@ -42702,7 +42997,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/1aecfdd1",
             confidence: 4,
-            position: 359,
+            position: 362,
             player_info: {
                 best_wins: [
                     
@@ -42751,7 +43046,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/dd7457dc",
             confidence: 2,
-            position: 360,
+            position: 363,
             player_info: {
                 best_wins: [
                     
@@ -42786,7 +43081,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/18f0695c",
             confidence: 2,
-            position: 361,
+            position: 364,
             player_info: {
                 best_wins: [
                     
@@ -42821,7 +43116,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/31dbf9e5",
             confidence: 2,
-            position: 362,
+            position: 365,
             player_info: {
                 best_wins: [
                     
@@ -42851,12 +43146,61 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
+            username: "TvError",
+            elo: 851.5733887708732,
+            region: "EU",
+            slug: "user/870a084e",
+            confidence: 4,
+            position: 366,
+            player_info: {
+                best_wins: [
+                    
+                ],
+                rivals: [
+                    
+                ]
+            },
+            player_elo_history: [
+                
+            {
+                player_username:"TvError",
+                other_player_username:"EinAblaze",
+                elo_change: -18.019633035993365,
+                platform: "start"
+            },
+        
+            {
+                player_username:"TvError",
+                other_player_username:"Fish Liquor",
+                elo_change: -13.956053594207333,
+                platform: "start"
+            },
+        
+            {
+                player_username:"TvError",
+                other_player_username:"BXR",
+                elo_change: -6.710346208274586,
+                platform: "start"
+            },
+        
+            {
+                player_username:"TvError",
+                other_player_username:"LilSoonerFanInMO",
+                elo_change: -259.74057839065154,
+                platform: "start"
+            },
+        
+            ]
+        },
+
+    
+        {
             username: "Play Melty",
             elo: 850.7663114146419,
             region: "UNK",
             slug: "user/86702c6c",
             confidence: 2,
-            position: 363,
+            position: 367,
             player_info: {
                 best_wins: [
                     
@@ -42891,7 +43235,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/72788091",
             confidence: 2,
-            position: 364,
+            position: 368,
             player_info: {
                 best_wins: [
                     
@@ -42926,7 +43270,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/8c1715f1",
             confidence: 4,
-            position: 365,
+            position: 369,
             player_info: {
                 best_wins: [
                     
@@ -42975,7 +43319,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/5f99ecad",
             confidence: 2,
-            position: 366,
+            position: 370,
             player_info: {
                 best_wins: [
                     
@@ -43005,61 +43349,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "TvError",
-            elo: 846.2064228138152,
-            region: "EU",
-            slug: "user/870a084e",
-            confidence: 4,
-            position: 367,
-            player_info: {
-                best_wins: [
-                    
-                ],
-                rivals: [
-                    
-                ]
-            },
-            player_elo_history: [
-                
-            {
-                player_username:"TvError",
-                other_player_username:"EinAblaze",
-                elo_change: -17.418492905719063,
-                platform: "start"
-            },
-        
-            {
-                player_username:"TvError",
-                other_player_username:"Fish Liquor",
-                elo_change: -13.310324709183647,
-                platform: "start"
-            },
-        
-            {
-                player_username:"TvError",
-                other_player_username:"BXR",
-                elo_change: -9.431578596507052,
-                platform: "start"
-            },
-        
-            {
-                player_username:"TvError",
-                other_player_username:"LilSoonerFanInMO",
-                elo_change: -263.6331809747751,
-                platform: "start"
-            },
-        
-            ]
-        },
-
-    
-        {
             username: "MrZeim",
             elo: 845.7235084345243,
             region: "EU",
             slug: "user/46f8e411",
             confidence: 2,
-            position: 368,
+            position: 371,
             player_info: {
                 best_wins: [
                     
@@ -43094,7 +43389,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/13c9c8bf",
             confidence: 4,
-            position: 369,
+            position: 372,
             player_info: {
                 best_wins: [
                     
@@ -43143,7 +43438,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/9b2ca0f4",
             confidence: 2,
-            position: 370,
+            position: 373,
             player_info: {
                 best_wins: [
                     
@@ -43178,7 +43473,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "EU",
             slug: "user/f998a026",
             confidence: 2,
-            position: 371,
+            position: 374,
             player_info: {
                 best_wins: [
                     
@@ -43209,11 +43504,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Tortree",
-            elo: 832.4226591377245,
+            elo: 832.4235536478841,
             region: "NA",
             slug: "user/91bb4fdd",
             confidence: 2,
-            position: 372,
+            position: 375,
             player_info: {
                 best_wins: [
                     
@@ -43227,14 +43522,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Tortree",
                 other_player_username:"EX Falchion",
-                elo_change: -31.86708022478149,
+                elo_change: -31.866898640513,
                 platform: "start"
             },
         
             {
                 player_username:"Tortree",
                 other_player_username:"EX Falchion",
-                elo_change: -285.710260637494,
+                elo_change: -285.7095477116029,
                 platform: "start"
             },
         
@@ -43248,7 +43543,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/00d0529e",
             confidence: 2,
-            position: 373,
+            position: 376,
             player_info: {
                 best_wins: [
                     
@@ -43279,11 +43574,11 @@ export const rating_list:Array<UserRatingItem> = [
     
         {
             username: "Duel",
-            elo: 829.3273337631081,
+            elo: 829.3306445443656,
             region: "UNK",
             slug: "user/de8a8b12",
             confidence: 2,
-            position: 374,
+            position: 377,
             player_info: {
                 best_wins: [
                     
@@ -43297,14 +43592,14 @@ export const rating_list:Array<UserRatingItem> = [
             {
                 player_username:"Duel",
                 other_player_username:"Zarlet",
-                elo_change: -57.13356891097692,
+                elo_change: -57.13363540576722,
                 platform: "start"
             },
         
             {
                 player_username:"Duel",
                 other_player_username:"Zarlet",
-                elo_change: -263.539097325915,
+                elo_change: -263.5357200498672,
                 platform: "start"
             },
         
@@ -43318,7 +43613,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/33b0ac61",
             confidence: 3,
-            position: 375,
+            position: 378,
             player_info: {
                 best_wins: [
                     
@@ -43360,7 +43655,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/88c8306b",
             confidence: 4,
-            position: 376,
+            position: 379,
             player_info: {
                 best_wins: [
                     
@@ -43404,12 +43699,12 @@ export const rating_list:Array<UserRatingItem> = [
 
     
         {
-            username: "Richi the Moon",
+            username: "Riichi the Moon",
             elo: 813.2880634383143,
             region: "NA",
             slug: "user/3927d758",
             confidence: 2,
-            position: 377,
+            position: 380,
             player_info: {
                 best_wins: [
                     
@@ -43421,14 +43716,14 @@ export const rating_list:Array<UserRatingItem> = [
             player_elo_history: [
                 
             {
-                player_username:"Richi the Moon",
+                player_username:"Riichi the Moon",
                 other_player_username:"Arvald",
                 elo_change: -33.96360416716675,
                 platform: "start"
             },
         
             {
-                player_username:"Richi the Moon",
+                player_username:"Riichi the Moon",
                 other_player_username:"Haji",
                 elo_change: -302.7483323945189,
                 platform: "start"
@@ -43444,7 +43739,7 @@ export const rating_list:Array<UserRatingItem> = [
             region: "NA",
             slug: "user/47f3b2e8",
             confidence: 4,
-            position: 378,
+            position: 381,
             player_info: {
                 best_wins: [
                     
