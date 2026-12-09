@@ -1,4 +1,4 @@
-import { useState, type SVGProps } from 'react'
+import { useState} from 'react'
 import { DATE_CREATED, rating_list, type TournamentSet, type UserEloHistory, type UserRatingItem } from './list'
 import './App.css'
 
@@ -71,7 +71,7 @@ function App() {
                 inspect_user.length != 0 ?
                 (
                     <div className='w-full lg:w-1/2 h-fit text-white mt-10 relative left-1/2 -translate-x-1/2'>
-                        <InspectUser user={inspect_user} set_sorted_game={set_sorted_games} sorted_game={sorted_games} set_inspect_user={set_inspect_user}/>
+                        <InspectUser user={inspect_user} set_sorted_game={set_sorted_games} sorted_game={sorted_games}/>
                     </div>
                 )
                 :
@@ -92,14 +92,12 @@ function InspectUser(
         user,
         set_sorted_game,
         sorted_game,
-        set_inspect_user
     }
     :
     {
         user:string,
         set_sorted_game:(v:string) => void,
         sorted_game:string,
-        set_inspect_user:(v:string) => void,
     }
 ) {
     let rating_list_item = rating_list.find((v) => {return v.username == user})
