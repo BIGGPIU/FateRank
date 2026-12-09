@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+
+.inspect_game_column {
+    width: calc(50% - (var(--spacing) * 4))
+}

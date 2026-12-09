@@ -13,8 +13,9 @@ use crate::request;
 
 #[derive(Debug)]
 pub struct TournamentSetStanding {
-    // true if they won, false if they lost
+    // this is a users id
     pub id:i64,
+    // true if they won, false if they lost
     pub has_won:bool,
     pub score:i64,
 }

@@ -20,12 +20,20 @@ export interface UserRatingItem {{
     slug:string,
     position:number
     confidence:number
-    player_info:ExpandedUserStats
+    player_info:ExpandedUserStats,
+    player_elo_history:UserEloHistory[]
 }}
 
 export interface ExpandedUserStats {{
     best_wins:TournamentSet[],
     rivals:RivalInformation[]
+}}
+
+export interface UserEloHistory {{
+    player_username:string,
+    other_player_username:string,
+    elo_change:number,
+    platform:string,
 }}
 
 export interface TournamentSet {{
@@ -42,7 +50,6 @@ export interface RivalInformation {{
     // MAX 3 
     recent_sets:TournamentSet[]
 }}
-
 export const rating_list:Array<UserRatingItem> = [
 
 """
@@ -74,6 +81,8 @@ for i in hold:
     games = cursor.fetchall()
     counter = Counter()
 
+    
+
     for set in games:
         if set[0] != user_id:
             counter.update({set[0]:1})
@@ -84,6 +93,20 @@ for i in hold:
 
     # print(counter)
     # print(f"id: {user_id}")
+    # SELECT *,row_number() OVER() as row FROM StartggSets ORDER BY row ASC
+    cursor.execute(f"SELECT *,row_number() OVER() as row FROM EloHistoryTable WHERE startgg_uid = {user_id} ORDER BY row DESC")
+    elo_history = cursor.fetchall()
+    player_elo_history = ""
+
+    for item in elo_history:
+        player_elo_history += f"""
+            {{
+                player_username:"{item[1]}",
+                other_player_username:"{item[5]}",
+                elo_change: {item[2]},
+                platform: "{item[3]}"
+            }},
+        """
 
     rivals = ""
 
@@ -163,10 +186,15 @@ for i in hold:
                 rivals: [
                     {rivals}
                 ]
-            }}
+            }},
+            player_elo_history: [
+                {player_elo_history}
+            ]
         }},
 
     """
+
+
 
 tsx += """
 

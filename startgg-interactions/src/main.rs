@@ -38,7 +38,7 @@ async fn main() {
         for event in &tournament.tournament_events {
             for set in &event.sets {
                 db.update_startgg_set_information(set, event, tournament).await;
-                elo.update_player_elo(&set);
+                elo.update_player_elo(&set,&db).await;
             }
         }
     }
@@ -50,7 +50,7 @@ async fn main() {
     db.update_with_startgg_information(&mut client, &elo).await;
     
     for event in all_challonge_tournaments {
-        db.update_elo_based_off_challonge_info(event).await;
+        db.update_elo_based_off_challonge_info(event,&db).await;
     }
 
 
