@@ -14,3 +14,4 @@ Cargo.lock
 *.pdb
 startgg-interactions/src/auth.rs
 startgg-interactions/src/challonge/auth.rs
+autoupdate

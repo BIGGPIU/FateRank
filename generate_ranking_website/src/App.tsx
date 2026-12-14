@@ -291,8 +291,8 @@ function InspectUserGameLogItem(
                     }
                 </div>
                 {/* Username */}
-                <div className='inspect_game_column text-center h-full text-ellipsis border-r float-left relative'>
-                    <div className='w-full h-fit top-1/2 -translate-y-1/2 relative'>
+                <div className='inspect_game_column text-center h-full border-r float-left relative'>
+                    <div className='w-full h-fit top-1/2 -translate-y-1/2 relative text-ellipsis truncate overflow-hidden lg:text-base text-sm'>
                         {individual_user_elo_history.player_username} vs {individual_user_elo_history.other_player_username}
                     </div>
                 </div>
@@ -335,7 +335,7 @@ function InspectUserGameLogItem(
                 </div>
                 {/* Username */}
                 <div className='inspect_game_column text-center h-full text-ellipsis border-r float-left relative'>
-                    <div className='w-full h-fit top-1/2 -translate-y-1/2 relative'>
+                    <div className='w-full h-fit top-1/2 -translate-y-1/2 relative text-ellipsis truncate overflow-hidden lg:text-base text-sm'>
                         {individual_user_elo_history.player_username} vs {individual_user_elo_history.other_player_username}
                     </div>
                 </div>
