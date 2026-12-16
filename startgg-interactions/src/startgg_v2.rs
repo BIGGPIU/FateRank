@@ -164,11 +164,12 @@ impl StartGG {
 
         // get the old tournaments 
         let mut page_amnt = self.get_tournament_page_amount(semi_recent_tournament_timestamp.unix_timestamp(),start_of_2026).await;
-        let mut query = format!("query GetTournamentAmount($TournamentPage: Int) {{ tournaments(query: {{page: $TournamentPage, perPage: 256, sort: startAt, filter: {{videogameIds: [1144], afterDate: {}, beforeDate: {}}} }}) {{ pageInfo {{ page totalPages }} nodes {{ id name }} }} }}"
-            ,
+        let mut query = format!("query GetTournamentAmount($TournamentPage: Int) {{ tournaments(query: {{page: $TournamentPage, perPage: 256, sort: startAt, filter: {{videogameIds: [1144], afterDate: {}, beforeDate: {}}} }}) {{ pageInfo {{ page totalPages }} nodes {{ id name }} }} }}",
+            start_of_2026,
             semi_recent_tournament_timestamp.unix_timestamp(),
-            start_of_2026
         );
+
+        println!("{query}");
 
         for page in 1..page_amnt+1 {
 
@@ -224,10 +225,11 @@ impl StartGG {
 
         page_amnt = self.get_tournament_page_amount(recent_tournament_timestamp.unix_timestamp(),semi_recent_tournament_timestamp.unix_timestamp()).await;
         let query = format!("query GetTournaments($TournamentPage:Int) {{tournaments(query: {{page: $TournamentPage,perPage: 256,filter: {{ videogameIds: [1144], beforeDate:{} ,afterDate: {}}} sort:startAt}}) {{ pageInfo {{ page totalPages }} nodes {{ id name }} }} }}",
-            recent_tournament_timestamp.unix_timestamp(),
-            semi_recent_tournament_timestamp.unix_timestamp()
+        recent_tournament_timestamp.unix_timestamp(),
+        semi_recent_tournament_timestamp.unix_timestamp(),
         );
 
+        println!("{query}");
 
         for page in 1..page_amnt+1 {
 
@@ -279,12 +281,14 @@ impl StartGG {
             tournament_progress_bar.finish_with_message("Finished Pulling information tournaments");
         }
 
+        // get new tournaments 
         page_amnt = self.get_tournament_page_amount(current_timestamp.unix_timestamp(),recent_tournament_timestamp.unix_timestamp()).await;
         let query = format!("query GetTournaments($TournamentPage:Int) {{tournaments(query: {{page: $TournamentPage,perPage: 256,filter: {{ videogameIds: [1144], beforeDate:{} ,afterDate: {}}} sort:startAt}}) {{ pageInfo {{ page totalPages }} nodes {{ id name }} }} }}",
             current_timestamp.unix_timestamp(),
             recent_tournament_timestamp.unix_timestamp()
         );
 
+        println!("{query}");
 
         for page in 1..page_amnt+1 {
 

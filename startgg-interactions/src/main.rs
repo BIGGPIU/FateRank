@@ -19,10 +19,9 @@ async fn main() {
     let mut client = StartGG::new();
     let mut challonge = Challonge::new().await;
     let mut elo = Elo::new();
-    
 
-    let challonge_hints = Database::load_challonge_event_cache("/home/Diya/Documents/GitHub/FateRank/database/db.sqlite").await;
-    let db = Database::new("/home/Diya/Documents/GitHub/FateRank/database/db.sqlite").await;
+    let challonge_hints = Database::load_challonge_event_cache(&std::env::var("FATERANK_DATABASE_PATH").unwrap()).await;
+    let db = Database::new(&std::env::var("FATERANK_DATABASE_PATH").unwrap()).await;
     
     
     let all_challonge_tournaments = challonge.get_tournaments(&challonge_hints).await;
