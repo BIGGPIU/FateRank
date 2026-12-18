@@ -36,7 +36,7 @@ function App() {
                 Changelog
             </a>
             <div className='text-2xl text-white text-center mb-4'>
-                FateRank v4.0.1
+                FateRank v4.0.2
             </div>
             <div className='text-md text-white text-center '>
                 THIS TOOL IS A WORK AND PROGRESS AND NOT 100% ACCURATE. PLEASE VERIFY RESULTS
@@ -58,6 +58,8 @@ function App() {
 
                     for (let index = 0; index < x.length; index++) {
                         x[index] = x[index].replace("https://www.start.gg/","");
+                        x[index] = x[index].toLowerCase();
+
                         console.log(x[index]);
                     }
 
@@ -513,7 +515,7 @@ function LeaderboardItem(
         )
     }
     else {
-        if (filter_list.includes(item.slug)) {
+        if (filter_list.includes(item.slug) || filter_list.includes(item.username.toLowerCase())) {
             return (
             <div className='w-full h-fit block'
             >
